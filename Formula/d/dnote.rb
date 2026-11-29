@@ -1,8 +1,8 @@
 class Dnote < Formula
   desc "Simple command-line notebook"
   homepage "https://www.getdnote.com"
-  url "https://ghfast.top/https://github.com/dnote/dnote/archive/refs/tags/cli-v0.17.0.tar.gz"
-  sha256 "29a15bc4e397a1c02117adc1e5a35ff8f6bd35d50cb36f570144a3d10c2ed0bc"
+  url "https://ghfast.top/https://github.com/dnote/dnote/archive/refs/tags/cli-v0.18.0.tar.gz"
+  sha256 "0d57c088448704fe98c58a8a9aa12e308885661e497c0400ad43d367c556ccf1"
   license "Apache-2.0"
   head "https://github.com/dnote/dnote.git", branch: "master"
 
@@ -12,12 +12,12 @@ class Dnote < Formula
   end
 
   bottle do
-    manifest_sha256 "984b98d02207021b008707b545622115ae5e289060e42d9079bf6e603573df99"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4c0f624aa1d2dc38208be0ae287a76e0c2e8fa6d688068ad31d1375499c27d41"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "21fa4192d6a2339847043dd0594643ba4463cfc15a543e19c4bac6d425833370"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0edb2943f3e6812fe0d59141ce3dd403638e89436d4cffec7fc6d1f0f6eb3762"
-    sha256 cellar: :any,                 arm64_linux:       "271061a746c03a40565e4c9082b3a411c21ecfbe779ac775b3dfe80df2cb8374"
-    sha256 cellar: :any,                 x86_64_linux:      "60be9af2505c5c1073535d141ff5005a263e01e7a788858d769093a782ca0a8d"
+    manifest_sha256 "71fc47fccb1004a40513cea4cb6d851a96c73ec5793adc0959dd8faead8f950a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "17ec36a4eae6d01a9264351c8ca450bf2cb282c7aa3fb140f3dd4b0882158e44"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6dfec13c627b5005ca5a7df1315eded99c1933670cd60721ea0fa65232a92917"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d3a4c81f74b151669475ab2833d785a4db4b7752cdf3179a2423c584999e8d87"
+    sha256 cellar: :any,                 arm64_linux:       "7a813700dbac658431a0e981a0a944df7f1a118f8b9ad63275d40c72283b86b0"
+    sha256 cellar: :any,                 x86_64_linux:      "599cd9d12d1e5ca4a9d0f33a6db999b02b9d2963d4320a208a6025da074d62e8"
   end
 
   depends_on "go" => :build

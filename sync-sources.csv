@@ -3732,6 +3732,7 @@ Homebrew-homebrew-core/Formula/k/ktoblzcheck.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/k/ktop.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/k/ktor.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/k/kty.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/k/ku.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/k/kube-bench.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/k/kube-linter.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/k/kube-ps1.rb, Homebrew/homebrew-core, 1
@@ -4674,6 +4675,7 @@ Homebrew-homebrew-core/Formula/m/macos-term-size.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/m/macos-trash.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/m/macosvpn.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/m/macpine.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/m/macpow.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/m/mactop.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/m/macvim.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/m/mad.rb, Homebrew/homebrew-core, 0
@@ -6688,7 +6690,7 @@ Homebrew-homebrew-core/Formula/r/rollup.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/r/rom-tools.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/r/ronn-ng.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/r/ronn.rb, Homebrew/homebrew-core, 1
-Homebrew-homebrew-core/Formula/r/root.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/r/root.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/r/rootlesskit.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/r/ropebwt3.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/r/rosa-cli.rb, Homebrew/homebrew-core, 1
@@ -8138,6 +8140,7 @@ Homebrew-homebrew-core/Formula/v/vegeta.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/v/veilid.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/v/velero.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/v/verapdf.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/v/verdict.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/v/verilator.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/v/vermin.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/v/verovio.rb, Homebrew/homebrew-core, 1
@@ -9255,6 +9258,7 @@ Homebrew-homebrew-cask/Casks/b/blood-on-the-clocktower-online.rb, Homebrew/homeb
 Homebrew-homebrew-cask/Casks/b/bloodhound.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/b/bloom.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/b/bloop.rb, Homebrew/homebrew-cask, 1
+Homebrew-homebrew-cask/Casks/b/bloopemail.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/b/blu-ray-player-pro.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/b/blu-ray-player.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/b/bluebubbles.rb, Homebrew/homebrew-cask, 1
@@ -10730,6 +10734,7 @@ Homebrew-homebrew-cask/Casks/font/font-c/font-caesar-dressing.rb, Homebrew/homeb
 Homebrew-homebrew-cask/Casks/font/font-c/font-cagliostro.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/font/font-c/font-cairo-play.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/font/font-c/font-cairo.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/font/font-c/font-cal-sans-text-ui.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/font/font-c/font-cal-sans.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/font/font-c/font-caladea.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/font/font-c/font-calistoga.rb, Homebrew/homebrew-cask, 0

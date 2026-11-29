@@ -1,9 +1,9 @@
 cask "sdrmm-app" do
   arch arm: "aarch64", intel: "x64"
 
-  version "2.4.4"
-  sha256 arm:   "e838bfa170898ada254afaff5c8677f6718703b9ada96ee4a30c2163c0bb4b0a",
-         intel: "4dea3b0929a213b103de80b090d264f08759fc1560dc32fc61c2200c2b87e905"
+  version "2.5.1"
+  sha256 arm:   "2662a95290e34c7090c3a09aa9bbd152c16c4752275d75a532ff5083a480e96e",
+         intel: "a642485a5786772666c5756f8326fa2e0518dbceae79dde685c5c2e43b97cc05"
 
   url "https://ghfast.top/https://github.com/Newspicel/sdrmm/releases/download/v#{version}/SDRmm_#{version}_#{arch}.dmg"
   name "SDR--"
