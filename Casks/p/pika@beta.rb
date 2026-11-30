@@ -1,6 +1,6 @@
 cask "pika@beta" do
-  version "2.1.0-beta1"
-  sha256 "0815a523e8278c020d053def7c7c164a5c1c3ff53e2661defb6097c3a1a9a531"
+  version "2.1.1"
+  sha256 "5f43ae9e2c80ad75d1247f50b68c443cb647df791642c457d3f448ce424699ed"
 
   url "https://ghfast.top/https://github.com/superhighfives/pika/releases/download/#{version}/Pika-#{version}.dmg"
   name "Pika"

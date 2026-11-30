@@ -3615,6 +3615,7 @@ Homebrew-homebrew-core/Formula/k/kamel.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/k/kanata-tray.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/k/kanata.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/k/kanif.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/k/kanzo.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/k/kapacitor.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/k/kapp.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/k/karakeep.rb, Homebrew/homebrew-core, 0
@@ -8945,6 +8946,7 @@ Homebrew-homebrew-cask/Casks/a/android-studio.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/a/androidtool.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/a/angband-app.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/a/angry-ip-scanner.rb, Homebrew/homebrew-cask, 1
+Homebrew-homebrew-cask/Casks/a/anicraft.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/a/anka-build-cloud-controller.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/a/anka-build-cloud-registry.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/a/anka-virtualization.rb, Homebrew/homebrew-cask, 0
@@ -10243,6 +10245,7 @@ Homebrew-homebrew-cask/Casks/f/fliqlo.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/f/flirc.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/f/flixtools.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/f/flock-app.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/f/floodtide.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/f/floorp.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/f/flow5.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/f/flowdown.rb, Homebrew/homebrew-cask, 1
@@ -11159,7 +11162,7 @@ Homebrew-homebrew-cask/Casks/font/font-g/font-gluten.rb, Homebrew/homebrew-cask,
 Homebrew-homebrew-cask/Casks/font/font-g/font-gmarket-sans.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/font/font-g/font-gnu-unifont.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/font/font-g/font-go-mono-nerd-font.rb, Homebrew/homebrew-cask, 1
-Homebrew-homebrew-cask/Casks/font/font-g/font-go.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/font/font-g/font-go.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/font/font-g/font-goblin-one.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/font/font-g/font-gochi-hand.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/font/font-g/font-gohufont-nerd-font.rb, Homebrew/homebrew-cask, 1
@@ -13158,6 +13161,7 @@ Homebrew-homebrew-cask/Casks/g/greenery.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/g/greenfoot.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/g/greensignal.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/g/gretl.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/g/greycard.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/g/grid-clock.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/g/grid.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/g/gridcraft.rb, Homebrew/homebrew-cask, 1
@@ -13767,6 +13771,7 @@ Homebrew-homebrew-cask/Casks/l/local@beta.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/l/localcan.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/l/localizationeditor.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/l/localsend.rb, Homebrew/homebrew-cask, 1
+Homebrew-homebrew-cask/Casks/l/localsr.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/l/localxpose.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/l/locationsimulator.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/l/lockdown.rb, Homebrew/homebrew-cask, 0
@@ -13956,6 +13961,7 @@ Homebrew-homebrew-cask/Casks/m/mate-translate.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/mater.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/m/material-colors.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/m/material-maker.rb, Homebrew/homebrew-cask, 1
+Homebrew-homebrew-cask/Casks/m/materialcraft.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/m/mathcha-notebook.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/mathpix-snipping-tool.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/matterhorn.rb, Homebrew/homebrew-cask, 1
@@ -14320,6 +14326,7 @@ Homebrew-homebrew-cask/Casks/n/network-radar.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/n/network-weather.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/n/netxms-console.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/n/nexonplug.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/n/nextcloud-office.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/n/nextcloud-talk.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/n/nextcloud-vfs.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/n/nextcloud.rb, Homebrew/homebrew-cask, 1
@@ -15757,6 +15764,7 @@ Homebrew-homebrew-cask/Casks/s/sys-pc-tool.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/sysdig-inspect.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/sysex-librarian.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/systhist.rb, Homebrew/homebrew-cask, 1
+Homebrew-homebrew-cask/Casks/t/t3-code-cli.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/t/t3-code.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/t/t3-code@nightly.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/t/tab-finder.rb, Homebrew/homebrew-cask, 0
@@ -15878,6 +15886,7 @@ Homebrew-homebrew-cask/Casks/t/textmate.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/t/textream.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/t/textsniper.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/t/textual.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/t/texturecraft.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/t/texturepacker.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/t/textus.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/t/texworks.rb, Homebrew/homebrew-cask, 1
