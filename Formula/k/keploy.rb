@@ -1,8 +1,8 @@
 class Keploy < Formula
   desc "Testing Toolkit creates test-cases and data mocks from API calls, DB queries"
   homepage "https://keploy.io"
-  url "https://ghfast.top/https://github.com/keploy/keploy/archive/refs/tags/v3.7.33.tar.gz"
-  sha256 "d452e203ddf9be86fc6a3a5b9c0b171c4cbbc7ba4240ae2609ba0ab30f519193"
+  url "https://ghfast.top/https://github.com/keploy/keploy/archive/refs/tags/v3.7.42.tar.gz"
+  sha256 "87030567ef72c0983ec06dc36a246d5f31368d5f5878290025573557aeec8bc5"
   license "Apache-2.0"
   head "https://github.com/keploy/keploy.git", branch: "main"
 
@@ -11,12 +11,12 @@ class Keploy < Formula
   end
 
   bottle do
-    manifest_sha256 "14f004205df55fceb7a42d911e281b21c41d05ba5874de575549b007158c98e1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "86031d0348dfed3a36c1a2a7e3d9913c6140f59a31c97f3c8a1446ca9e49c0f9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "86031d0348dfed3a36c1a2a7e3d9913c6140f59a31c97f3c8a1446ca9e49c0f9"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "86031d0348dfed3a36c1a2a7e3d9913c6140f59a31c97f3c8a1446ca9e49c0f9"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c92bd4e52bc4426f6e9a574ef6921455defaf101b05cd92c321948613c74df72"
-    sha256 cellar: :any,                 x86_64_linux:      "4dbf717b6b72f7ddb843486d2c8d0ddc783375b6f61db307b40b9c844ce26a9a"
+    manifest_sha256 "c4c4cb22394236cc08611b38119cd300ef271f8d08a28dcc07a0de209709839b"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "38c8f7a27c4be50759c9280eefb5014ed86e0a94f1da1f38878765de1fc80115"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "38c8f7a27c4be50759c9280eefb5014ed86e0a94f1da1f38878765de1fc80115"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "38c8f7a27c4be50759c9280eefb5014ed86e0a94f1da1f38878765de1fc80115"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "94e5d42619e9c933baad7e58599305cd4060746c898fcb59aeed29b6f58bd5b8"
+    sha256 cellar: :any,                 x86_64_linux:      "705bbfc4a0953a2841e088135411182a6235fe2cab630bf37d774083015665e7"
   end
 
   depends_on "go" => :build

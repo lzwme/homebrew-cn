@@ -1,9 +1,9 @@
 cask "freelens@nightly" do
   arch arm: "arm64", intel: "amd64"
 
-  version "2.1.1-0-nightly-2026-11-29"
-  sha256 arm:   "4fd781686170eebbf367723eb002f7e35461c4cb794487f98949f40227982227",
-         intel: "92e8ae2cfc8561b465483b803d08d5351d507afe5a1353bb42638185a83dec9d"
+  version "2.2.0-0-nightly-2026-12-01"
+  sha256 arm:   "71c448ca17f2dd790683481de24614641f154b2baa8f8a3e3c2488ede147248d",
+         intel: "2211a67707134c5820911ad0d24a7c3555f2a3e0efa6ed6b4aa484df60319299"
 
   url "https://ghfast.top/https://github.com/freelensapp/freelens-nightly-builds/releases/download/v#{version}/Freelens-#{version}-macos-#{arch}.dmg"
   name "Freelens"

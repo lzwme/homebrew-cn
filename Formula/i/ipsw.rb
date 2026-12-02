@@ -1,8 +1,8 @@
 class Ipsw < Formula
   desc "Research tool for iOS & macOS devices"
   homepage "https://blacktop.github.io/ipsw"
-  url "https://ghfast.top/https://github.com/blacktop/ipsw/archive/refs/tags/v3.1.754.tar.gz"
-  sha256 "2facf4e7490bd94f8600cf79372fa295774a054005c88831f52c9584cfcfc61f"
+  url "https://ghfast.top/https://github.com/blacktop/ipsw/archive/refs/tags/v3.1.758.tar.gz"
+  sha256 "8488ead78f2787462b876bdfdf1b6cfa47035ee327281a3f29467e8924706519"
   license "MIT"
   head "https://github.com/blacktop/ipsw.git", branch: "master"
 
@@ -12,12 +12,12 @@ class Ipsw < Formula
   end
 
   bottle do
-    manifest_sha256 "81627e17141a5bcae210ad673ef361917d57b8b1277322d284858f652f176a11"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bd5055e1743405b734be9ea95201939cedc6bd08b64751ebdf699988b0d8f299"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0ff958a8a7a383a6baaea135d68fff4fb9294f4f612277de2ef890203f5d4f45"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f559fbd7580e8cbfe7c0effdf1742e6a184c900eb4f45242947269ba68f50d98"
-    sha256 cellar: :any,                 arm64_linux:       "5794ca7dc4472ad3bbe5041101dc276f7de649c3c4bdeb34cb2cfc553a98e35c"
-    sha256 cellar: :any,                 x86_64_linux:      "32724ffce6529de30b1ae923648c808d7aac9c58f6ef1b67c0d5556eadfffd30"
+    manifest_sha256 "589b6503eb5f5877481e0de26a3ddf015c241296b572f9d7724d8ecf0f32b24c"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "593dc567f41f1d031d1e6c2fa86cc95cdc7666b2f12c56d7a1c1591fff1c936b"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "90f03a0517e05e852cea440927a9f7e5790c56692dba8f917d47ef254f8257b3"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f441c6a33ad1c117b5a92fdaaa7508b23e8715c780ca629e7a338f4bf66b769d"
+    sha256 cellar: :any,                 arm64_linux:       "3c83eec353c229c12e27b49d952457ad6c71161de0908679923a514555cbb55a"
+    sha256 cellar: :any,                 x86_64_linux:      "1003c812e33c8e6de84cb1c7f90ed7a5faa11c907f42137f258da8cd9419b5eb"
   end
 
   depends_on "go" => :build

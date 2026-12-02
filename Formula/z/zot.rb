@@ -1,18 +1,18 @@
 class Zot < Formula
   desc "Lightweight coding agent harness written in Go"
   homepage "https://www.zot.sh/"
-  url "https://ghfast.top/https://github.com/patriceckhart/zot/archive/refs/tags/v0.4.93.tar.gz"
-  sha256 "6d721709605787af0c5ffa59bdec15519518d50dfae5199d84ef9668c5897703"
+  url "https://ghfast.top/https://github.com/patriceckhart/zot/archive/refs/tags/v0.4.96.tar.gz"
+  sha256 "7eeceeadb1d7cac27f74b95ede000a0e3bb8c94974ffc9a3a0ad9f452e8ad1e8"
   license "MIT"
   head "https://github.com/patriceckhart/zot.git", branch: "main"
 
   bottle do
-    manifest_sha256 "284783789390241d78090b398d0b006f873873b052c173b837ad04b840b26395"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "78993c7e3dfaef2fdbd0be28f8a6d812de501628dc3583387f978536ce9fe6f0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "78993c7e3dfaef2fdbd0be28f8a6d812de501628dc3583387f978536ce9fe6f0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "78993c7e3dfaef2fdbd0be28f8a6d812de501628dc3583387f978536ce9fe6f0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "9e707d6627bfad266c2e8548d4ce219a83f63355a30b942a60b2d292003bb051"
-    sha256 cellar: :any,                 x86_64_linux:      "69c09d2d9dbf3616ce1c22f829dd810d1383ec37c9051032aba720dcedbfcb44"
+    manifest_sha256 "3a349b63ccef6c9ddbfc86ef821c0afed60c56c33da61d27c30cceaee325fa4a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "12b9a07e6361e2a171b25b76d93af7958776889339fe99d132a3933efa718c57"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "12b9a07e6361e2a171b25b76d93af7958776889339fe99d132a3933efa718c57"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "12b9a07e6361e2a171b25b76d93af7958776889339fe99d132a3933efa718c57"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "6b08bb750a058c6ab5b4e521dd8098ea90c8b0d9f6b2de2b82645cf964880533"
+    sha256 cellar: :any,                 x86_64_linux:      "760b59128daa58989c750582d6ec71ca1e28f9a91f692790148d4e1b60dd8d01"
   end
 
   depends_on "go" => :build

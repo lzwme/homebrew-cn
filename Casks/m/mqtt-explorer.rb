@@ -4,6 +4,7 @@ cask "mqtt-explorer" do
 
   url "https://ghfast.top/https://github.com/thomasnordquist/MQTT-Explorer/releases/download/v#{version}/MQTT-Explorer-#{version}-mac.zip"
   name "MQTT Explorer"
+  desc "Graphical MQTT client for browsing topics and inspecting messages"
   homepage "https://mqtt-explorer.com/"
 
   livecheck do

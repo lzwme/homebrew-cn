@@ -1,8 +1,8 @@
 class Joern < Formula
   desc "Open-source code analysis platform based on code property graphs"
   homepage "https://joern.io/"
-  url "https://ghfast.top/https://github.com/joernio/joern/archive/refs/tags/v4.0.695.tar.gz"
-  sha256 "bca3d88b6d389fe00c2f697224bbc54220f07bbee441b65f3e95c9588235b892"
+  url "https://ghfast.top/https://github.com/joernio/joern/archive/refs/tags/v4.0.697.tar.gz"
+  sha256 "5d44fba50da452971d614e5f94018cc996230aa1252970966170b32bfa021620"
   license "Apache-2.0"
 
   livecheck do
@@ -12,12 +12,12 @@ class Joern < Formula
   end
 
   bottle do
-    manifest_sha256 "08017cde73ef40e19e1fc95ebe5e8de22d0ea70de242a0170376be28f8018e77"
-    sha256                               arm64_golden_gate: "93864560d1d340c5a280dc788934127e8d3fed8c9955209313ae266eb1560f63"
-    sha256                               arm64_tahoe:       "93864560d1d340c5a280dc788934127e8d3fed8c9955209313ae266eb1560f63"
-    sha256                               arm64_sequoia:     "b285ad299d7175420ca9aa3f996b0b65c898bae2e4b5d9bb341fc77e18c17adb"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "0cb9c4fadc4265a37f169640c23d2b19ad305aa223e82e07828f3650978f7ff9"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "153b50fe0d05f18703877072f0e8442d54375fd64555f97f6e2c4717fca5404d"
+    manifest_sha256 "2b0b3b4abf887f55ca92d85ca7001f60be591791f8f6e37a152dc47c44c3ab79"
+    sha256                               arm64_golden_gate: "17be61a2cb18fe27399c9c519f43493aeddb4b1a02567c44ff3f4071f6480aea"
+    sha256                               arm64_tahoe:       "1dc7d0c0e3b2149cc13d2b2b964ed59c5f4f0ef1b021ea859b3985ebc0b9c426"
+    sha256                               arm64_sequoia:     "8be4fad443a5288be9953b3bca30f9cce495f54d6bc5c54c7a9f979b3274c0e8"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "d308cfe4b209a6daa8d2147a8680a94649b4a0b6174af2ecac6128e1fb6cb9be"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "b87028d1890b59a7cb6c29dc84db588233f3fda9ba0eb3cd2ad4db7815a1a8aa"
   end
 
   depends_on "sbt" => :build

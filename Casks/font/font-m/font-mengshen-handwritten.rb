@@ -1,10 +1,11 @@
 cask "font-mengshen-handwritten" do
-  version "2.0.0,20261128-170155"
-  sha256 "b2ad4d1f4372a98ba4d82d7441ec11538a421822213f076fd0a4699a1eb2efaf"
+  version "2.0.0,20261202-152845"
+  sha256 "498c24f812923ae2f66cc85c1d3c1bffb97bd5ce960b5d42a396ed279e4d5841"
 
   url "https://ghfast.top/https://github.com/MaruTama/Mengshen-pinyin-font/releases/download/v#{version.csv.second}/Mengshen-Handwritten.ttf"
   name "Mengshen Pinyin Handwritten"
   name "萌神拼音 手写体"
+  desc "Handwriting-style Chinese font with pinyin pronunciation guides"
   homepage "https://github.com/MaruTama/Mengshen-pinyin-font"
 
   livecheck do

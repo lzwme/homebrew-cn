@@ -1,9 +1,9 @@
 cask "droid" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.23.0"
-  sha256 arm:   "843c27898e2715f2d42c0715a4446427d874fb68219d16c0be7aedfc7c6f603e",
-         intel: "32322286f820c0feb4267202dea51073c3daafd4c8ea8127682e150b87dff5f0"
+  version "1.25.0"
+  sha256 arm:   "e10502f0dec90d5e3e739ce83f5aa3d913e8806a63559eed4017560fb9a37250",
+         intel: "0b067d37e9d5a62d7194e955938fff6b3425d625952a43ad19e6dbfbd1dc57af"
 
   url "https://downloads.factory.ai/factory-cli/releases/#{version}/darwin/#{arch}/droid"
   name "Droid"

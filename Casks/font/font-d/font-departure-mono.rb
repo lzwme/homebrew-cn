@@ -4,6 +4,7 @@ cask "font-departure-mono" do
 
   url "https://ghfast.top/https://github.com/rektdeckard/departure-mono/releases/download/v#{version}/DepartureMono-#{version}.zip"
   name "Departure Mono"
+  desc "Monospaced pixel typeface inspired by early computer interfaces"
   homepage "https://github.com/rektdeckard/departure-mono"
 
   font "DepartureMono-#{version}/DepartureMono-Regular.otf"

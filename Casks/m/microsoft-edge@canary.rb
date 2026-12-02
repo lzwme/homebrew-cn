@@ -1,6 +1,6 @@
 cask "microsoft-edge@canary" do
-  version "160.0.4426.0,df19a0c7-718f-40f2-9fb9-35d8797734a6"
-  sha256 "35f39f5b8139a0419d722c9b951a1e25117b7b710d05c135e95cf9d3cd97073b"
+  version "160.0.4439.0,bb7ef19f-4fdb-44f1-8869-75b69198adbe"
+  sha256 "f4ffe8498a4538f3525ebe122c03fd27005e8e093617f2b05e6dbf8077230eae"
 
   url "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/#{version.csv.second}/MicrosoftEdgeCanary-#{version.csv.first}.dmg"
   name "Microsoft Edge Canary"

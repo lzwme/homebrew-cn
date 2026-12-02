@@ -4,6 +4,7 @@ cask "font-edlo" do
 
   url "https://ghfast.top/https://github.com/ehamiter/Edlo/archive/refs/heads/master.tar.gz"
   name "Edlo"
+  desc "Monospaced programming typeface"
   homepage "https://ehamiter.github.io/Edlo/"
 
   font "Edlo-master/edlo-nerd-font.ttf"

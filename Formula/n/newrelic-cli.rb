@@ -1,8 +1,8 @@
 class NewrelicCli < Formula
   desc "Command-line interface for New Relic"
   homepage "https://github.com/newrelic/newrelic-cli"
-  url "https://ghfast.top/https://github.com/newrelic/newrelic-cli/archive/refs/tags/v0.117.2.tar.gz"
-  sha256 "300f8094c75471af11e72aace6f01200a51acf1477475eb8b44b8a0b828bad6d"
+  url "https://ghfast.top/https://github.com/newrelic/newrelic-cli/archive/refs/tags/v0.117.4.tar.gz"
+  sha256 "959afebc94672c6e4ae748e95a15c5c6977eea197bb9e7fab66366f725425f88"
   license "Apache-2.0"
   head "https://github.com/newrelic/newrelic-cli.git", branch: "main"
 
@@ -12,12 +12,12 @@ class NewrelicCli < Formula
   end
 
   bottle do
-    manifest_sha256 "afa98bdec53bcec3a47691fcb42ac0ea18780fd7c013c0794e47575df2625490"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "acd47ff1cb9aa58aead324a14b5532d5e73cac1463d04f4f4166b09a5a31f003"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4f3bd22224a0bcd46b056d34821eb3d012c5cfaf8ec0e3f0274ec4f58767d1c7"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1ef944618086ca32391689b16a4ba3f97f06a08ad82bfa9997aa538be97f2541"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "aa30a30835f6b04bbf2c15f73657c8d47ff0b21ff823b52649cb344182f5969d"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "403065733bd6c94590df1d1c7e60e3232c005e9ec932b72a4a2781ec7b291838"
+    manifest_sha256 "c64da9dd48916c1ff2a7aee3a2feb8d13cc16ef8b4d82a327d5d7d9868943eed"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "87415f7953bc0b9485b74895a2b10c4ace04885926670b87374de5819bbc4857"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e189676dfa6da8a11b1749eb9285c3a6447d023384c8277c97143c9ad3ed5885"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "db4edd7c12d28deaef12e37aa81b7b6b5e95b9d4e784aece5a832453eb2a002c"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "6031c513d08a20114afd9d20452d20587cff471686e2f37337c64f02414aa40c"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "4043efb1ea268f6dd3c6071fcff5e420c693b2dcc0ffe079a3965301ff2f10ea"
   end
 
   depends_on "go" => :build

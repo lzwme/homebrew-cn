@@ -1,5 +1,5 @@
 cask "fxfactory" do
-  version "9.0.7,8730"
+  version "9.0.8,8781"
   sha256 :no_check # required as upstream package is often updated in place
 
   url "https://files.fxfactory.com/fxfactory/FxFactory-#{version.csv.first}-#{version.csv.second}.zip"
@@ -32,8 +32,11 @@ cask "fxfactory" do
             ]
 
   zap trash: [
+    "/Library/Application Support/FxFactory",
+    "/Library/Frameworks/FxFactory.framework",
     "~/Library/Application Scripts/com.fxfactory.FxFactoryService.pluginkit",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.fxfactory.fxfactory.sfl*",
+    "~/Library/Application Support/FxFactory",
     "~/Library/Caches/com.fxfactory.FxFactory",
     "~/Library/Preferences/com.fxfactory.FxFactory.plist",
     "~/Movies/Motion Templates.localized",

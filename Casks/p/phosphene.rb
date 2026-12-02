@@ -1,6 +1,6 @@
 cask "phosphene" do
-  version "1.11.6"
-  sha256 "0d8d0f327d37210ed6af16f44edf418a86b4faba44585219e99ef2b9c90abaf7"
+  version "1.12.0"
+  sha256 "978b4569e13529661ecca8f9411f99aaa3ee5fa65abc5986027f9a4a0f83fabf"
 
   url "https://ghfast.top/https://github.com/kageroumado/phosphene/releases/download/v#{version}/Phosphene-#{version}.dmg"
   name "Phosphene"
@@ -15,6 +15,7 @@ cask "phosphene" do
 
   zap trash: [
     "~/Library/Application Scripts/glass.kagerou.phosphene.extension",
+    "~/Library/Application Support/Phosphene",
     "~/Library/Caches/glass.kagerou.phosphene",
     "~/Library/Containers/glass.kagerou.phosphene.extension",
     "~/Library/Containers/glass.kagerou.phosphene.wallpaper-extension",

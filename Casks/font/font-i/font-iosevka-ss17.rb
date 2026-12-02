@@ -4,6 +4,7 @@ cask "font-iosevka-ss17" do
 
   url "https://ghfast.top/https://github.com/be5invis/Iosevka/releases/download/v#{version}/SuperTTC-IosevkaSS17-#{version}.zip"
   name "Iosevka SS17"
+  desc "Monospaced coding typeface with Recursive Mono letterforms"
   homepage "https://github.com/be5invis/Iosevka/"
 
   livecheck do

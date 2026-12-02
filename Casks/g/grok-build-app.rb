@@ -1,13 +1,13 @@
-cask "cursor" do
+cask "grok-build-app" do
   arch arm: "arm64", intel: "x64"
   os macos: "darwin", linux: "linux"
   url_end = on_system_conditional macos: "zip", linux: "AppImage"
 
-  version "3.32.10,0d3b96e46ce65af82ed74bc6f14883b33e1a0597"
-  sha256 arm:          "2b63ad0736948f2f055c9d7e0e5dcef675292f3b64a385ef179a7ba8d29856d7",
-         intel:        "b6310c7c98273cbfbb20fb606290c6a164bc2b150fb16f1c684d85585f129b86",
-         arm64_linux:  "5eecf55ac5770855c495c8fcaf359bd47ba4951046846c26381d93febe1ab8e4",
-         x86_64_linux: "498d306a78afaa07147b188e86ce11a942d0988471c914f27ccce928d8fb888a"
+  version "3.32.25,d3b7354f6e7809088c6623719f50cfbdf33a048f"
+  sha256 arm:          "9dbdbda229c01401b103edf02b60919614301fd1e53a0200254a7bb247a35262",
+         intel:        "8089b8061e9c6e2c0483bcdbc36953c058f9a639d60524fcd50b2c6dd41261f8",
+         arm64_linux:  "55136a333978dc01fe6d3031b83b93538f7c3994e0912e3429728b87eb969490",
+         x86_64_linux: "110d123ca92cca7b9969b884acde970d4798355774aff75dcf576d9743374ab0"
 
   on_macos do
     url "https://downloads.cursor.com/production/#{version.csv.second}/#{os}/#{arch}/Cursor-darwin-#{arch}.#{url_end}"
@@ -15,8 +15,9 @@ cask "cursor" do
     auto_updates true
     depends_on macos: :monterey
 
-    app "Cursor.app"
-    binary "#{appdir}/Cursor.app/Contents/Resources/app/bin/code", target: "cursor"
+    app "Grok Build.app"
+    binary "#{appdir}/Grok Build.app/Contents/Resources/app/bin/code", target: "cursor"
+    binary "#{appdir}/Grok Build.app/Contents/Resources/app/bin/grok-build"
 
     zap trash: [
       "~/.cursor",
@@ -48,6 +49,7 @@ cask "cursor" do
     ]
   end
 
+  name "Grok Build"
   name "Cursor"
   desc "Write, edit, and chat about your code with AI"
   homepage "https://www.cursor.com/"

@@ -1,20 +1,20 @@
 class SshVault < Formula
   desc "Encrypt/decrypt using SSH keys"
   homepage "https://ssh-vault.com/"
-  url "https://ghfast.top/https://github.com/ssh-vault/ssh-vault/archive/refs/tags/1.3.11.tar.gz"
-  sha256 "7688b17f273e96f4f432046fadd4b4760b075de50537d3bfa76b338600ecc311"
+  url "https://ghfast.top/https://github.com/ssh-vault/ssh-vault/archive/refs/tags/1.4.0.tar.gz"
+  sha256 "7ed259405a660ba9cd60f3edb537459aec4fb3457ac79ba429238711614fbdcf"
   license "BSD-3-Clause"
   head "https://github.com/ssh-vault/ssh-vault.git", branch: "main"
 
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "3eb23cf409b57fd4534bd96244bdbefac1b89104fec21c6bd1d1bce3f1fcd713"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f49e24045d0c6e1427d137182273dd34629e9ef2c2ca70f55b81f20bf30abde5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e32e95958180ca82c9c5ca0ffc35222cadd2f7f1ff35cdaccd6c9d52dfcb469d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ad93673a81ca3bd999bfd02b68ec1a0d45525e292bb6d32d3121bafd22295009"
-    sha256 cellar: :any,                 arm64_linux:       "b64717a634035b6b737a1e2c72169861c65c0865d1564114ff3f8f50900031c0"
-    sha256 cellar: :any,                 x86_64_linux:      "93fd1a26ebe8b485186d1903f7faca814b664ed7af39694626d42bf39f55e93c"
+    manifest_sha256 "c611322ed24b5a9e3069031010de7cb722a16d61b179b48d6981b085fd59b70a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "212b8780cc463e68f1f3a9b672e9982ecd30b953b4a3a297d5603d6fe6722b8f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "39643caeebf590dcd64cd2f07041ebcd030dd300cd3519eef299504518db519a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "aafc14074a550fac8bc1f0fad5d8cb4a8788ee4c2b670b8acdb92f3df6ca1d3e"
+    sha256 cellar: :any,                 arm64_linux:       "c328f526632a9a1b2b344a6b25641d7a05674fc9f9e7871d7e5583f666c6ed1c"
+    sha256 cellar: :any,                 x86_64_linux:      "c7b7141e6eedf050427c14abd19bf822880aaa20d5823feba975994d860f360e"
   end
 
   depends_on "rust" => :build

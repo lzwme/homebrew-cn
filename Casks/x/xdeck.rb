@@ -1,6 +1,6 @@
 cask "xdeck" do
-  version "3.4"
-  sha256 "27ae8ff0141c533bd1b6cdc1d6865663762a7513f58a314ee989afdea4a8674e"
+  version "3.6"
+  sha256 "49f95260fdcf26d58e0997df5f6e5fca805ace94a829c72447aaefe98f0fa45b"
 
   url "https://ghfast.top/https://github.com/morishin/XDeck/releases/download/#{version}/XDeck-#{version}.zip"
   name "XDeck"
@@ -11,5 +11,8 @@ cask "xdeck" do
 
   app "XDeck.app"
 
-  zap trash: "~/Library/Containers/me.morishin.XDeck"
+  zap trash: [
+    "~/Library/Application Scripts/me.morishin.XDeck",
+    "~/Library/Containers/me.morishin.XDeck",
+  ]
 end

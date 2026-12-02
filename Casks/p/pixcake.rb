@@ -1,9 +1,9 @@
 cask "pixcake" do
   arch arm: "_arm64"
 
-  version "10.1.0-343"
-  sha256 arm:   "d621f72dfc2a3c703cc7dee7bf70fb9c5286dd429aca0a04419e3e6c39ddd4a4",
-         intel: "b21f58490d36bfb976e2ba9dbeab943351330aedf4efaed90cb0a531cf5ffb54"
+  version "10.2.0-183"
+  sha256 arm:   "071b07a285c473e07fdaac81d9e995c7f0cf0eb939ef6cbccb15dd6ddc41d176",
+         intel: "b663c01f2b8f9d8ed6dba891b34a78f45d4e39cdedd6a9233ae71432575919d0"
 
   url "https://download.pixcakeai.com/package/#{version}/%E5%83%8F%E7%B4%A0%E8%9B%8B%E7%B3%95-#{version}#{arch}.dmg"
   name "像素蛋糕"

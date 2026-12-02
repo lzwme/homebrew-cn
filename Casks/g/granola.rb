@@ -1,6 +1,6 @@
 cask "granola" do
-  version "7.853.5"
-  sha256 "c864eefcba0f314afbe7e50634fd485ed7372157f9d902006e8fab131cd5cd54"
+  version "7.891.3"
+  sha256 "88a83e527ecb87db702e0fed6c05a646a3fc6ea4555e91ae35c496fb77cd878d"
 
   url "https://dr2v7l5emb758.cloudfront.net/#{version}/Granola-#{version}-mac-universal.dmg"
   name "Granola"

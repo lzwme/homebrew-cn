@@ -3,18 +3,18 @@ class CyclonedxPython < Formula
 
   desc "Creates CycloneDX Software Bill of Materials (SBOM) from Python projects"
   homepage "https://cyclonedx.org/"
-  url "https://files.pythonhosted.org/packages/13/91/f1a2a75a5dbbada2404de3117f0a0c544727382bc1352013ee1ba15ec015/cyclonedx_bom-9.0.0.tar.gz"
-  sha256 "23394e24ff47bbf4c614e8a7d5ca5e18c64869a091f7e35f3baa2faea2390972"
+  url "https://files.pythonhosted.org/packages/04/10/1bb3a27c78e7508e30a6d444cdb7f059abf6a2579f164884c67fa3a5dd90/cyclonedx_bom-9.0.2.tar.gz"
+  sha256 "0a5ef63f9e22fd68058fa775666cfd5c77b5764911e56f2094f6d0ffad81973d"
   license "Apache-2.0"
   head "https://github.com/CycloneDX/cyclonedx-python.git", branch: "main"
 
   bottle do
-    manifest_sha256 "310d228e9d5357cca63a994265b3d7e5e0ea38183728f6bf7c1f8c4e73f5d223"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "843e8b699a880ea9e05f68c01f709209a42193fece0e34d734597ce525fef4b4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3c2e434787fcd4f4721338761bb13fc95997d707d072c106d01aa00433765296"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fc35b01a25bff5573d05ad0024780fa938929d7ed4f26c1c08e442005917ef93"
-    sha256 cellar: :any,                 arm64_linux:       "fa5bf44319b681d817b3005f36a7b8f57d08009177fd9b05402694cad9eef78d"
-    sha256 cellar: :any,                 x86_64_linux:      "42931aafb802788e01df44b91a29f70679f67fdd0d946cf5299590cda5b104d9"
+    manifest_sha256 "3d1cf9efcd2a20b0ab992d797135b2adb938a9751e18171a7084f799aa9fe0f6"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "eda242dd04f43a6cd174ddf6df93b1f7d9c139eaefcb20b095874321f26432f3"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6da249184fbd15ab46f995650aaea3777ca087bbf570d8d575177e6d7bdaf9f5"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e9f0f5e30fb3ed6b7e0db4b6ea96542bfe9d09176bee236f42bfbba740d6a68f"
+    sha256 cellar: :any,                 arm64_linux:       "5e0fb7148817bebd29a9e4aa454aee9c8ef8b9fe41540a719d4f7f67ec2d82e4"
+    sha256 cellar: :any,                 x86_64_linux:      "d9bd422eadaab6316c2a7eab413d3af5ca1a39621257f164c70538f61ff3b391"
   end
 
   depends_on "python@3.15"
@@ -46,8 +46,8 @@ class CyclonedxPython < Formula
   end
 
   resource "cyclonedx-python-lib" do
-    url "https://files.pythonhosted.org/packages/17/40/6509e6cfd7f2f3255501690f46375fdd224949e21fd1e96f4f4c8a9041b1/cyclonedx_python_lib-11.12.0.tar.gz"
-    sha256 "16767c4039de90c04e9f03348f8f0ed4b8ff842eaa7eefcad3a95685f970dacf"
+    url "https://files.pythonhosted.org/packages/db/01/8f498378c712632b3f4d022c464412831ebf3485516f3cbf0e8e1cf08062/cyclonedx_python_lib-11.14.0.tar.gz"
+    sha256 "c8b4bf9c27c560e501b2070bb3f2513b653d65351e8516ae88fe3788efda30b9"
   end
 
   resource "defusedxml" do
@@ -96,8 +96,8 @@ class CyclonedxPython < Formula
   end
 
   resource "lxml" do
-    url "https://files.pythonhosted.org/packages/23/ad/28ecd7cb894d172f3c9c80a075eeeb2017ac62e3632cee05a5f9493547eb/lxml-6.1.3.tar.gz"
-    sha256 "45222d94ddd511536f3b2f7d9deae3b2339b4ce0f075f1ca25703b07cad9dd21"
+    url "https://files.pythonhosted.org/packages/7c/b6/bf9f4746ced527642368ca56a9afe7f8c640fbf672c0f3d64d90f3d4a11f/lxml-6.2.1.tar.gz"
+    sha256 "6cb01e7459e7a99d0e446ef323ec4e2c50549407d606756d1ed5f3e0dc82b8c6"
   end
 
   resource "packageurl-python" do
@@ -106,8 +106,8 @@ class CyclonedxPython < Formula
   end
 
   resource "packaging" do
-    url "https://files.pythonhosted.org/packages/7d/fa/3944b40b07da9ce895c0e6303a5ab7d53da063554f534556b134a54d6093/packaging-26.3.tar.gz"
-    sha256 "94edc256424af38762eb31306eed28beb9f0efc50a8837492c9d6fd6004aed79"
+    url "https://files.pythonhosted.org/packages/c3/75/ffb1dc0ed12352139fb4ca0e3fde4325a23e3d0f3f40efe89717bc4f557b/packaging-26.4.tar.gz"
+    sha256 "c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a"
   end
 
   resource "pip-requirements-parser" do

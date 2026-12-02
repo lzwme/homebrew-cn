@@ -1,8 +1,8 @@
 class Vtcode < Formula
   desc "CLI Semantic Coding Agent"
   homepage "https://vinhnx.github.io"
-  url "https://static.crates.io/crates/vtcode/vtcode-0.185.3.crate"
-  sha256 "a467d1026eef4d5bf530bcc5d5c1b36d523076c5f2f0081e398b41c8e8b9a781"
+  url "https://static.crates.io/crates/vtcode/vtcode-0.186.0.crate"
+  sha256 "7838b086343f791c80c0060353ad78ba51deffba09a3e971e6ce5df7c2da8cf4"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/vinhnx/vtcode.git", branch: "main"
 
@@ -11,12 +11,12 @@ class Vtcode < Formula
   end
 
   bottle do
-    manifest_sha256 "01b9d4626bf2ddf86c64ecfb168d71e50f0ffaaac1051ae742ac8e8752a037f6"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "74cf21d91d23e9597e334232901915e05442c71bc5e3a9f435d63b2c4dccbb1a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "806643345abd2c0b37d100d7bafdbc6616cab988d772d32a42b8c7931dc04648"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1499b802aee82510cc7d87ba8cee65d9999876874ebcc34fe758940b6180d809"
-    sha256 cellar: :any,                 arm64_linux:       "952be815d3dbf474a7d47b6863750b40fc1886080139c97dfa8449ae361b5559"
-    sha256 cellar: :any,                 x86_64_linux:      "6bd7b05ce88aecc83b202e1d7124edbf62c087290a9ac9d916fa80d780ac35d9"
+    manifest_sha256 "845d581eb885869741fdf06db29b8b31ca508dbe95b9d24764cd146999060d8b"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e4de909d90b621c780cbdd656ff2b3ff975d2f3a79436827b9f9f315eeeb0cf2"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "06cfc5f704a07552f04c2901484e3f1da147e44c6b2dd03d67a3e393d975b63d"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "52451f5b43cb2c548daa59bf3c81ea9f80ae7704f308b4cf993207c4101b8f7a"
+    sha256 cellar: :any,                 arm64_linux:       "dab3fb8722ce8e20ca01d58fc30ed662f9388dcd0941b448d0389e930dc2b308"
+    sha256 cellar: :any,                 x86_64_linux:      "f95c12e5c0b1bcea67dda982b02431e0277248a0ede4a9afd12659a44d30da6c"
   end
 
   depends_on "pkgconf" => :build

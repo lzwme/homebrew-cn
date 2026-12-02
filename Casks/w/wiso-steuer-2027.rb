@@ -1,6 +1,6 @@
 cask "wiso-steuer-2027" do
   # NOTE: "2027" is not a version number, but an intrinsic part of the product name
-  version "34.00.1600"
+  version "34.01.1960"
   sha256 :no_check
 
   url "https://download.buhl.de/ESD/Steuer/2027/WISOSteuer2027.dmg"
@@ -25,6 +25,7 @@ cask "wiso-steuer-2027" do
     "~/Library/Caches/com.BuhlData.WISOsteuerMac2027",
     "~/Library/HTTPStorages/com.BuhlData.WISOsteuerMac2027",
     "~/Library/Preferences/com.buhldata.WISOsteuerMac2027.plist",
+    "~/Library/Preferences/com.BuhlData.WISOsteuerMac2027.sparkle.plist",
     "~/Library/Saved Application State/com.BuhlData.WISOsteuerMac2027.savedState",
     "~/Library/WebKit/com.BuhlData.WISOsteuerMac2027",
   ]

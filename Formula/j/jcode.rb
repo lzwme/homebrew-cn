@@ -1,22 +1,25 @@
 class Jcode < Formula
   desc "AI coding agent harness for the terminal"
   homepage "https://jcode.sh"
-  url "https://ghfast.top/https://github.com/1jehuang/jcode/archive/refs/tags/v1.1.8.tar.gz"
-  sha256 "a3c4b81094ea946747a6fcb3b2a6fe288182ad375d90cdad77cb333ddf817da3"
+  url "https://ghfast.top/https://github.com/1jehuang/jcode/archive/refs/tags/v1.3.2.tar.gz"
+  sha256 "e1413181429d2574bb0d12aa79b4cead7719a125fc2b5b327eef4690d4f1209a"
   license "MIT"
 
+  # There can be a notable gap between when a version is tagged and a
+  # corresponding release is created, so we check the "latest" release instead
+  # of the Git tags.
   livecheck do
     url :stable
-    regex(/^v?(\d+(?:\.\d+)+)$/i)
+    strategy :github_latest
   end
 
   bottle do
-    manifest_sha256 "45c2dfa3504e1c6c87d4d4804b01395d0b9f540ef0427441a1b3023da767a364"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "21bc226ab6dcd42a39e4279edaf429c95221329e0f4015f85b0ad7f008bcc0ab"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a3d2a9f1ca851e08e94d4fdf29f6d1df8c8066ba657f926d644b9bc15f11ed38"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ab0f175c0eb3b7e3a11f1254dfa3bfa0d09ea4bd08ecff5aae1dfc9f0f1a559a"
-    sha256 cellar: :any,                 arm64_linux:       "274a7b750d7aff1ea15f5418b697c8d66fb184de2a6ef767927ea63f75f5cc2e"
-    sha256 cellar: :any,                 x86_64_linux:      "037c18dd4e85d57785dd77b9d703eef6656227c0bb75991d90008adc13af465e"
+    manifest_sha256 "4d3ece35e1e7449672b114280e773400c2efa0b0219f99efea15a34306ab8950"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cad6653cefc6ebf5e343f9317063d148dd74c0fb725a7b111991a544215547aa"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "197e02ff34138992376e969331f0884e4911b4244037395c161465ede36be405"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f09ac39ee42c65f33de7b23465761db5e016a005eb8b31044a39c0f8949a6970"
+    sha256 cellar: :any,                 arm64_linux:       "41c0d3272d9d2e3136dd27c44604c6af7bc8739846ae7c55704b29355040609b"
+    sha256 cellar: :any,                 x86_64_linux:      "3e9062e64455d93e2be04394d4fd7f13f33378d4415449c44b4ed9769f6a9427"
   end
 
   depends_on "cmake" => :build

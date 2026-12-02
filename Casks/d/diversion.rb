@@ -1,9 +1,9 @@
 cask "diversion" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.6.1552"
-  sha256 arm:   "d3d6502647e8949e7ff213ae26cc9e100d727a25154488123b18741ec07d27f0",
-         intel: "b70bf0cdbe495d79997141799b3e74b99fc80a6faf9625146b1a86be7fda6e97"
+  version "1.6.1635"
+  sha256 arm:   "7099a95413b4638cc4e22c4e6549994d7653ae2a4fe4ed6686e74243e4ed1d47",
+         intel: "4b6b2cd62a21d63141a0bff846efe25e18690970cf7b7a87c23d29bfd7e78311"
 
   url "https://get.diversion.dev/update/dv/v#{version}/darwin-#{arch}.gz"
   name "Diversion CLI"
