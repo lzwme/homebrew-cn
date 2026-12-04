@@ -4662,6 +4662,7 @@ Homebrew-homebrew-core/Formula/m/m4ri.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/m/m4rie.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/m/m68k-elf-binutils.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/m/m68k-elf-gcc.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/m/maas-client.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/m/mabel.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/m/mac-cleanup-go.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/m/mac-cleanup-py.rb, Homebrew/homebrew-core, 0
@@ -7211,6 +7212,7 @@ Homebrew-homebrew-core/Formula/s/somalier.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/s/somo.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/s/sonar-completion.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/s/sonar-scanner.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/s/songrec.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/s/sonic.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/s/sonobuoy.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/s/sophus.rb, Homebrew/homebrew-core, 1
@@ -9429,7 +9431,6 @@ Homebrew-homebrew-cask/Casks/c/cate.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/c/catlight.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/c/cavalry.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/c/cave-story.rb, Homebrew/homebrew-cask, 0
-Homebrew-homebrew-cask/Casks/c/cc-pocket.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/c/cc-switch.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/c/ccleaner.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/c/ccmenu.rb, Homebrew/homebrew-cask, 1
@@ -14330,6 +14331,7 @@ Homebrew-homebrew-cask/Casks/n/netron.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/n/netspot.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/n/netviews.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/n/network-radar.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/n/network-share-mounter.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/n/network-weather.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/n/netxms-console.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/n/nexonplug.rb, Homebrew/homebrew-cask, 0
@@ -15176,6 +15178,7 @@ Homebrew-homebrew-cask/Casks/r/revpdf-editor.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/r/rew.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/r/rewind.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/r/rewritebar.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/r/rex-app.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/r/rhino-app.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/r/ricochet-refresh.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/r/ricoh-theta.rb, Homebrew/homebrew-cask, 0
@@ -15558,6 +15561,7 @@ Homebrew-homebrew-cask/Casks/s/sourcegit.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/sourcenote.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/sourcetree.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/sourcetree@beta.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/s/sozoro.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/space-capsule.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/space-rabbit.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/space-saver.rb, Homebrew/homebrew-cask, 0

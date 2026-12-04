@@ -1,18 +1,18 @@
 class Asc < Formula
   desc "Fast, lightweight CLI for App Store Connect"
   homepage "https://asccli.sh"
-  url "https://ghfast.top/https://github.com/rorkai/App-Store-Connect-CLI/archive/refs/tags/7.10.0.tar.gz"
-  sha256 "0169f2bb79ac02e0d1aae07d7680180c30bc0b5de3685d2a1adc410d9c2288d9"
+  url "https://ghfast.top/https://github.com/rorkai/App-Store-Connect-CLI/archive/refs/tags/7.12.0.tar.gz"
+  sha256 "464aa07d171470fe867eaa343a02c4f212c3d5e5976f6a744cb826fa4d34c965"
   license "MIT"
   head "https://github.com/rorkai/App-Store-Connect-CLI.git", branch: "main"
 
   bottle do
-    manifest_sha256 "04a721ca6592eab338cf3d08cc5aa4e2811e2a01e6a80c1d04f2756071bd5892"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ab49f27ba6e39cc5cf7fb54b0d481935d85c9225e14b830a44556dedef49251f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2932686d604fcf4dd84b8552f6bc97b3496d947531014899d671089ad53feeae"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "410a8f34e89c9572e525b643e9d3be2c1fc62ea9c3de240a5e3725a9de1490a7"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "0ad30c86fcd3b19ced946130260cafa09b902b3ed127cf26d0684bf0a44572e2"
-    sha256 cellar: :any,                 x86_64_linux:      "75fde06ace1218fb2eaa4efac767a6a1626dd7c0e4284c0a71a9b6a0760e57e7"
+    manifest_sha256 "10a6bea146839883676132b99ef7fd546636e46ca7904ba99717fbc810021c6d"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6185685c82538e1cedf01b475dbee5faab03f19f6ee526e2d0fcaed78da76a44"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d3e504c5bdace9523f178f3978ba9ebc677c243c6d59a58a0d43048e87d7ba9c"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5a57d64e36eb75725963f9420e121862998dce98b99c2c95f6eb5a7263f75e20"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "2460f7b4623d2c8c0f07b4a5316067b6aee0c96940ad6a1f3a0d7f8780cf79da"
+    sha256 cellar: :any,                 x86_64_linux:      "e9f3f524f3895dbaf61c228d4fb6e3b8290bf16fa2a3d101d7870244d9b65630"
   end
 
   depends_on "go" => :build

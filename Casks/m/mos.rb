@@ -1,6 +1,6 @@
 cask "mos" do
-  version "4.2.1,20260531.1"
-  sha256 "2ea69e96f092e44dada93a55bda1cddab3329c527bbd5f06e00dfb78e953960a"
+  version "4.4.1,20261204.4"
+  sha256 "afe26832ecc154bf85d7c44e112f6c2baf3d6a42adcea9fed3e2603b0caf6c35"
 
   version_suffix = "-#{version.csv.second}" if version.csv.second
   url "https://ghfast.top/https://github.com/Caldis/Mos/releases/download/#{version.csv.first}/Mos.Versions.#{version.csv.first}#{version_suffix}.zip"

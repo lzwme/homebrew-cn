@@ -1,8 +1,8 @@
 class KosliCli < Formula
   desc "CLI for managing Kosli"
   homepage "https://docs.kosli.com"
-  url "https://ghfast.top/https://github.com/kosli-dev/cli/archive/refs/tags/v2.61.1.tar.gz"
-  sha256 "290520ce62145b65a7c7cc017b341b9a6708cd21822f1687a3d1ce6631012ad6"
+  url "https://ghfast.top/https://github.com/kosli-dev/cli/archive/refs/tags/v2.62.1.tar.gz"
+  sha256 "ddbe48876c819c2d716ebb1831947147fa0db4fe759b4c4df70facfe54254fee"
   license "MIT"
   head "https://github.com/kosli-dev/cli.git", branch: "main"
 
@@ -12,12 +12,12 @@ class KosliCli < Formula
   end
 
   bottle do
-    manifest_sha256 "a0fb840ede55321c39b93803c9b0b871e355d8065fc338241ac3e09630625d97"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "eda1e3a8ffe58237bfcde4846dedd72758d0eb2b7b8e1512d484c06cf07e12e8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f96ef36b697a2ace8fd7529b198aaab480eb17976f03ef132b86ef9a5d420fcd"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1569d46776d2e9785d3728e298d17d36d4dcc02a34f92b7326a12cb4c20b5f44"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "27292dcf87df994914196d796d8b43863302adc8f7d3c181fa71582ad62b2502"
-    sha256 cellar: :any,                 x86_64_linux:      "a7cb3d71e3edbfdca52232ee67eac6302b01620ed118568b5989410c4f3bd5f4"
+    manifest_sha256 "dcc03e373504bb5ec03c8b5cfd4f6e927d039067bf0282f944b0fbc13e1c41fc"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ba10340beadd94d5b252f1d553de9bfa5b982517a7307f9f305cf1466526ac75"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "80fdb9a56f138aaf4b96d513a43ba59d158ca7bc4074609e88bbbf0907577ca1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2bf8f6d8031c90401b34008077088a8dd9dfe5c4a8841bb86c20148063d490f7"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "75a80b899cecd5eaffc262856502ead0b80addeda52a51bc0973b2acdee23b7a"
+    sha256 cellar: :any,                 x86_64_linux:      "9ea94277089eb9543bb8c903c4bca236d438ca4d402f0f8ea6a7ef9be97a889a"
   end
 
   depends_on "go" => :build

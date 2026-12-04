@@ -1,6 +1,6 @@
 cask "kiwidesk" do
-  version "6.0.0"
-  sha256 "78bfdbb7c76b854adfd9acfd36c298c37a4986b709484838e4abb22dd9795312"
+  version "6.0.2"
+  sha256 "3cd551d4500b299c605d2fbee8654347d980a3923655199c27349a21c33e9a12"
 
   url "https://ghfast.top/https://github.com/KiwiCanopy/KiwiDesk/releases/download/v#{version}/KiwiDesk-#{version}.zip"
   name "KiwiDesk"

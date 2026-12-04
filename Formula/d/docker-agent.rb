@@ -1,18 +1,18 @@
 class DockerAgent < Formula
   desc "Agent Builder and Runtime by Docker Engineering"
   homepage "https://docker.github.io/docker-agent/"
-  url "https://ghfast.top/https://github.com/docker/docker-agent/archive/refs/tags/v1.168.0.tar.gz"
-  sha256 "c03e7361bcb44a7a06efbaa19472672080f588814884519255df1638eb4daf68"
+  url "https://ghfast.top/https://github.com/docker/docker-agent/archive/refs/tags/v1.169.0.tar.gz"
+  sha256 "8c7d5b93e0d456a588e1aaefef60641f7eba076b2c444a973a5cafbcfa9da48f"
   license "Apache-2.0"
   head "https://github.com/docker/docker-agent.git", branch: "main"
 
   bottle do
-    manifest_sha256 "1f83949395eb571b0d10cfbb38421c6959ef68c316f264a2dd92c20a6e1d7def"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cb19a56e621a00866a969ed0a4cf58087dce46f981a7c7f38ea28dd1e4b0e2f0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "532e8baa53fa2c2179a3e80adbf480a6cd604a1f8bd97f6e74c57c6ead6ed018"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4809d21b9f979658d2490465925a49976fdc461d8d6d2db6c191c14a951f2648"
-    sha256 cellar: :any,                 arm64_linux:       "b251b3137301c32481c5c13a06f45ab986108691d3f046d2fd6221a94ecf7169"
-    sha256 cellar: :any,                 x86_64_linux:      "99102340576295e475ca693a3c08f506901a6745fabf15387724000fd4684680"
+    manifest_sha256 "38cdacae24ce9f1d36a383b23a830a9227de032b981e8117fcb7ab007c9f45ce"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9a1cb22e1e4ea82ac6b1eb930b71f7886b1c998ec46e73f47e6e350319f45655"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "25b8a61649846b129ccf445ff734c612dca7df61004dfdc159689d3a716f015f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "11251f54ced7c328a28038a3c59bc9d9c0d694f5074a0cbed29129231542df87"
+    sha256 cellar: :any,                 arm64_linux:       "0f0b9aa8eb8f808e8f2cfc2f2ff7804362e3c9d384b5b9031c0c06c21f1a1dfb"
+    sha256 cellar: :any,                 x86_64_linux:      "bc1bef0c489b2855c97c9389fe1b4c49c49c03807a68a31accb5071d1317a3ff"
   end
 
   depends_on "go" => :build

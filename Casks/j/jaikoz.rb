@@ -1,7 +1,7 @@
 cask "jaikoz" do
   arch arm: "-m1"
 
-  version "12.6"
+  version "12.7"
   sha256 :no_check
 
   url "https://www.jthink.net/jaikoz/jsp/manualdownload/jaikoz-osx#{arch}.dmg"
@@ -20,6 +20,7 @@ cask "jaikoz" do
 
   zap trash: [
     "~/Library/Logs/Jaikoz",
+    "~/Library/Preferences/com.jthink.jaikoz.plist",
     "~/Library/Preferences/Jaikoz",
     "~/Library/Reports/Jaikoz",
     "~/Library/Saved Application State/com.jthink.jaikoz.savedState",

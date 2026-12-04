@@ -1,6 +1,6 @@
 cask "dockside" do
-  version "2.9.39"
-  sha256 "deb5bd402d4195afe611414a94213e11ebb76ff18f5cb834ca9169a2cbfc23ac"
+  version "2.9.41"
+  sha256 "9042d0ea9b465a8c01ca7b50f885ab7e03cfd4492634e07ed3815c6d721561ce"
 
   url "https://ghfast.top/https://github.com/PrajwalSD/Dockside/releases/download/v#{version}/Dockside.dmg"
   name "Dockside"
