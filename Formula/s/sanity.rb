@@ -1,17 +1,17 @@
 class Sanity < Formula
   desc "Command-line interface for Sanity"
   homepage "https://www.sanity.io/"
-  url "https://registry.npmjs.org/@sanity/cli/-/cli-8.37.1.tgz"
-  sha256 "fa7b46f1327ad164f894923ad7ab75c682fdef7235dfe77fa65c879fe2039ce5"
+  url "https://registry.npmjs.org/@sanity/cli/-/cli-8.38.1.tgz"
+  sha256 "62f0bc862fc55a91bfb8ffff177d91222e0688bcf9202d9736cb6e7481e6c955"
   license "MIT"
 
   bottle do
-    manifest_sha256 "76d7650dca1067976bb8df9ac1a48de0e098d20af7ba0e6df21bbdd438d6a65c"
-    sha256 cellar: :any, arm64_golden_gate: "d1d2a9f8fffeebec2f515b43ec7bbba422fa9648ea717f45f2214b44bc5042ee"
-    sha256 cellar: :any, arm64_tahoe:       "d1d2a9f8fffeebec2f515b43ec7bbba422fa9648ea717f45f2214b44bc5042ee"
-    sha256 cellar: :any, arm64_sequoia:     "d1d2a9f8fffeebec2f515b43ec7bbba422fa9648ea717f45f2214b44bc5042ee"
-    sha256 cellar: :any, arm64_linux:       "6a658426ca99c0d744e89a1bbf42ebb2c68db84a2d47e6d0725d0e04cbd2e2ad"
-    sha256 cellar: :any, x86_64_linux:      "0175733205db78f590cb5f33a3147ed8c2a6c8e331d40ad091251d0266ed7fe9"
+    manifest_sha256 "f08399a30e8de5f5d6db886e99b26285625e03eabde649a4886b77d4a170ff7c"
+    sha256 cellar: :any, arm64_golden_gate: "0b2bea75a90ca3ea1631eb67fa9e3bc85ab4699cedc966259b6c2eca19e0ef79"
+    sha256 cellar: :any, arm64_tahoe:       "0b2bea75a90ca3ea1631eb67fa9e3bc85ab4699cedc966259b6c2eca19e0ef79"
+    sha256 cellar: :any, arm64_sequoia:     "17175873ed1329822afe524a8bf118f90a5021b24e4472f615e936907855ef16"
+    sha256 cellar: :any, arm64_linux:       "b972fe182fad9b19c79760edf9d3f558dfa356905570169fc98f957c14f51735"
+    sha256 cellar: :any, x86_64_linux:      "41b7a7b33fe1730f184efe1c599b6555b43601bcdbc6ee823091b79afb338ca5"
   end
 
   depends_on "node"

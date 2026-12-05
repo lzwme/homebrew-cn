@@ -1,6 +1,6 @@
 cask "crest-browser" do
-  version "0.11.0"
-  sha256 "dce54987e098e6821acc4a9d2e6294e315dd7c76844f161d3f2478870a20c3a8"
+  version "0.12.0"
+  sha256 "7d4e4a174f6a04374fcdcbf704082ecd039918c07696f1b257e8f1091bfe405d"
 
   url "https://ghfast.top/https://github.com/crest-browser/Crest/releases/download/v#{version}/Installer-Crest-#{version}.dmg"
   name "Crest"
@@ -23,6 +23,7 @@ cask "crest-browser" do
     "~/Library/Application Scripts/SA6A94K2Y4.com.zack40x.crest",
     "~/Library/Application Support/Crest",
     "~/Library/Caches/com.pauldavis.crest",
+    "~/Library/Caches/Crest",
     "~/Library/Containers/com.zack40x.crest.safari",
     "~/Library/Group Containers/SA6A94K2Y4.com.zack40x.crest",
     "~/Library/HTTPStorages/com.pauldavis.crest",

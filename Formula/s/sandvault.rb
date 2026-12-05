@@ -1,15 +1,15 @@
 class Sandvault < Formula
   desc "Run AI agents isolated in a sandboxed macOS user account"
   homepage "https://github.com/webcoyote/sandvault"
-  url "https://ghfast.top/https://github.com/webcoyote/sandvault/archive/refs/tags/v1.44.0.tar.gz"
-  sha256 "ed0cd44b37785bc13a859961d42077bc37290f356d8eae23f121d81a935403ea"
+  url "https://ghfast.top/https://github.com/webcoyote/sandvault/archive/refs/tags/v1.45.0.tar.gz"
+  sha256 "009e7fe88fbb095697b66cf1070adba98d48cd9d6dd7304f85b9ce9c8f5dc6d9"
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "5bf63c53a597ac71c77c36f5e58a627acdedc4a5d745f52ef4fa2551b37557f1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "84d7f8b97eef45fc972081abf07e9070d04742e519a4c5db747df59efc2e2b9e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2d1cee1f4c80309ec5e4b0622a463946ff8ebd0c0d2d2f64373a804a47856a6d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2c423a7abc1404c73ccc1eee8c277ef81e551351fc012ec2d908c9d448361a3d"
+    manifest_sha256 "528524a634d25b2542020bdea88d3edac60dc2dc6420f27b2e847e826900afd7"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e5b3fd604ee259af04cb5495292851fa0083adda56b0511a2119578210b97e25"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b13f9b2bfa6e25165e6eb4d848c0b68421d5c2ab8caee6ee30969ea5f0276e2a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2f10872e06845a5e5f11dd1af2530f874dab5169b1270d510ef6f927dc3c2ed6"
   end
 
   depends_on :macos
@@ -42,26 +42,6 @@ class Sandvault < Formula
 
     libexec.install "guest", "helpers", "skills", "sv", "sv-clone", "sv-agentsview-setup", "sv-gh-token"
     bin.write_exec_script libexec/"sv", libexec/"sv-clone", libexec/"sv-agentsview-setup", libexec/"sv-gh-token"
-  end
-
-  def caveats
-    s = <<~EOS
-      Before `brew uninstall sandvault`, remove the sandbox accounts and
-      files that sv created outside the Homebrew prefix:
-        sv uninstall --all
-    EOS
-    on_arm do
-      s += <<~EOS
-
-        sv2 is a pre-release of sandvault 2, installed alongside sv on Macs
-        with Apple silicon. Intel Macs get sv only.
-        Before using it, and again whenever it says so after an upgrade, run:
-          sv2 install
-        Before `brew uninstall sandvault`, also run `sv2 uninstall` to remove
-        what `sv2 install` put outside the Homebrew prefix.
-      EOS
-    end
-    s
   end
 
   test do

@@ -1,12 +1,27 @@
 class Grpc < Formula
   desc "Next generation open source RPC library and framework"
   homepage "https://grpc.io/"
-  url "https://github.com/grpc/grpc.git",
-      tag:      "v1.85.4",
-      revision: "ee6c934222c4ad96bbec18845c4d8e8762983189"
   license "Apache-2.0"
-  compatibility_version 7
+  compatibility_version 8
   head "https://github.com/grpc/grpc.git", branch: "master"
+
+  stable do
+    url "https://ghfast.top/https://github.com/grpc/grpc/archive/refs/tags/v1.86.0.tar.gz"
+    sha256 "03d350c8823a82a01612032a564a98d98bf20755d66dbc23107a853c5517cf32"
+
+    resource "grpc-proto" do
+      url "https://ghfast.top/https://github.com/grpc/grpc-proto/archive/dd549fc4ed04b60b0fdd3866b82ef0a7c87c6e4f.tar.gz"
+      version "dd549fc4ed04b60b0fdd3866b82ef0a7c87c6e4f"
+      sha256 "6aaa807572edfe307eaddc15161ce684d02d054e3fca36b38993efc85575ddfa"
+
+      livecheck do
+        url "https://api.github.com/repos/grpc/grpc/contents/third_party/grpc-proto?ref=v#{LATEST_VERSION}"
+        strategy :json do |json|
+          json["sha"]
+        end
+      end
+    end
+  end
 
   # There can be a notable gap between when a version is tagged and a
   # corresponding release is created, so we check releases instead of the Git
@@ -20,12 +35,12 @@ class Grpc < Formula
   end
 
   bottle do
-    manifest_sha256 "2acd3bd3381f4a4f3f678dc048dd069f96cfba797ed6cc4476cacfbc9df7cb68"
-    sha256 cellar: :any, arm64_golden_gate: "df44b0f15bb309b2ad9c5424ca013dd3727ae267a0582e41ef179ec5d620abf6"
-    sha256 cellar: :any, arm64_tahoe:       "6141ba420d79dd712f47d36ffaf7956bd393a0e5a7a4c580e9b32ecc44976d96"
-    sha256 cellar: :any, arm64_sequoia:     "7b68aca788a3b86e12304a7ed453f9393fc7e90807a113ab2347dbe0d136528b"
-    sha256               arm64_linux:       "d3621916dc88f8e626204149b626b2a37bf4be92031d98e1a13843dfb61ef070"
-    sha256               x86_64_linux:      "bfe0582f8a7ac2e748855016c2a15b90aa7bcc9dc7c3837b25da7731007cfc61"
+    manifest_sha256 "b77b7c843913c6cd94c02debac9c3bda492e2a199b2a1a1497066b32b0a09a20"
+    sha256 cellar: :any, arm64_golden_gate: "58f56d42f4771523e3a3be38b91a26493c93a765ca07fac4baaeaad90ade773c"
+    sha256 cellar: :any, arm64_tahoe:       "99b01bb228befd6206a54816dda6f44df2aa5e025b2a5f15657a3c5fed82aab0"
+    sha256 cellar: :any, arm64_sequoia:     "0369d4043ffc3e58fe6e596649c10063dd8564376c5d0c2bea8f0faf423e4f18"
+    sha256               arm64_linux:       "e6aeecbe4904c099b9591d71b274f8693e348d114ade55a6b19a84b373128116"
+    sha256               x86_64_linux:      "219924a0b210397f0c370f9d84ad95db0fd5ea7e2aad72efbcc9628e38a1d400"
   end
 
   depends_on "cmake" => :build
@@ -40,12 +55,25 @@ class Grpc < Formula
     depends_on "zlib-ng-compat"
   end
 
+  # Fix build with OpenSSL 4
+  patch do
+    url "https://github.com/grpc/grpc/commit/a4ce13edd2440357ed5e2bb1b01a8101252564eb.patch?full_index=1"
+    sha256 "bb69e2e95121e1c1fde93049b647ef4b0f1a1c813606deb10f615d425d5f0c45"
+    type :unofficial
+    resolves "https://github.com/grpc/grpc/issues/44051"
+  end
+
+  deny_network_access!
+
   def install
+    resource("grpc-proto").stage("third_party/grpc-proto") if build.stable?
+
     args = %W[
       -DCMAKE_CXX_STANDARD=17
       -DCMAKE_INSTALL_RPATH=#{rpath}
       -DBUILD_SHARED_LIBS=ON
       -DgRPC_INSTALL=ON
+      -DgRPC_BUILD_TESTS=OFF
       -DgRPC_ABSL_PROVIDER=package
       -DgRPC_CARES_PROVIDER=package
       -DgRPC_PROTOBUF_PROVIDER=package
@@ -53,7 +81,7 @@ class Grpc < Formula
       -DgRPC_ZLIB_PROVIDER=package
       -DgRPC_RE2_PROVIDER=package
     ]
-    system "cmake", "-S", ".", "-B", "_build", "-DgRPC_BUILD_TESTS=OFF", *args, *std_cmake_args
+    system "cmake", "-S", ".", "-B", "_build", *args, *std_cmake_args
     system "cmake", "--build", "_build"
     system "cmake", "--install", "_build"
   end

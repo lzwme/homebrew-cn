@@ -1,6 +1,6 @@
 cask "lemonade-server" do
-  version "2026.49.0"
-  sha256 "1b077ecfa9de55d5d0f441f0905557303023345da56421191ca0dae9f504c484"
+  version "2026.50.5"
+  sha256 "5d95307e79db788b3cecca02aac4ba3cbc3b6b310fdfbf3d8da4b0bbc2aea5b2"
 
   url "https://ghfast.top/https://github.com/lemonade-sdk/lemonade/releases/download/v#{version}/Lemonade-#{version}-Darwin.pkg"
   name "Lemonade Server"
@@ -23,7 +23,10 @@ cask "lemonade-server" do
               "com.lemonade.server",
               "com.lemonade.tray",
             ],
-            pkgutil:   ["ai.lemonadeserver.server.*", "com.lemonade.server.*"]
+            pkgutil:   [
+              "ai.lemonadeserver.server.*",
+              "com.lemonade.server.*",
+            ]
 
   zap delete: [
         "/Library/Application Support/Lemonade",

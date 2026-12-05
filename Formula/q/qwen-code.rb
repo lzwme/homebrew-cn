@@ -1,17 +1,17 @@
 class QwenCode < Formula
   desc "AI-powered command-line workflow tool for developers"
   homepage "https://github.com/QwenLM/qwen-code"
-  url "https://registry.npmjs.org/@qwen-code/qwen-code/-/qwen-code-0.29.2.tgz"
-  sha256 "a7de34762fef2915400fc0c75205015256745d60c2b958787d904bba822f3a29"
+  url "https://registry.npmjs.org/@qwen-code/qwen-code/-/qwen-code-0.29.4.tgz"
+  sha256 "bfbfa54afc497804da8934760125f54d36d07b9cd815cdcce53ed256089dc874"
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "38638f2847f082b02d2130e97c3976840ec2d229c2bdee3e00ed23baccc151d8"
-    sha256               arm64_golden_gate: "b1e4944b284d53ccf283e80cd08ae48d24fa85df6905af515656fceb6c033926"
-    sha256               arm64_tahoe:       "b1e4944b284d53ccf283e80cd08ae48d24fa85df6905af515656fceb6c033926"
-    sha256               arm64_sequoia:     "b1e4944b284d53ccf283e80cd08ae48d24fa85df6905af515656fceb6c033926"
-    sha256 cellar: :any, arm64_linux:       "8043263c468e5734ba5d326ad79bd08cc1fa6d52907653dc7ab18dde23035f28"
-    sha256 cellar: :any, x86_64_linux:      "18769a7e2d37334c850aec077d4edbf7c8a463b69804f2acca20136fb65132be"
+    manifest_sha256 "414de2c8a060d188d14ba2946392c81ccdeb3d4f7cb8030392187e77fb094d3d"
+    sha256               arm64_golden_gate: "9c537f9c519c44932fa977d19606f21b0d9c587d317ec8ea7b5aeb60730e6027"
+    sha256               arm64_tahoe:       "9c537f9c519c44932fa977d19606f21b0d9c587d317ec8ea7b5aeb60730e6027"
+    sha256               arm64_sequoia:     "9c537f9c519c44932fa977d19606f21b0d9c587d317ec8ea7b5aeb60730e6027"
+    sha256 cellar: :any, arm64_linux:       "6bf65a37a235d78053ef02217a64b7201f80a7f7d463a68e80e32043eef1a75c"
+    sha256 cellar: :any, x86_64_linux:      "5f0c2dd9fde2752c8398d0ef4a000c4871c7edf216e60af11edf2538c0b73cfa"
   end
 
   depends_on "node"
@@ -31,20 +31,20 @@ class QwenCode < Formula
 
     os = OS.mac? ? "darwin" : "linux"
     arch = Hardware::CPU.intel? ? "x64" : "arm64"
-    qwen_code.glob("opentui-assets/@opentui/core-*").each do |dir|
-      rm_r(dir) if dir.basename.to_s != "core-#{os}-#{arch}"
-    end
+    %w[
+      node_modules/node-pty/prebuilds/*
+      node_modules/@qwen-code/audio-capture/prebuilds/*
+      opentui-assets/@opentui/core-*
+      vendor/landlock-run/*-linux
+      vendor/session-scan/*-linux
+    ].flat_map { |pattern| qwen_code.glob(pattern) }.each do |dir|
+      next if [
+        "core-#{os}-#{arch}",
+        "#{os}-#{arch}",
+        "#{arch}-#{os}",
+      ].include?(dir.basename.to_s)
 
-    (qwen_code/"node_modules/node-pty/prebuilds").glob("*").each do |dir|
-      rm_r(dir) if dir.basename.to_s != "#{os}-#{arch}"
-    end
-
-    qwen_code.glob("vendor/landlock-run/*-linux").each do |dir|
-      rm_r(dir) if dir.basename.to_s != "#{arch}-#{os}"
-    end
-
-    qwen_code.glob("node_modules/@qwen-code/audio-capture/prebuilds/*").each do |dir|
-      rm_r(dir) if dir.basename.to_s != "#{os}-#{arch}"
+      rm_r dir
     end
   end
 

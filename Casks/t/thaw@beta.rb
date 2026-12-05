@@ -1,6 +1,6 @@
 cask "thaw@beta" do
-  version "3.0.0-beta.7"
-  sha256 "e13414b639a4330ef15561c6c3fd92d417add399bd2d8d9b8dda4ec227c483d2"
+  version "3.0.0-rc.1"
+  sha256 "4a581b228ff36b5a6ec0d920f52b286e9f74566569b8ee0e04633c5886a7f82f"
 
   url "https://ghfast.top/https://github.com/thaw-app/Thaw/releases/download/#{version}/Thaw_#{version}.zip"
   name "Thaw"
@@ -18,7 +18,10 @@ cask "thaw@beta" do
 
   app "Thaw.app"
 
-  uninstall quit: ["com.stonerl.Thaw", "com.stonerl.Thaw.MenuBarItemService"]
+  uninstall quit: [
+    "com.stonerl.Thaw",
+    "com.stonerl.Thaw.MenuBarItemService",
+  ]
 
   zap trash: [
     "~/Library/Application Scripts/com.stonerl.Thaw.ThawControls",

@@ -1,6 +1,6 @@
 cask "crest" do
-  version "7.0.1"
-  sha256 "4ec619d1d53654dba1ad2c4b90c47ac60eedfbf8442e666f13f369b71aa88849"
+  version "7.0.3"
+  sha256 "9577b9edc3a1f6d67316afab6b79a75b07a9f6fafd25149c5edde20977054b07"
 
   url "https://crestnotch.app/downloads/Crest-#{version}.dmg"
   name "Crest"
