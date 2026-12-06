@@ -6,9 +6,12 @@ class Aoe < Formula
   license "MIT"
   head "https://github.com/agent-of-empires/agent-of-empires.git", branch: "main"
 
+  # There can be a notable gap between when a version is tagged and a
+  # corresponding release is created, so we check the "latest" release instead
+  # of the Git tags.
   livecheck do
     url :stable
-    regex(/^v?(\d+(?:\.\d+)+)$/i)
+    strategy :github_latest
   end
 
   bottle do
@@ -40,15 +43,6 @@ class Aoe < Formula
     cd "web" do
       system "npm", "ci", *std_npm_args(prefix: false)
     end
-  end
-
-  allow_network_access! :test
-
-  def fetch
-    cd "web" do
-      system "npm", "install", *std_npm_args(prefix: false)
-    end
-    system "cargo", "fetch", *std_cargo_fetch_args
   end
 
   def install

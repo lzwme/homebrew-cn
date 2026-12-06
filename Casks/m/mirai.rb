@@ -1,6 +1,6 @@
 cask "mirai" do
-  version "0.7.7"
-  sha256 "1a83a8b33fa6b66bb3a4294203e008615243fa556ff544e847fbb641fe0821cb"
+  version "0.7.10"
+  sha256 "21da8819bb5e0859dec4b54d44d7fe23a894a60ea599eb4c7cb372c41ea746d3"
 
   url "https://ghfast.top/https://github.com/trymirai/uzu/releases/download/#{version}/mirai-#{version}-aarch64-apple-darwin.dmg"
   name "Mirai"
@@ -16,7 +16,7 @@ cask "mirai" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: :tahoe
+  depends_on macos: :golden_gate
 
   app "Mirai.app"
   binary "#{appdir}/Mirai.app/Contents/Resources/bin/mirai"

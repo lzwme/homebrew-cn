@@ -127,6 +127,7 @@ Homebrew-homebrew-core/Formula/a/all-repos.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/a/all-smi.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/allegro.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/alloy-analyzer.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/a/alloydb-auth-proxy.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/allure.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/a/allureofthestars.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/a/alluxio.rb, Homebrew/homebrew-core, 0
@@ -277,6 +278,7 @@ Homebrew-homebrew-core/Formula/a/arping.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/arpoison.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/a/arrayfire.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/arss.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/a/arti.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/a/artillery.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/a/arttime.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/arturo.rb, Homebrew/homebrew-core, 1
@@ -4132,6 +4134,7 @@ Homebrew-homebrew-core/Formula/lib/libbsd.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/lib/libbtbb.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libcaca.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libcanberra.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/lib/libcangjie.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/lib/libcap-ng.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libcap.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/lib/libcaption.rb, Homebrew/homebrew-core, 1
@@ -6966,6 +6969,7 @@ Homebrew-homebrew-core/Formula/s/sequoia-sqv.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/s/seqwish.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/s/ser2net.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/s/serd.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/s/serde-generate.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/s/serf.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/s/serialize.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/s/serialosc.rb, Homebrew/homebrew-core, 0
@@ -9691,6 +9695,7 @@ Homebrew-homebrew-cask/Casks/c/couleurs.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/c/coverload.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/c/cpu-info.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/c/cpuinfo.rb, Homebrew/homebrew-cask, 1
+Homebrew-homebrew-cask/Casks/c/cra.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/c/craft-agents.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/c/craft-anything.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/c/craft.rb, Homebrew/homebrew-cask, 0
@@ -13613,6 +13618,7 @@ Homebrew-homebrew-cask/Casks/k/kindle-comic-converter.rb, Homebrew/homebrew-cask
 Homebrew-homebrew-cask/Casks/k/kindle-comic-creator.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/k/kindle-create.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/k/kindle-previewer.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/k/kiri.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/k/kiro-cli.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/k/kiro.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/k/kirocrew.rb, Homebrew/homebrew-cask, 0
@@ -16424,6 +16430,7 @@ Homebrew-homebrew-cask/Casks/w/wifiman.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/w/wifispoof.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/w/willow-voice.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/w/winbox.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/w/winc.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/w/winclone.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/w/windowkeys.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/w/windows-app.rb, Homebrew/homebrew-cask, 0
