@@ -3,8 +3,8 @@ class CurlImpersonate < Formula
 
   desc "Curl build that makes HTTP requests look like they came from a real browser"
   homepage "https://curl-impersonate.readthedocs.io/"
-  url "https://ghfast.top/https://github.com/lexiforest/curl-impersonate/archive/refs/tags/v2.3.3.tar.gz"
-  sha256 "7667300ac44accd34db5fd56006a401d6c3e16695299051a47acd53b5111101a"
+  url "https://ghfast.top/https://github.com/lexiforest/curl-impersonate/archive/refs/tags/v2.4.1.tar.gz"
+  sha256 "ee0f75e167c8ec5758a0d19f464334f069e9fbdaedc9fd085f2c777ac913f5cb"
   license all_of: [
     "MIT",
     "Apache-2.0",
@@ -18,12 +18,12 @@ class CurlImpersonate < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "09937e0621bb20f3791b63b341b58d8bae05b26d3978970b1e5baeab2d61dd1b"
-    sha256 arm64_golden_gate: "e84967f6c92457b3572415c2e6d5e9dc01c93f017836f710891978b2092ea9e8"
-    sha256 arm64_tahoe:       "7ae1a63a85fa88cf03a00c194d5ee5eed983b53c77948b0ce54fd45b0e7ddc02"
-    sha256 arm64_sequoia:     "79a3762667c0937f4847b66efdba02b3466b7656eb415a6997ec88088d1d1599"
-    sha256 arm64_linux:       "2b01e68d4e1f4ba032fc41bdaca3a158b6e1bdf33c750554d70ffdc672ab0027"
-    sha256 x86_64_linux:      "94179377607a3be2538f0b397014638db9e2ad4bd729907cd95d7158552e426b"
+    manifest_sha256 "2c4ab3f812478201c13d8dd34ee9ac2dd278917b232f2696b1b1379f7121a2a8"
+    sha256 arm64_golden_gate: "36c2bd82b3c1f5a819c20fb4b04cd8dd6f2649f6d47205d2ff27bc65a40785c9"
+    sha256 arm64_tahoe:       "d404defc26843271b7988b23d3d1fd8ae02d14db5711235b425b0dbbcdbb39b1"
+    sha256 arm64_sequoia:     "bb902a46e86733cf81d12893deedc34a61c4a79e29ab25356640a8b79883782a"
+    sha256 arm64_linux:       "fc04892a42bac2b60ca76f1e45fb29a50db7d7dad0f0d5898ecfe311bc08bd29"
+    sha256 x86_64_linux:      "4b1b87d702473fb61a2a2b9209047fce3bb52bbb817cc37b396a59358c535c42"
   end
 
   depends_on "cmake" => :build

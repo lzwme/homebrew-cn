@@ -1225,7 +1225,7 @@ Homebrew-homebrew-core/Formula/c/coinutils.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/c/colfer.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/c/colima.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/c/collada-dom.rb, Homebrew/homebrew-core, 1
-Homebrew-homebrew-core/Formula/c/collectd.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/c/collectd.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/c/colmap.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/c/color-code.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/c/colordiff.rb, Homebrew/homebrew-core, 0
@@ -8293,7 +8293,7 @@ Homebrew-homebrew-core/Formula/w/waon.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/w/wartremover.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/w/wasi-libc.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/w/wasi-runtimes.rb, Homebrew/homebrew-core, 1
-Homebrew-homebrew-core/Formula/w/wasm-bindgen.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/w/wasm-bindgen.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/w/wasm-component-ld.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/w/wasm-micro-runtime.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/w/wasm-pack.rb, Homebrew/homebrew-core, 1
@@ -10312,6 +10312,7 @@ Homebrew-homebrew-cask/Casks/f/fontra-pak.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/f/fontsmoothingadjuster.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/f/fontstand.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/f/foobar2000.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/f/foqos.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/f/fore-studio-vitals.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/f/forecast.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/f/forel.rb, Homebrew/homebrew-cask, 1

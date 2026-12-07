@@ -1,18 +1,18 @@
 class Mani < Formula
   desc "CLI tool to help you manage repositories"
   homepage "https://manicli.com"
-  url "https://ghfast.top/https://github.com/alajmo/mani/archive/refs/tags/v0.33.0.tar.gz"
-  sha256 "570b3f912aa20607c7b1d09cebed9ce92097a53582affa0b15d839892f53e40f"
+  url "https://ghfast.top/https://github.com/alajmo/mani/archive/refs/tags/v0.35.1.tar.gz"
+  sha256 "0530a2a00cd2aa67e6e7c248dee3d029c2a7669a1fc2bd6a935d32b62f914094"
   license "MIT"
   head "https://github.com/alajmo/mani.git", branch: "main"
 
   bottle do
-    manifest_sha256 "3323774df4c6a8cfbd95cd4d1abb235bf77d7a59340d55e233b1dee547c7db46"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1bdd7a4fdbcfb8d872a0200242626677b97bdc63798b1461558e45a98ae047aa"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1bdd7a4fdbcfb8d872a0200242626677b97bdc63798b1461558e45a98ae047aa"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1bdd7a4fdbcfb8d872a0200242626677b97bdc63798b1461558e45a98ae047aa"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "66096d20e066399c9ea988bffe1d8bf438fa4caee7188727ab9a3c56539d05cb"
-    sha256 cellar: :any,                 x86_64_linux:      "cdc7e344992af40bedd0f4d253dd843c5d6b2b7f93d3151d990f20898bf999e3"
+    manifest_sha256 "941ac6dba58b9b01bbe1d7e24ddc7aa165e290d9275fc86267b4c9f6d13f4a04"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "56ab2084ba79da9952af61c2b54a47ebc32e25208b5db53e5c5fab3fef8aee02"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "56ab2084ba79da9952af61c2b54a47ebc32e25208b5db53e5c5fab3fef8aee02"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "56ab2084ba79da9952af61c2b54a47ebc32e25208b5db53e5c5fab3fef8aee02"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "69cecd558330eac9eaa3258681ee5db2ab5b453f28d7cc02d23918136ddb7793"
+    sha256 cellar: :any,                 x86_64_linux:      "6602c184beaded96e08cc0212080ad1d6d5a67a064b6c4573349eb2c84a3a163"
   end
 
   depends_on "go" => :build
