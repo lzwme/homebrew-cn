@@ -1,18 +1,18 @@
 class Doctl < Formula
   desc "Command-line tool for DigitalOcean"
   homepage "https://docs.digitalocean.com/reference/doctl/"
-  url "https://ghfast.top/https://github.com/digitalocean/doctl/archive/refs/tags/v2.14.0.tar.gz"
-  sha256 "74542674624880e7984bcf9cb903454604c4f3c75e878a2148ffe5bec9f161d7"
+  url "https://ghfast.top/https://github.com/digitalocean/doctl/archive/refs/tags/v2.15.0.tar.gz"
+  sha256 "ddbbc80081711a5fb72e8375dead0e183b01836c820594e97135ca451b102f18"
   license "Apache-2.0"
   head "https://github.com/digitalocean/doctl.git", branch: "main"
 
   bottle do
-    manifest_sha256 "320fb773ec2eed34b5d91b5b97ca5fcd31a491c196eda21010cd6c8f14fb35b5"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "73c19ecde1cb832787e1077d82e2358f77597476011e0287405d89be5e547982"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "73c19ecde1cb832787e1077d82e2358f77597476011e0287405d89be5e547982"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "73c19ecde1cb832787e1077d82e2358f77597476011e0287405d89be5e547982"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "81fa3a4aa963abb2529849c199a4e98b92533d1e16fcd30c5f40187875494192"
-    sha256 cellar: :any,                 x86_64_linux:      "fc71839c63b69ab9a406b928239eef5f3cd3e0d8cc91ac0d2ffbecc7578f0b79"
+    manifest_sha256 "eee28f176a55962b2607993e3c40aea2748b18477377ce2e9102b7409ed4eecf"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "160bf967b517ff6c9459c00779fb35774f72557abfbd986ec5d9b7e5c3f1d748"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "160bf967b517ff6c9459c00779fb35774f72557abfbd986ec5d9b7e5c3f1d748"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "160bf967b517ff6c9459c00779fb35774f72557abfbd986ec5d9b7e5c3f1d748"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "def8e7818e0d7d205fb50ad066e8ad53af1a4c3f07acee3530c5daa414b05fde"
+    sha256 cellar: :any,                 x86_64_linux:      "c304b250b2819d88cdeb545b9c0afb5af59d61aecfc330e0dd6592fe8821db6d"
   end
 
   depends_on "go" => :build

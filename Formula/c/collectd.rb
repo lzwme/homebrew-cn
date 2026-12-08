@@ -1,8 +1,8 @@
 class Collectd < Formula
   desc "Statistics collection and monitoring daemon"
   homepage "https://collectd.org/"
-  url "https://ghfast.top/https://github.com/collectd/collectd/releases/download/collectd-6.1.3/collectd-6.1.3.tar.bz2"
-  sha256 "83ca9cde235002acccee04a41365567837fb8567ea993993b00de5978cb737c5"
+  url "https://ghfast.top/https://github.com/collectd/collectd/releases/download/collectd-6.1.11/collectd-6.1.11.tar.bz2"
+  sha256 "0ce766ab1cd40aaf795174fe92b3f47330a2b97b12d05713be7607405a3c78c5"
   license "MIT"
   compatibility_version 1
 
@@ -12,12 +12,12 @@ class Collectd < Formula
   end
 
   bottle do
-    manifest_sha256 "3a4a63cb2aea5dd4611bb6edbdb11f55923286d2deb69222f03a14a6ae564adc"
-    sha256 arm64_golden_gate: "be1154c7b754257af015f494090a66b056a9b72ef523cb69fb680aa9ccc99fa5"
-    sha256 arm64_tahoe:       "37d7e80749f63d387865a6d879c76eb05eb6a2a09a097361b0afc1566119c1bb"
-    sha256 arm64_sequoia:     "038d5d5303dae8d566280a8121b3aa2200ce3bdf9eb1c7cae34256eb969ba6e7"
-    sha256 arm64_linux:       "7b5a350fb3e87cbd051bc5398858e44da690c5682b8d1f694333251f5a38e23c"
-    sha256 x86_64_linux:      "59aedf2fb2968bd8b74593c5748377d0b5e57e0ecd3b8be313b087eb41a6d3e2"
+    manifest_sha256 "91d4d7f73e32e485bbefa3b677d97a98c7eb0a77b520e8ebce345cd2ea084e01"
+    sha256 arm64_golden_gate: "a619bb256e3de8f100f64014f7f9a226d762032fc7af255611915145436118de"
+    sha256 arm64_tahoe:       "2392f90541e27da919431194ee02772e82602fc3c55da956d967bf6d8b70b4d0"
+    sha256 arm64_sequoia:     "53c6522dbaf411fd5fc95e092b02ad516b9a483dc339bc29fefbb53cb16a92e3"
+    sha256 arm64_linux:       "c71c3d680f1e1e920781cee3bc43dfbbd4899467c0e2d70e6712c619511bb277"
+    sha256 x86_64_linux:      "fb5c0be93f85d3fa9899b81885f233dd3fd726fd9a6e5a3d93fd47673f6e3acb"
   end
 
   head do
