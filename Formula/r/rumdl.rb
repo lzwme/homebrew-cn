@@ -1,8 +1,8 @@
 class Rumdl < Formula
   desc "Markdown Linter and Formatter written in Rust"
   homepage "https://github.com/rvben/rumdl"
-  url "https://ghfast.top/https://github.com/rvben/rumdl/archive/refs/tags/v0.3.11.tar.gz"
-  sha256 "b3199ecffb8d3126bff89c7ac18674db4e306e14bfb12d8a205b19dd4d5b6d72"
+  url "https://ghfast.top/https://github.com/rvben/rumdl/archive/refs/tags/v0.4.1.tar.gz"
+  sha256 "e2993677f723cb4f9cc35fc75572746dee43c58bf09f86b0bb691f691d61d046"
   license "MIT"
 
   livecheck do
@@ -11,12 +11,12 @@ class Rumdl < Formula
   end
 
   bottle do
-    manifest_sha256 "8abd808e3fbf0b29a3db2e9f4d038e9b496c3dcdb94a9a8639f199cbf689ac8f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1cebe456b61a9d6123a8460dac7134ec82b683e2e168c7b656f97bf5c06b5cb3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c271b815555c9f50c1da86f6401615d66bcdeb355159d351721070274472934e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "307bb86db5d56dc2a056cc4d8ebc88e3ef7b4a4c1678d3ebfe210589910345ee"
-    sha256 cellar: :any,                 arm64_linux:       "ca9e22ecfc84f06e1309724c42b88cf75e00f6917136829a1afa2fea5c0223d4"
-    sha256 cellar: :any,                 x86_64_linux:      "fbeb2376193a903c458a7bdb493fc76ac99e8a8399d6ec04bc4fdb6f689104b8"
+    manifest_sha256 "04a22f07777a80b20d688060af0dbed0c3415839b2f220340b667bfd5c05cb3e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ebbd657ca2732e2fbfdc2a80945b269bf2195ecf1775fc06aafecbf20563bdfd"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b741b84770788c015799cf6e471d564e1b39e7f59bfef4a19149163bc7226b05"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e4984658341576755e66c5c51384988cc6e272e43d7b18fa0889c125896b6241"
+    sha256 cellar: :any,                 arm64_linux:       "3dc47f669493142d7c356ad0cb2d90d774223aee530cb312e2a102ac28a0f77b"
+    sha256 cellar: :any,                 x86_64_linux:      "f2d2c3d5a068afee48709cda44520102a3d0694fb7c7101c1fa2937e06bb047e"
   end
 
   depends_on "rust" => :build

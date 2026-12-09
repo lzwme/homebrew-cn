@@ -1,21 +1,18 @@
 class Logdy < Formula
   desc "Web based real-time log viewer"
   homepage "https://logdy.dev"
-  url "https://ghfast.top/https://github.com/logdyhq/logdy-core/archive/refs/tags/v0.17.1.tar.gz"
-  sha256 "bd5db124e736e42d3671697787a26b354e0be6e787a95e69c054ad873058fcec"
+  url "https://ghfast.top/https://github.com/logdyhq/logdy-core/archive/refs/tags/v0.19.1.tar.gz"
+  sha256 "71398032f91dc9b8e018da72b8d806588500cd7ddc006b03160d0adf5c4528b5"
   license "Apache-2.0"
   head "https://github.com/logdyhq/logdy-core.git", branch: "main"
 
   bottle do
-    rebuild 1
-    manifest_sha256 "7584bce81728a22e6e7c66aa6485582131d8bc2457cb98e9cb8ccb1d7fe348d0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e4f869490990fd75c26e45127b4271a6727427d95485067f666b7e1ce619417f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "53f402762567926f939ba76f3f885f54828264dc2c160c6d5bcf46f8afe49227"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "53f402762567926f939ba76f3f885f54828264dc2c160c6d5bcf46f8afe49227"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "53f402762567926f939ba76f3f885f54828264dc2c160c6d5bcf46f8afe49227"
-    sha256 cellar: :any_skip_relocation, sonoma:            "f77f84e02e77364a615b9aa0c20abe11e759944c4398b4b886fb2dc0766f8a72"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d4251ec939cfdb8640b16d3c2a1f0a1c8a8afe46a84f5630936470b0ff4e9caf"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "164bd9fef16faca0f6a3d14b38a72c63127c1b7a8c4739428e2aba731265b3bc"
+    manifest_sha256 "b5198e6e39457c79fcd41ade423ff355c991b6a9439e742a592eaafbf4c9ffdd"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b4174435fc6fbb3e8eeecb82c0a3b23e889c2eea5225a63c27d3b051dbc999c6"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b4174435fc6fbb3e8eeecb82c0a3b23e889c2eea5225a63c27d3b051dbc999c6"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b4174435fc6fbb3e8eeecb82c0a3b23e889c2eea5225a63c27d3b051dbc999c6"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "1a594846b0f1dec516fae68fbf02c4b6063f5e0f40e19fc4a0e5c94ec264dc81"
+    sha256 cellar: :any,                 x86_64_linux:      "c2544f90cf5857cecfe1c91ce4a814f2ca64ffe86ac56b9be2bfe30e2b117d2b"
   end
 
   depends_on "go" => :build

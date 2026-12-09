@@ -1,6 +1,6 @@
 cask "amethyst-nostr" do
-  version "1.22.0"
-  sha256 "11011d84771550f77a87c88a98a2c99a86248ab3ad4e924b18d3364abbf84090"
+  version "1.22.2"
+  sha256 "c97e7db79283d0410c649e7ebe205b52fe04a14c907883861af55839bb95f8b6"
 
   url "https://ghfast.top/https://github.com/vitorpamplona/amethyst/releases/download/v#{version}/amethyst-desktop-#{version}-macos-arm64.dmg"
   name "Amethyst"

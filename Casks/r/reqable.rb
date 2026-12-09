@@ -3,10 +3,10 @@ cask "reqable" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "3.3.17"
-  sha256 arm:          "9293c0eb1babc445a4ed2bc4044cb474edef1ef5d52492817944c1d5c769deaf",
-         intel:        "c78dffe432ed8f557499a7bf7f91fbfd924bb68b45125d1e4a3f7605dfd14748",
-         x86_64_linux: "409d2bf02a1105f3073cf801060725bd2b644e01681c8c7c1ff1e9353069f997"
+  version "3.3.19"
+  sha256 arm:          "5c601e49a68f31f464c78b26dad55bdfe9f7640c72709d67ce8b31bad97d91c4",
+         intel:        "3ffc2787e5114cdfdc9aefc752c4cef0a6cf4910299a93486541b40a7154531f",
+         x86_64_linux: "f1c439c6135c22f9474217cab66bf3a76a0b26db3ef9efd5b1a4aadaa96f36e4"
 
   on_macos do
     app "Reqable.app"

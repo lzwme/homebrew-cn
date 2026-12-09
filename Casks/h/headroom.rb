@@ -1,9 +1,9 @@
 cask "headroom" do
   os macos: "mac.dmg", linux: "amd64.AppImage"
 
-  version "0.9.69"
-  sha256 arm:          "579055b610e936b80a43bc92283ccf8023f7fbb89432f624beee94a9c7db3c34",
-         x86_64_linux: "805a9a42a35486d2d5ec15f11b0da323e1990164167f515ee6cbd99f09227f3a"
+  version "0.9.71"
+  sha256 arm:          "0cc22620cd69f2e6b1983afc627aae26ad595b637ec01520e2f248c3dc10b72e",
+         x86_64_linux: "dac12b08994e1427c79d0a44ebecf7337c1aeaa46b4253b21442412ffd303674"
 
   on_macos do
     depends_on arch: :arm64
