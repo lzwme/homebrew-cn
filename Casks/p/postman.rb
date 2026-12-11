@@ -1,9 +1,9 @@
 cask "postman" do
   arch arm: "osx_arm64", intel: "osx64"
 
-  version "12.40.2"
-  sha256 arm:   "657bf05dfcc35ae4acf15a526a3c21658922db3c530cc61a33cf08b47d1aa302",
-         intel: "37d0ff361b77afddb7d4153d9f154fac80c683a1dcbb721b927464357a821b67"
+  version "12.40.4"
+  sha256 arm:   "f099ac32f0803709a3f1929a19d788778446bc499b8910edbf3a8d81fb1bd305",
+         intel: "4869fbce02d2a8b8e37de1f4ed93b3e3dfa40ebff5eeed6912f6466e53dbd602"
 
   url "https://dl.pstmn.io/download/version/#{version}/#{arch}"
   name "Postman"

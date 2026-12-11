@@ -1,6 +1,6 @@
 cask "bettertouchtool" do
-  version "6.1225,2026120805"
-  sha256 "5119e2cdb34fb64767a9e1af35195cfd4b564fed2a31fbbc9deb14ed8a94b3d9"
+  version "6.1230,2026120904"
+  sha256 "bc74ebfd92de70c2558db0475aa9047e50202057b6fbd9731af35276e2256931"
 
   url "https://folivora.ai/releases/btt#{version.csv.first}-#{version.csv.second}.zip"
   name "BetterTouchTool"
@@ -30,5 +30,6 @@ cask "bettertouchtool" do
     "~/Library/Containers/com.hegenberg.BetterTouchTool.BTTFinderContextMenu",
     "~/Library/HTTPStorages/com.hegenberg.BetterTouchTool",
     "~/Library/Preferences/com.hegenberg.BetterTouchTool.plist",
+    "~/Library/WebKit/com.hegenberg.BetterTouchTool",
   ]
 end

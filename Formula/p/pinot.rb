@@ -14,6 +14,8 @@ class Pinot < Formula
 
   depends_on "openjdk@25"
 
+  allow_network_access! :test
+
   def install
     java_env = Language::Java.java_home_env("25").merge(PATH: "${JAVA_HOME}/bin:${PATH}")
     (var/"lib/pinot/data").mkpath
@@ -38,19 +40,16 @@ class Pinot < Formula
     zkport = free_port
     controller_port = free_port
 
-    zkpid = spawn "#{opt_bin}/pinot-admin", "StartZookeeper", "-zkPort", zkport.to_s
-    sleep 10
+    with_test_process(opt_bin/"pinot-admin", "StartZookeeper", "-zkPort", zkport.to_s) do
+      sleep 10
 
-    controller_pid = spawn "#{opt_bin}/pinot-admin", "StartController",
-                           "-zkAddress", "localhost:#{zkport}",
-                           "-controllerPort", controller_port.to_s
-    sleep 30
+      with_test_process(opt_bin/"pinot-admin", "StartController",
+                        "-zkAddress", "localhost:#{zkport}",
+                        "-controllerPort", controller_port.to_s) do
+        sleep 30
 
-    assert_match("HTTP/1.1 200 OK", shell_output("curl -i http://localhost:#{controller_port} 2>&1"))
-  ensure
-    Process.kill "TERM", controller_pid
-    Process.wait controller_pid
-    Process.kill "TERM", zkpid
-    Process.wait zkpid
+        assert_match("HTTP/1.1 200 OK", shell_output("curl -i http://localhost:#{controller_port} 2>&1"))
+      end
+    end
   end
 end

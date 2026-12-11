@@ -1,6 +1,6 @@
 cask "yogurt" do
-  version "0.3.114"
-  sha256 "48eb5c09a7f920fefa1f57f9b82a0fb48d4e57e7cdbea108a130741c898a0925"
+  version "0.3.117"
+  sha256 "88e187e5cfd96caad5223349a8bd533d13db403088c734a14638b5a9e48ad181"
 
   url "https://ghfast.top/https://github.com/FrigadeHQ/yogurt/releases/download/v#{version}/Yogurt-mac-arm64.dmg"
   name "Yogurt"
@@ -21,6 +21,7 @@ cask "yogurt" do
   app "Yogurt.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/so.yogurt.app.sfl*",
     "~/Library/Application Support/Yogurt",
     "~/Library/Caches/so.yogurt.app",
     "~/Library/Caches/so.yogurt.app.ShipIt",

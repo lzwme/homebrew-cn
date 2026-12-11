@@ -1,18 +1,18 @@
 class Ekphos < Formula
   desc "Terminal-based markdown research tool inspired by Obsidian"
   homepage "https://ekphos.nostacks.xyz/"
-  url "https://ghfast.top/https://github.com/nostacks/ekphos/archive/refs/tags/v0.60.20.tar.gz"
-  sha256 "1f2d2e6a55a7870b25a977f02a715390f8f5d93fc2bbd805ca2e3a94a71f8649"
+  url "https://ghfast.top/https://github.com/nostacks/ekphos/archive/refs/tags/v0.60.40.tar.gz"
+  sha256 "e968d1aadb2acc372503611a4870a145713771fa0a902f4b442c1695aa080621"
   license "MIT"
   head "https://github.com/nostacks/ekphos.git", branch: "main"
 
   bottle do
-    manifest_sha256 "e9a7262d573bf9f3d58b12180f40a698216f89356b808f6e07537a2577db8a4a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2c92f6d8e746cb19162a200625d87c9f42ebc92f4bf2bc6e100a96a9b8e7d23e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d1cbcb94dbcb6efa3cd565b36e49f3ccdbb11d4d7c9ef12b56adb9dfe48c56f7"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "87ad0a14f5515897e654b169249b31e89def39ffd404797824e76550d34a541a"
-    sha256 cellar: :any,                 arm64_linux:       "4ec1444a6f976ad2d6d61c2d4c30bdc50c46b84c2d10c71d1d218c73c54c25ce"
-    sha256 cellar: :any,                 x86_64_linux:      "7433371542f8399f7ef3c1eafbfa9b18313da89d8432ec2675b3b3bd79fd6596"
+    manifest_sha256 "173ecef3def63337bbde8639c02a28dd1eb2a691fbab196bf641a2bc5db81a94"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5dc7f37a599f099e7dc2d26db12ade37cc31ea57cb9d9b9e65deff1b3368fca4"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "95fc82cdb067178dcecef3b68052554beb5eefe8e9d42ba0ae65ecbb0ea2e501"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "63f2d0c6b2ba456d7d56ac387c071bd862d8651e4f9705c2fd6d5f25a4636899"
+    sha256 cellar: :any,                 arm64_linux:       "85569c92a424e5de24030010089dcb40def9b3650c6cc321dc2533ee92527712"
+    sha256 cellar: :any,                 x86_64_linux:      "ae961e54e74f2905e332a977d45bcd40f2a5aafe0fb8a59d0a67c44347690778"
   end
 
   depends_on "rust" => :build

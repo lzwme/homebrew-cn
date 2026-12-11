@@ -1,18 +1,17 @@
 class Libgr < Formula
   desc "GR framework: a graphics library for visualisation applications"
   homepage "https://gr-framework.org/"
-  url "https://ghfast.top/https://github.com/sciapp/gr/archive/refs/tags/v0.73.27.tar.gz"
-  sha256 "970cec765c4ef655b428d8af563edfadf21b733aa0530cf7e90ed18b913ee7b0"
+  url "https://ghfast.top/https://github.com/sciapp/gr/archive/refs/tags/v0.73.29.tar.gz"
+  sha256 "e9637403399e8d9a542392b3ba8da2197536198fa859b0436a587882cc6097e9"
   license "MIT"
 
   bottle do
-    rebuild 1
-    manifest_sha256 "037c8277da99afad96a556b39135df1ad480376305dfad8698d29f90d9b0f0f4"
-    sha256 arm64_golden_gate: "97470c73731b8146e302578111249e07281c10b1d364c84ca25d1b22ad064f68"
-    sha256 arm64_tahoe:       "2ca280b0b4e763eb659d22585a55b903c796fe2171e8cec2b5220b1adf9c820e"
-    sha256 arm64_sequoia:     "c5b621c207017e2d3537fab8618005bc7fe9500e99defe7531310d8012479c62"
-    sha256 arm64_linux:       "33541e81f803c1c0e72a88b79d7daa74804034eb14c114457d46f89a925c3d74"
-    sha256 x86_64_linux:      "230c61d1d0950541adac591a4471867a151b1724ec12ae9f9d54e202ded03963"
+    manifest_sha256 "a50b043500e3477618ac95a169f4606972667de3f3bff2fe3d7b9578bd39627b"
+    sha256 arm64_golden_gate: "f00c843a0141c4a4b248c8acf32dba5056076271efd5e2684eefcf336d6fa2cc"
+    sha256 arm64_tahoe:       "6d63a8e1dfd50a40d1ced85591d16fb48b4d0b938b559c11d5b70cd56bd16c30"
+    sha256 arm64_sequoia:     "8c942f3565584df5f512ec2876f44049bf67b820cbab4505635342714d7cc5fd"
+    sha256 arm64_linux:       "752ae6fd40b366b5d40b833c5392e85bd56922abcf89e6b360a748d0d35346fe"
+    sha256 x86_64_linux:      "196a8c1fc1eb4a7e05024dc58b600ac50a338c431a24de9e6980044fe2ecc27a"
   end
 
   depends_on "cmake" => :build
@@ -38,10 +37,6 @@ class Libgr < Formula
   deny_network_access!
 
   def install
-    # FIXME: macOS 27 SDK's `XPC_INLINE` uses `inline`, which the plugin's strict C90 rejects
-    inreplace "CMakeLists.txt", "quartzplugin\n    PROPERTIES C_STANDARD 90",
-                                "quartzplugin\n    PROPERTIES C_STANDARD 99"
-
     system "cmake", "-S", ".", "-B", "build", "-DGR_PREFER_XCODEBUILD=OFF",
                                               "-DCMAKE_INSTALL_RPATH=#{rpath}",
                                               *std_cmake_args

@@ -1,18 +1,18 @@
 class Pscale < Formula
   desc "CLI for PlanetScale Database"
   homepage "https://www.planetscale.com/"
-  url "https://ghfast.top/https://github.com/planetscale/cli/archive/refs/tags/v0.360.0.tar.gz"
-  sha256 "aa2cd22d33047e980e6610b7e264e7c620706822aad7839443c18ba774a06302"
+  url "https://ghfast.top/https://github.com/planetscale/cli/archive/refs/tags/v0.362.0.tar.gz"
+  sha256 "ba4754a44c82eeae5ef6cc027830cf4186feaa8b363d0f5d88d402be19d5b757"
   license "Apache-2.0"
   head "https://github.com/planetscale/cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "ebe9dd27992150a589c8cb152b550f361bbe0907e2b0f2487eca7d0850fcd5f1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5af0d95d1641050c7c98d9b396947165334fb2622b6dd17fc623ca9c84c7de50"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5255052b48d15c1d1fdef883e6c529cceecd741f7bfe4f5162f1b1a3e33598ad"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f9e7744f6c13e5133a572ff464f1657065cb48d144c18ff1e5ecb662e47132c1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d776677ad99cfd62814eba23dbb7b2f575b348965f658adf53bd3f03d6a61399"
-    sha256 cellar: :any,                 x86_64_linux:      "f0531edd81c9c29c62b32a4edf9cd73a35e79e9a746508669fc8ca780b820893"
+    manifest_sha256 "da0e8dc6ae4fe2bf936275361da0f9d6b2e8f478d24190394c575ee3ad84974f"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1d812416e1efb3b1db5b595c2076091a0c6240fe74d04c983b5606c2fb689504"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2264c9d4e77c8dc063682295cf9b5c0bfe3f8e62f95c697add14659b8746129b"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5d1dae0dcb7f1fc69bc5177fccc22d8dbfa95da8d1376f3a743573bc93422c97"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "38e2e1c3032502d6adbd9e09955befbf95c25bd74ac5558cb24bbf393b1143ee"
+    sha256 cellar: :any,                 x86_64_linux:      "08ef90a91dc2148c7ab75f92aba0aeab6a40375334e44b91439cebee1ce463b7"
   end
 
   depends_on "go" => :build

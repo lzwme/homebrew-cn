@@ -2,9 +2,9 @@ cask "grok-bot" do
   arch arm: "arm64", intel: "x64"
   arch_suffix = on_arch_conditional intel: "_x64"
 
-  version "1.10.0"
-  sha256 arm:   "577ba62e26ca2ac52817f083eb4b49d81e1fbae98e776bd5e5bf19da958e9e82",
-         intel: "92eccdfa3e029880cd5e1e49baf44c0fad151dd1a5ead633de1fd0ab7273b40a"
+  version "1.11.1"
+  sha256 arm:   "b9f6587275f23a8626d1e55325296aaf1012a72fbaec06e96c36b97e321c8779",
+         intel: "25de793c0f8782938c726cf2f15c7e2385192b35d6a4fddfa57f32b2b94f70b5"
 
   url "https://downloads.cursor.com/sand/stable/darwin-#{arch}/#{version}/Grok_Bot_#{version}#{arch_suffix}.dmg"
   name "Grok Bot"
@@ -22,6 +22,8 @@ cask "grok-bot" do
   depends_on macos: :monterey
 
   app "Grok Bot.app"
+
+  uninstall quit: "com.anysphere.sand"
 
   zap trash: [
     "~/Library/Application Support/com.anysphere.sand",

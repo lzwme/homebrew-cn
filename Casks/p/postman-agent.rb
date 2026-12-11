@@ -1,9 +1,9 @@
 cask "postman-agent" do
   arch arm: "osx_arm64", intel: "osx_64"
 
-  version "0.5.4"
-  sha256 arm:   "e0d5b1037a995454c65ee604c537a169d7bffe841b29697df1a32ca211652fed",
-         intel: "8983cc5fac3fed21dbc397fc8098e5051d4d38dc3eea9390d306583eef362775"
+  version "0.7.0"
+  sha256 arm:   "3f352847ad212a7aca60fd923be67468ae3ff11651a7fd52e35eb750ac018489",
+         intel: "2afcc40682f585f4a89d1d9014d7b8d161efc497b5ad4c45969e7ba4a6d64b56"
 
   url "https://dl-agent.pstmn.io/download/version/#{version}/#{arch}"
   name "Postman Agent"

@@ -1,5 +1,5 @@
 cask "monologue" do
-  version "1.6.1"
+  version "1.6.2"
   sha256 :no_check
 
   url "https://updates.jottle.ai/Monologue.dmg"
@@ -21,6 +21,7 @@ cask "monologue" do
 
   zap trash: [
     "~/Library/Application Support/com.zeitalabs.jottleai",
+    "~/Library/Application Support/MonologueTelemetry",
     "~/Library/Caches/com.zeitalabs.jottleai",
     "~/Library/Caches/SentryCrash/Monologue",
     "~/Library/Containers/com.zeitalabs.jottleai",

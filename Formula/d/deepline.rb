@@ -1,8 +1,8 @@
 class Deepline < Formula
   desc "CLI for Deepline data enrichment and durable plays"
   homepage "https://code.deepline.com"
-  url "https://registry.npmjs.org/deepline/-/deepline-0.4.47.tgz"
-  sha256 "da4b494ef05e81e536fc9666588ca34363998f31ac85bd2165fb2956f77c0614"
+  url "https://registry.npmjs.org/deepline/-/deepline-0.4.71.tgz"
+  sha256 "d800060ef7a7787d298679b0caac0dab7cc99cd6be927e7168d2cff1477390d7"
   license "MIT"
 
   livecheck do
@@ -10,15 +10,17 @@ class Deepline < Formula
   end
 
   bottle do
-    manifest_sha256 "ba08671732c359c2be645214ba2aa46e2c57a27c3aa16a3b46113970fb64c112"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bddac58f8a8e1b5fa31002e5a4f25596d2b06b3f7290339f39eb8f1de84b6f5d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bddac58f8a8e1b5fa31002e5a4f25596d2b06b3f7290339f39eb8f1de84b6f5d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bddac58f8a8e1b5fa31002e5a4f25596d2b06b3f7290339f39eb8f1de84b6f5d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "91cd7ff2c7f332faf9135cbe5cb5aab4c750a6545676782958ea561c07cda7ee"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "582a12a02992c6e35f747f2f13eec08629f8b1c38d97db9190856b0c38dfdd49"
+    manifest_sha256 "a750444d057c69a2ea1c060367b5a20a8593de89a505c8c2f265e55912740a02"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ffb4133b6320e7471ef5a9b9a55652cb9bd2248b869869b85a30547f3992bc1d"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ffb4133b6320e7471ef5a9b9a55652cb9bd2248b869869b85a30547f3992bc1d"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ffb4133b6320e7471ef5a9b9a55652cb9bd2248b869869b85a30547f3992bc1d"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "5bad63cd865760d768c0f3b397217f386066af39fa913f800e0ad706a420eb89"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "f4709ba2aeb0f4d984000a8ce3a330e85aeee44024987a9684478cc5ce49d056"
   end
 
   depends_on "node"
+
+  allow_network_access! :build
 
   def install
     system "npm", "install", *std_npm_args

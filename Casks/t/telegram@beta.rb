@@ -1,6 +1,6 @@
 cask "telegram@beta" do
-  version "13.5.0,283719"
-  sha256 "607a4cd425cc99a4730bcdec1276d9005a51cf2cdf753dcfa3e5922c295db7f0"
+  version "13.5.0,283733"
+  sha256 "2a3b98878a5844d5fd1f43793282bcc96f2c836e3f4587f9cf448b60f19b993a"
 
   url "https://mac-updates.telegram.org/beta/Telegram-#{version.csv.first}.#{version.csv.second}.app.zip"
   name "Telegram for macOS"

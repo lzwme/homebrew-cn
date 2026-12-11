@@ -1,6 +1,6 @@
 cask "uuremote" do
-  version "4.50.0"
-  sha256 "84ba2b7a55580e12baaaffe5697ca397d6ff3208cffd54452e07fd69fb81846f"
+  version "4.51.0"
+  sha256 "c16a40acb8d0916e18d9e18e0bada85b79328c8cb3b89865dc2f7c3ba4519907"
 
   url "https://a56.gdl.netease.com/uuyc_#{version}_nochannel.pkg"
   name "UU Remote"

@@ -1,9 +1,9 @@
 cask "fluxdown" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.6.10"
-  sha256 arm:   "b52479a5ec44d5baf0065bbf88e776bcabeef352197c314e5d831be8592fbd9b",
-         intel: "cbeba53da9065be651cb326b3ffd9d9827107e151c012efe93db02bc2aabf1b3"
+  version "0.6.14"
+  sha256 arm:   "8e53aa8a9aa58d21c14cf1bdc033702251784a604e3bc14168af4ffc4b35d8b4",
+         intel: "580b5b3ca8e1b2fcd77bfa482ed023e89fb084b8345e4808d7ea4a9f59e5aa4c"
 
   url "https://ghfast.top/https://github.com/zerx-lab/FluxDown/releases/download/v#{version}/FluxDown-#{version}-macos-#{arch}.dmg"
   name "FluxDown"

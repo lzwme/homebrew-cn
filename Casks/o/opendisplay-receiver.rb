@@ -1,6 +1,6 @@
 cask "opendisplay-receiver" do
-  version "1.31.1"
-  sha256 "3efd984c974c95464051da68f82588c2d4172099f6b3cfa5ddd8e05b70788c89"
+  version "1.33.0"
+  sha256 "c3529a936eb331924aee495bf6c2894e4cd65094b1fc792ad898c611c84f5d93"
 
   url "https://ghfast.top/https://github.com/peetzweg/opendisplay/releases/download/v#{version}/OpenDisplayReceiver.dmg"
   name "OpenDisplay Receiver"

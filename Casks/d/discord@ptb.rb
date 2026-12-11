@@ -1,6 +1,6 @@
 cask "discord@ptb" do
-  version "0.0.275"
-  sha256 "6b4f6d6b5020a52bb590bdafa99c8012a864f550078bb8053df018f6b3936ad7"
+  version "0.0.277"
+  sha256 "cf76d673d03c81f29ae2f849b982e9b58d4a7760083521f6097e513c0dd07556"
 
   url "https://ptb.dl2.discordapp.net/distro/app/ptb/osx/universal/#{version}/DiscordPTB.dmg"
   name "Discord PTB"
@@ -16,6 +16,8 @@ cask "discord@ptb" do
   depends_on macos: :ventura
 
   app "Discord PTB.app"
+
+  uninstall quit: "com.hnc.DiscordPTB"
 
   zap trash: [
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.hnc.discordptb.sfl*",
