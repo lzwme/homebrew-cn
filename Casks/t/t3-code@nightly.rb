@@ -1,11 +1,11 @@
 cask "t3-code@nightly" do
   arch arm: "arm64", intel: on_system_conditional(macos: "x64", linux: "x86_64")
 
-  version "0.1.16-nightly.20261211.6055"
-  sha256 arm:          "1c172c2e7806c97533a57464f233333fe75e9bd829ba7b205ba07b08be9abfaa",
-         intel:        "e3fc99317642c9e38e56e048f93d98e7583052a98dfa1ea11c8aac1e70a5c458",
-         arm64_linux:  "d14792f4c60989d801493b3de831e29054734c333ab9b8cf41827ed6ee067337",
-         x86_64_linux: "4b7cdfa06ce5fbdc4bedaae6647a1e3e1c151d5a476eec085dc24916d14a7734"
+  version "0.1.16-nightly.20261212.6106"
+  sha256 arm:          "62b28ce0a4a80f965c7ba618c5f9f4543d71486dfef66ae694863d81629717da",
+         intel:        "c5f049bfbbc7577c46e469e7e949fb17b40fa0bbb3c7e68ba920768979dad756",
+         arm64_linux:  "be894b77472e92591a6ea1b4db48a8ba8d7f792a5071aef4f22021c9aa779e57",
+         x86_64_linux: "3eba87cdb0da0e9829095a1db99249676b75b41cff35e19e6ed5b05047dcf9ea"
 
   on_macos do
     url "https://ghfast.top/https://github.com/pingdotgg/t3code/releases/download/v#{version}/T3-Code-#{version}-#{arch}.dmg"
