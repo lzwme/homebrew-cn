@@ -1,6 +1,6 @@
 cask "firestorm" do
-  version "7.2.4.80712"
-  sha256 "5d1eab751bd5283f6529f6625a5b59cd3cb3b2761c049e16fe68fa33db84dbfb"
+  version "7.2.5.81788"
+  sha256 "93deeda59dfcb3460e1a165853f1ba825281f0b25f90dc8602711227efa36f94"
 
   url "https://downloads.firestormviewer.org/release/mac/Phoenix-Firestorm-Releasex64_AVX2-#{version.dots_to_hyphens}.dmg"
   name "Phoenix Firestorm viewer for Second Life"
@@ -21,7 +21,9 @@ cask "firestorm" do
   zap trash: [
     "~/Library/Application Support/Firestorm",
     "~/Library/Caches/Firestorm_x64",
+    "~/Library/Caches/org.firestormviewer.firestorm",
     "~/Library/Logs/DiagnosticReports/Firestorm*",
     "~/Library/Preferences/Firestorm.plist",
+    "~/Library/Preferences/org.firestormviewer.firestorm.plist",
   ]
 end

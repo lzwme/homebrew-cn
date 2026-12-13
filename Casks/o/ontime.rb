@@ -1,9 +1,9 @@
 cask "ontime" do
   arch arm: "arm64", intel: "x64"
 
-  version "4.16.0"
-  sha256 arm:   "fff5509f472f88fe50efe5907eb7915795b39097b16b86bbc560a59e6c502360",
-         intel: "685927d64363d4b1f9a7417b0e5195a8ac5493dc8a7612e4b461efecb3e727f4"
+  version "4.16.1"
+  sha256 arm:   "f4dd6b2fd50f90506896d9b789acebc6cc071b233f7ff8028f9c23bd01aa9f5d",
+         intel: "b770b659f9cd350738f2bba81dc04bdc39c506fbb314873ae03c019bf1e8af7c"
 
   url "https://ghfast.top/https://github.com/cpvalente/ontime/releases/download/v#{version}/ontime-macOS-#{arch}.dmg"
   name "Ontime"

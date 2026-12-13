@@ -1,6 +1,6 @@
 cask "sencha" do
-  version "8.0.0.48"
-  sha256 "f5c218ae530fa448ccf20a1e8678c2e886d59c0b4a956ba455099817105c9388"
+  version "8.1.0.61"
+  sha256 "8c15884a56124eced10d95ad489bdb50448f0ccbaa3466a7673b574339982f8b"
 
   url "https://trials.sencha.com/cmd/#{version.major_minor_patch}/jre/SenchaCmd-#{version}-osx.app.zip"
   name "Sencha Cmd"

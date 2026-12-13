@@ -1,18 +1,18 @@
 class BitbucketCli < Formula
   desc "CLI for Bitbucket Cloud and Data Center"
   homepage "https://github.com/avivsinai/bitbucket-cli"
-  url "https://ghfast.top/https://github.com/avivsinai/bitbucket-cli/archive/refs/tags/v0.42.2.tar.gz"
-  sha256 "5fb5006131d9e7269be76e4832f0038686927fa5759fd66c738105c77090d5fb"
+  url "https://ghfast.top/https://github.com/avivsinai/bitbucket-cli/archive/refs/tags/v0.42.5.tar.gz"
+  sha256 "53ef014c91e1fb6feee512c200263c41011ea470ed4ba3fdcf836a59b2e72328"
   license "MIT"
   head "https://github.com/avivsinai/bitbucket-cli.git", branch: "master"
 
   bottle do
-    manifest_sha256 "5d95d0d2f0e55eba589767e1bb1137e4352f3f14aa5564afd9ca35442f530d44"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ad885aed0a18f52434cf86bc5efa70ae2dc7071c58648fe82834e2faed11bb62"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8346fa81ba6ebe24e76268c249b4378395456f05fe45b7a7c46dad6881ff360d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8b0247a96c68caf6d97c0b01e10a6ab0dc0414c67cbec7c886b119f453247839"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "84302f801fac44efcdc1b60e572e67090f391ae3e7d1e029b87e2698266d0d7e"
-    sha256 cellar: :any,                 x86_64_linux:      "982b2eae0fdaa65e44e35c32055097cb634c9c0090c8e00516d1ac1167c36e35"
+    manifest_sha256 "2f49e3130f6a5033f4afc1504827c0364aa1d2cf22ecdd1fb96f889b0dcac20e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bae2565e163afb8d577d6abb8eae6cdcd64cae89922972878a7dcda42aefacaa"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ffce1ab551d156e0dc03bf9ebc0e0817573da04848f6273514fbb297f0b747be"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "46b0cead1d5804efcd2a3532079e48b9c41ef4af63d3c67434bc7d8f6da22900"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "f69743ab6592bedcce905b38a4b1fa1fb5931768b00e81394daa12f8d707aa1d"
+    sha256 cellar: :any,                 x86_64_linux:      "7d3ef2b691e698fd623f3ad02e5dd3271237ae99a3162f835051cd3011876279"
   end
 
   depends_on "go" => :build

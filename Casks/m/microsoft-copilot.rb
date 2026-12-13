@@ -1,6 +1,6 @@
 cask "microsoft-copilot" do
-  version "158.0.4370.63,8870ff3a-80f8-45b2-b6b6-300eef6556e1"
-  sha256 "4a96f85bb675904b3bb879bf8d45e2720018d72b5525e3fb9dc9365856cf5515"
+  version "159.0.4402.55,a2ed5996-22a2-4652-9598-5fa86c4dd25c"
+  sha256 "b5e5bdbaf199771633b338c68f57bce25ccbed532f67dffbcdbf7ee38ec2aa08"
 
   url "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/#{version.csv.second}/Copilot-#{version.csv.first}.pkg"
   name "Microsoft Copilot"
@@ -20,7 +20,7 @@ cask "microsoft-copilot" do
   end
 
   auto_updates true
-  depends_on macos: :sonoma
+  depends_on macos: :ventura
 
   pkg "Copilot-#{version.csv.first}.pkg"
 

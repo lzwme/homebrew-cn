@@ -1,11 +1,11 @@
 cask "t3-code" do
   arch arm: "arm64", intel: on_system_conditional(macos: "x64", linux: "x86_64")
 
-  version "0.1.15"
-  sha256 arm:          "0118dfb9db9d5fded222062569e766ffd37374907fba001500fde722c8217d4a",
-         intel:        "b7f8b62ef7ac6d9718a51fcbe763bb362605e69c86289d988f36c3fda23eacb9",
-         arm64_linux:  "398d741f3c6aaa5b6eb3a09fcd5ef12a1fc0a29e0d7990c1a3d2f9f54e5c4fbf",
-         x86_64_linux: "ae074f49116a0312f14274bbed140e36e91fd1fb4d3ff68795970fe9c27333a9"
+  version "0.1.16"
+  sha256 arm:          "d4225bddd776ae8bb5fa1bde427b5289a15313f2bda5cba86378a24942c3a9e6",
+         intel:        "b57c5daeef1161302fd9de5c6b1c44ad06640fa2154c51073429292456728480",
+         arm64_linux:  "359f990bff8c9560baaadcc883c2c5524d2c5014b376744044b4dce0b3c3c7f9",
+         x86_64_linux: "a2ac3008b3335247ec097d3e09d08caf43ce7187fd40f46f930f0d4e4313c8de"
 
   on_macos do
     url "https://ghfast.top/https://github.com/pingdotgg/t3code/releases/download/v#{version}/T3-Code-#{version}-#{arch}.dmg"

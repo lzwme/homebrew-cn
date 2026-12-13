@@ -1,11 +1,11 @@
 cask "greenfoot" do
   arch arm: "aarch64", intel: "x64"
 
-  version "3.9.0"
-  sha256 arm:   "410c7e749a41e55a56bb455cd36314da7192381be061dcb00b6467de037f40f3",
-         intel: "18d4c1815c664f49b8760d7b38f15f8e7cfe22cae7fd78f46028f55acaf61281"
+  version "4.0.0"
+  sha256 arm:   "9141305657cb161d2bba9250432492774540921906426a5d9682579bd8a38a7f",
+         intel: "5036b2da25b123fe840af52608852e361e7db595456c7213865b8626b03da4fe"
 
-  url "https://www.greenfoot.org/download/files/Greenfoot-mac-#{arch}-#{version.no_dots}.dmg"
+  url "https://ghfast.top/https://github.com/k-pet-group/BlueJ-Greenfoot/releases/download/GREENFOOT-RELEASE-#{version}/Greenfoot-mac-#{arch}-#{version}.dmg"
   name "Greenfoot"
   desc "Teach object orientation with Java"
   homepage "https://www.greenfoot.org/home"

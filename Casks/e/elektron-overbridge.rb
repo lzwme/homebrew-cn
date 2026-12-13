@@ -1,8 +1,8 @@
 cask "elektron-overbridge" do
-  version "2.25.7"
-  sha256 "e205f7cabc1908fc52347449f630181c0a012b69cb2834bbec966a3cad13cbe6"
+  version "2.26.10"
+  sha256 "e883e6f4549787faec5f6771aa45a811a84d1e873f9e6a4c5fc90af31b1f4629"
 
-  url "https://elektron-software.s3.eu-west-1.amazonaws.com/overbridge/Elektron_Overbridge_#{version}.dmg"
+  url "https://downloads.aws.elektron.se/release/38dfdfca-0e9c-5c15-a352-4b8b8b38c55a/Elektron_Overbridge_#{version}.dmg"
   name "Overbridge"
   desc "Integrate Elektron hardware into music software"
   homepage "https://www.elektron.se/overbridge"

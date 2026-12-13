@@ -1,6 +1,6 @@
 cask "osmates" do
-  version "0.5.0"
-  sha256 "1d40f0d3976156b75827a9ed00cb7b24f448d3edffeef0e450600138a53a1459"
+  version "0.6.0"
+  sha256 "0caefe4d7f691987517eb5e7d128aecfe8c436e2857adebb1b77bdb02acc6814"
 
   url "https://ghfast.top/https://github.com/osmates/osmates/releases/download/v#{version}-beta.1/OSMates-#{version}.dmg"
   name "OSMates"
@@ -25,10 +25,12 @@ cask "osmates" do
         "com.osmates.OSMates.Remote",
       ],
       trash:     [
+        "~/Library/Application Support/OSMates",
         "~/Library/Caches/com.osmates.OSMates*",
         "~/Library/Caches/OSMates",
-        "~/Library/HTTPStorages/com.osmates.OSMates*",
-        "~/Library/Preferences/com.osmates.OSMates*.plist",
-        "~/Library/Saved Application State/com.osmates.OSMates*.savedState",
+        "~/Library/HTTPStorages/com.osmates.OSMates",
+        "~/Library/Preferences/com.osmates.OSMates.Daemon.plist",
+        "~/Library/Preferences/com.osmates.OSMates.plist",
+        "~/Library/Preferences/com.osmates.OSMates.Worker.plist",
       ]
 end
