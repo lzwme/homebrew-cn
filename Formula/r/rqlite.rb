@@ -1,18 +1,18 @@
 class Rqlite < Formula
   desc "Lightweight, distributed relational database built on SQLite"
   homepage "https://www.rqlite.io/"
-  url "https://ghfast.top/https://github.com/rqlite/rqlite/archive/refs/tags/v10.10.0.tar.gz"
-  sha256 "d56df1ca836d80c35fde6c21aa4db8fa35b45ee8d8647fbbf9358bb6a88f9116"
+  url "https://ghfast.top/https://github.com/rqlite/rqlite/archive/refs/tags/v10.10.2.tar.gz"
+  sha256 "16eaa5154b483fab7a62f96fa130a004e6ebdda3a1365d0393919bcbff8b0051"
   license "MIT"
   head "https://github.com/rqlite/rqlite.git", branch: "master"
 
   bottle do
-    manifest_sha256 "20ddaf9693191033076621bdd282ab659650a0bbed9037ef6756c7228870e455"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7b61bd86f21d86cc5d4bf8dd8e3e6e365e63539be33ace850fe16c3a57086bf7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "674faa9bc6d883cad6895befac127489ed3c8c00bc87ce5a91074e077ea265b6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ec9891fe89c6b3b0b38251860b0cb0fe6739fe429a29ced426d8563f3205e928"
-    sha256 cellar: :any,                 arm64_linux:       "5da3becd784e9f99632473da01a449df3adffb4a66720e2a24203ee4752b0b5d"
-    sha256 cellar: :any,                 x86_64_linux:      "909104bb96d7c892638a83ce878cd5c7eab3d23076c05fa1b501c5ac186ec553"
+    manifest_sha256 "0b8c9a38ecf6df92722b1339986b6f88be93d1a566415e3c6b2fc03cd16aebf7"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "dafa6ba0a33c6cb068b6ac778dbc82f601a06b6964f46ed84d079a16f5ddc2ee"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "92bd9a4c088592e33b3f3063b38fab42cfab99cd6bd014492175b733c8476849"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3599c43bb6f17e95188f5a7ffef785776997dede8f88d8fa4464b63097248b9c"
+    sha256 cellar: :any,                 arm64_linux:       "10ee8ff4b1e4b48a107ac7f58996a27c62091ab73727c8e39eadaf46fca59d7e"
+    sha256 cellar: :any,                 x86_64_linux:      "ef5af4c9c50564bb5d9ae85ada03088f487c0783d8c4d2a6fe81a5f07bbf70de"
   end
 
   depends_on "go" => :build

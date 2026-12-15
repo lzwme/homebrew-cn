@@ -1,18 +1,18 @@
 class Railway < Formula
   desc "Develop and deploy code with zero configuration"
   homepage "https://railway.com/"
-  url "https://ghfast.top/https://github.com/railwayapp/cli/archive/refs/tags/v5.81.1.tar.gz"
-  sha256 "109fbc52d34153afe63cf2cf04f3785c35de024831643c26cf5b6320f1e9231e"
+  url "https://ghfast.top/https://github.com/railwayapp/cli/archive/refs/tags/v5.89.0.tar.gz"
+  sha256 "40b679519d1b0627c610f8533ad27c93772e567e6fc7599f6f645aecae494631"
   license "MIT"
   head "https://github.com/railwayapp/cli.git", branch: "master"
 
   bottle do
-    manifest_sha256 "c8ac392d8b242b5d2dac091066edc84a35a7ac8adbd4ab21a77862f20bf9b0ae"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "22e711cf7d4784ac6b59553e5fab01e1031d67372d476bdf6e9e8a1e38fd7a4c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6a3b8f521b2a1a5e11bc4bd413432660dc9774a6308cef90d21df50ee494e57b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f7cdead8608fe9271de4e9c71e96136216bbd41890118880dd46ad3b1efb73a8"
-    sha256 cellar: :any,                 arm64_linux:       "038a27f684eed895198162db2b0a635d1f9d68557cf99d6b0c509322665ac2e7"
-    sha256 cellar: :any,                 x86_64_linux:      "2604da472bde8bde3138096a7e76d2b32e7f1c77817eb44ab962ee338444d4b6"
+    manifest_sha256 "c75708faea30e21e8eeb88b9a4fb2bc0e4e90eaf86606723eaac286129a6383a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "597552a4fefac217d153c7ba2b670accafda12654bcc175af681cf09af4429bd"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "784267d4ec44a88bc6e0f650b5050f4b6621aa2724176b16e3cc606e6def1d5c"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e080438e23bca524182f4a0a25ac6e04ce1b56bb4c49bde86200a2c38f36c4e2"
+    sha256 cellar: :any,                 arm64_linux:       "0ca19a37dc3884971faddbd7796a129a541041bff91928e4a1c39d9049fea645"
+    sha256 cellar: :any,                 x86_64_linux:      "d5bfa4118cc59556dd0a155382ef658d11774c40a40e9df7130c80903e122b4e"
   end
 
   depends_on "rust" => :build

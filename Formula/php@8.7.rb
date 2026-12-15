@@ -1,9 +1,9 @@
 class PhpAT87 < Formula
   desc "General-purpose scripting language"
   homepage "https://www.php.net/"
-  url "https://ghfast.top/https://github.com/php/php-src/archive/1a9c79a2abff8deb0fdac932e73ae71a287b5348.tar.gz?commit=1a9c79a2abff8deb0fdac932e73ae71a287b5348"
+  url "https://ghfast.top/https://github.com/php/php-src/archive/6e03759ceead90a050967e281feaf6e640f3b7de.tar.gz?commit=6e03759ceead90a050967e281feaf6e640f3b7de"
   version "8.7.0"
-  sha256 "1828604ab4cf6dfbb7dadc201ef6ff652cd42ea69117e7bfb5809ff8196e9553"
+  sha256 "a0e159f0282bc9376e67959d502b24fd3ef0ee27b704197554f3677e04153b85"
   license all_of: [
     "PHP-3.01",
 
@@ -28,17 +28,17 @@ class PhpAT87 < Formula
     "TCL",                   # 7
     "Zlib",                  # 8
   ]
-  revision 1
+  revision 2
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/php"
-    rebuild 35
-    manifest_sha256 "a051b5ba3df128eb21c6327b3c8237324c7033cab7c513cf1876e3644381d611"
-    sha256 arm64_golden_gate: "53d80d69556011714d146f115920974de5dbd89b3a059f81b40b882c90264258"
-    sha256 arm64_tahoe:       "594d17ea4b8ffe41c6a022aed80cd244c5e813f12965d04a97d6b76c98a1a931"
-    sha256 arm64_sequoia:     "aa1b98e4db4792b5f18272326c27e362b1530b2d588c751525628e9d357cdf0c"
-    sha256 arm64_linux:       "ea173e623610469bb8da3d443e5f34a78805e62dd2ba06d5dc842692424e8bb5"
-    sha256 x86_64_linux:      "3df0394071e9a6d1671828e0942c9b92bd0f0061d625ef76178f33be0a7a2c54"
+    rebuild 1
+    manifest_sha256 "644e791e8c2e27dd383ce6234126f5dc0666fcf8c6261f017db1b3e3aa851538"
+    sha256 arm64_golden_gate: "a215d56fb29e8232c47f0ffb52bf008e0145ee517796b578323a164f78359e45"
+    sha256 arm64_tahoe:       "4df2a7ee06c6ff090893bbf21f75d4af450b444ff7d23fe6f39f0db1bdd47c04"
+    sha256 arm64_sequoia:     "425a096c131f79b1c230c527b00c853bf8205166694315a76ee36e50123764e6"
+    sha256 arm64_linux:       "2c600075cedb46fc92e6f71642b80e3e99e84c5f0916d7f71aa66b451fb2efe1"
+    sha256 x86_64_linux:      "47a07e4d2040cc4bf966c03db9e37d4756d02519b44efd1d92300dd4f42a2609"
   end
 
   keg_only :versioned_formula
@@ -56,7 +56,7 @@ class PhpAT87 < Formula
   depends_on "freetds"
   depends_on "gd"
   depends_on "gmp"
-  depends_on "icu4c@78"
+  depends_on "icu4c@79"
   depends_on "libpq"
   depends_on "libsodium"
   depends_on "libzip"
@@ -398,26 +398,15 @@ class PhpAT87 < Formula
       </FilesMatch>
     EOS
 
-    begin
-      pid = spawn formula_opt_bin("httpd")/"httpd", "-X", "-f", "#{testpath}/httpd.conf"
+    with_test_process(formula_opt_bin("httpd")/"httpd", "-X", "-f", testpath/"httpd.conf") do
       sleep 10
       assert_match expected_output, shell_output("curl -s 127.0.0.1:#{port}")
+    end
 
-      Process.kill("TERM", pid)
-      Process.wait(pid)
-
-      fpm_pid = spawn sbin/"php-fpm", "-y", "fpm.conf"
-      pid = spawn formula_opt_bin("httpd")/"httpd", "-X", "-f", "#{testpath}/httpd-fpm.conf"
-      sleep 10
-      assert_match expected_output, shell_output("curl -s 127.0.0.1:#{port}")
-    ensure
-      if pid
-        Process.kill("TERM", pid)
-        Process.wait(pid)
-      end
-      if fpm_pid
-        Process.kill("TERM", fpm_pid)
-        Process.wait(fpm_pid)
+    with_test_process(sbin/"php-fpm", "-y", "fpm.conf") do
+      with_test_process(formula_opt_bin("httpd")/"httpd", "-X", "-f", testpath/"httpd-fpm.conf") do
+        sleep 10
+        assert_match expected_output, shell_output("curl -s 127.0.0.1:#{port}")
       end
     end
   end

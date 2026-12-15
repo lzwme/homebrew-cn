@@ -4,8 +4,8 @@ class Gam < Formula
   desc "Command-line management for Google Workspace"
   homepage "https://github.com/GAM-team/GAM"
   # PyPI package has different version `7.50.0` with the github release `7.50.00`, so we use the github one here.
-  url "https://ghfast.top/https://github.com/GAM-team/GAM/archive/refs/tags/v7.56.02.tar.gz"
-  sha256 "3be61948d0c2a6bc3aa84d3622315dfd6fa2a6dcbfc4d1c1620f1a0b160b6a4e"
+  url "https://ghfast.top/https://github.com/GAM-team/GAM/archive/refs/tags/v7.56.04.tar.gz"
+  sha256 "bcbbfb400400bc71e9c6aee63ba3894da46a344aed3e0a7267ea1a3a7b89af6d"
   license "Apache-2.0"
 
   livecheck do
@@ -14,12 +14,12 @@ class Gam < Formula
   end
 
   bottle do
-    manifest_sha256 "5668fb19b657b0c66d7ca29c2b9d00666316041cf11d71b7e2c2627ec2cb1e40"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "de5459e4f28f6f4b6b1e648cdad239228278efcc368310f28ac74e2eb749963f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6d3e99a7d2284a3deba7cf29a30015e229fdff0cc82a2ea483d065958fa2ed94"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9a3f6939b6e2eb6c506f70385addce6e8dcf29921332ae393e6329ce3abfea81"
-    sha256 cellar: :any,                 arm64_linux:       "4b49f8598a502e86955fda8a7141faf1dbfa27d1dc89c02c82b10abaf7d95eb3"
-    sha256 cellar: :any,                 x86_64_linux:      "d9ade11797752776ba338857972a04e075ee8d0e2a74ee33409919243749dce0"
+    manifest_sha256 "b1beff057489edb6208176fe00c4f217d6b19e50e5ebec1edbb5f746c5647ce9"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fca117a689f384a8f2d35f3422c14f667fa3726fe67e09bc49381719b9ca858a"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "627fe9d7c04362b025547d2d917d6bc1c4cc8c20280ec61e2e8cda1f8b0dd0d1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "62d10e8fb35f6cf18b63683767f10e928dfb6cd569027d0d40bb7220db11c4bb"
+    sha256 cellar: :any,                 arm64_linux:       "76ac43104da6d77be2d553ceebdf917cf251812316c1b4cac74ec44bfcc72381"
+    sha256 cellar: :any,                 x86_64_linux:      "883a9155feebc97e158fa929aa1a2a1614b1fc3afd32750c8b24b8049675ee17"
   end
 
   depends_on "cmake" => :build # for pyscard
@@ -66,8 +66,8 @@ class Gam < Formula
   end
 
   resource "filelock" do
-    url "https://files.pythonhosted.org/packages/e6/86/a5b9ec254b90efb180e390e31a4fa50a93b714d6e4174fa9a4ee25607159/filelock-4.3.1.tar.gz"
-    sha256 "4c5ee627c401f1863ac6a0de9a14a28d3bb5f8c730b45e2fd6e5dbc79cf34b9e"
+    url "https://files.pythonhosted.org/packages/b2/de/99f4266dc2b97503fe35af46d4bf54ea4d434bc322992103145c9de7da95/filelock-4.3.2.tar.gz"
+    sha256 "4f0a21c70447782453c06bb20a9863ee385ead1abaef22049af79289496851b3"
   end
 
   resource "google-api-core" do
@@ -161,8 +161,8 @@ class Gam < Formula
   end
 
   resource "lxml" do
-    url "https://files.pythonhosted.org/packages/23/ad/28ecd7cb894d172f3c9c80a075eeeb2017ac62e3632cee05a5f9493547eb/lxml-6.1.3.tar.gz"
-    sha256 "45222d94ddd511536f3b2f7d9deae3b2339b4ce0f075f1ca25703b07cad9dd21"
+    url "https://files.pythonhosted.org/packages/7c/b6/bf9f4746ced527642368ca56a9afe7f8c640fbf672c0f3d64d90f3d4a11f/lxml-6.2.1.tar.gz"
+    sha256 "6cb01e7459e7a99d0e446ef323ec4e2c50549407d606756d1ed5f3e0dc82b8c6"
   end
 
   resource "modern-httplib2" do

@@ -1,18 +1,18 @@
 class Pup < Formula
   desc "CLI companion with 200+ commands across 33+ Datadog products"
   homepage "https://www.datadoghq.com"
-  url "https://ghfast.top/https://github.com/DataDog/pup/releases/download/v3.2.2/pup_3.2.2_source.tar.gz"
-  sha256 "91e41e357184e12b6a490438e371c7defe74c100dda46b158100a6b042312a4b"
+  url "https://ghfast.top/https://github.com/DataDog/pup/releases/download/v3.2.4/pup_3.2.4_source.tar.gz"
+  sha256 "14bf1b3d50358492197143756b61516fc86b7dbe58d033c6e4d00a253fcfca28"
   license "Apache-2.0"
   head "https://github.com/DataDog/pup.git", branch: "main"
 
   bottle do
-    manifest_sha256 "68b33099e89dd4c4036a285ee03031ec673f95ff96e0e1a61fd87eb2e054fffc"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "034fa265cf025d5e7d1109c3217a8b37784fce278a5f6b1d111ad5f0127c0d61"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d21223a9672a601f22ce39867944e4a40c25fecf799794e1f72e9fbef9c44025"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "02875352f27e820f0dfde28e341d048a0cf216eb341657479396a658dad5b00c"
-    sha256 cellar: :any,                 arm64_linux:       "8fd41478297f74c76acc3f9dfac678d4b3870fba5b10b9abb053ada03071fa3a"
-    sha256 cellar: :any,                 x86_64_linux:      "afd335c4dbf3804c7902965a67aaa1db37215583fe918b68bba630c5954f329f"
+    manifest_sha256 "012001c128f472f38891eb9069a537404f517c143d857c7bc046814c1b0b694a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b404e97825a89124b2697bf649f3b70f60dbbf367a94540d69c80f2992c66619"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "02d946265fa20cfa54f5b9defc649d6f10211302b58d106f69174e382a92f3ea"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2676ef149ed3cc8fed69c4d2af829331798b7df85e4e3457c48254b29e47c06a"
+    sha256 cellar: :any,                 arm64_linux:       "cec1bfa4fb167164ee359b816c4b2911638361a678cede7d54573223b4b7cde4"
+    sha256 cellar: :any,                 x86_64_linux:      "754e8e82240aeacf57e011ae6f6c5212cb4b45c8eb7d10cf20d621f326698353"
   end
 
   depends_on "pkgconf" => :build

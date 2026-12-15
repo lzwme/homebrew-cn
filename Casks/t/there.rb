@@ -1,6 +1,6 @@
 cask "there" do
-  version "2.0.0"
-  sha256 "5a9dd8eebbb385f6fa09309b559f4d0341231519f39527bea2315140f7301c7f"
+  version "2.1.2"
+  sha256 "e40a77fc433fd65137e9f031ace11de469f94789ea8c44930af998cad56eeb94"
 
   url "https://ghfast.top/https://github.com/dena-sohrabi/There/releases/download/v#{version}/There.zip"
   name "There"
@@ -19,8 +19,12 @@ cask "there" do
   uninstall signal: ["TERM", "pm.there.There"]
 
   zap trash: [
+    "~/Library/Application Scripts/group.pm.there.There",
+    "~/Library/Application Scripts/pm.there.There",
     "~/Library/Application Support/There",
     "~/Library/Caches/pm.there.There",
+    "~/Library/Containers/pm.there.There",
+    "~/Library/Group Containers/group.pm.there.There",
     "~/Library/Logs/There",
     "~/Library/Preferences/pm.there.There.plist",
   ]

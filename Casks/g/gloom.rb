@@ -1,6 +1,6 @@
 cask "gloom" do
-  version "0.21.0"
-  sha256 "01cd5adeaaa985facead5cc5067aebf9a27b43d493fcaa65aab4fd5af26daa7b"
+  version "0.21.2"
+  sha256 "71e8994e3b4bf4dea42fc0414c0a5f1a2bddaa029d27f3d13708cb3eb68b7c1c"
 
   url "https://ghfast.top/https://github.com/gloom-sh/gloomberb/releases/download/v#{version}/stable-macos-arm64-Gloom.app.zip"
   name "Gloom"

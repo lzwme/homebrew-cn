@@ -7,16 +7,14 @@ cask "mymonero" do
   desc "Wallet for the Monero cryptocurrency"
   homepage "https://mymonero.com/"
 
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
+  deprecate! date: "2026-12-13", because: :discontinued
 
   depends_on :macos
 
   app "MyMonero.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.mymonero.mymonero-desktop.sfl*",
     "~/Library/Application Support/MyMonero",
     "~/Library/Logs/MyMonero",
     "~/Library/Preferences/com.mymonero.mymonero-desktop.plist",

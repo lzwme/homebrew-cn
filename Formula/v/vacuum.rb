@@ -1,18 +1,18 @@
 class Vacuum < Formula
   desc "World's fastest OpenAPI & Swagger linter"
   homepage "https://quobix.com/vacuum/"
-  url "https://ghfast.top/https://github.com/daveshanley/vacuum/archive/refs/tags/v0.43.0.tar.gz"
-  sha256 "42ad95c114a333483e87d2eeeb668bbc2ed2521f536fad961d3b366d83e55599"
+  url "https://ghfast.top/https://github.com/daveshanley/vacuum/archive/refs/tags/v0.43.2.tar.gz"
+  sha256 "4100032de6da1660d27fc1168128dfd84fb0a1f3be3574b4b9b2811d5dfbda36"
   license "MIT"
   head "https://github.com/daveshanley/vacuum.git", branch: "main"
 
   bottle do
-    manifest_sha256 "ff2ea059b7533035d8c54a6e2236a4d19f92378413a334188f8ca6718989dcba"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "50c4310bb4fa8950d8653f6c2fc54948925d7c2e379888a53649142b2bbabf98"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "029f0fec35ca7eabe48dae5b407dd6d62e02e32b4a10e9375eab3c5baaa91d45"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ea845b5305f7fb4eb48165842186732222493d221227e611f4295948bc0a4bda"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "5d7c3d043316ab9674f21cc5a774a9a566dbd067d9c123522a05cb37682b470c"
-    sha256 cellar: :any,                 x86_64_linux:      "7da4c1e85bc75b0cceeab15ba08035e18086e8e4f8cc144725f9bd7d4565dabd"
+    manifest_sha256 "7121e29e90074e61079c99a36cad7ae88e450feba49c3b5493ba8a154ba3b9fc"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a2c6124371e56943b0f3ddc01da6bfc7c19c8d049c1750e4f946d83c2aecf1a8"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8ef857167613c8c507fc6120dd38b1b86bf1ff1e20654b1f9ca3c25b2ac4740f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b5d89a6815e90a1e72524d36857e792fb9a07267de3cadb71bf7763dc5027da5"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "9e34c5517882e95e01ea4eafc0ad270a49cad5af53205f9b48ba9c1b20894054"
+    sha256 cellar: :any,                 x86_64_linux:      "e0bee22c9851d5bb516bb6087e25b5c6713cae0b305ac808ffc7c5adc281bedd"
   end
 
   depends_on "go" => :build

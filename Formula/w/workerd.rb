@@ -1,8 +1,8 @@
 class Workerd < Formula
   desc "JavaScript and WebAssembly runtime for Cloudflare Workers"
   homepage "https://github.com/cloudflare/workerd"
-  url "https://ghfast.top/https://github.com/cloudflare/workerd/archive/refs/tags/v1.20261210.1.tar.gz"
-  sha256 "a927d044d2fc8484b42dd10c03466ac3075460b352b2a51af8d6dd4d0c7ff236"
+  url "https://ghfast.top/https://github.com/cloudflare/workerd/archive/refs/tags/v1.20261214.1.tar.gz"
+  sha256 "5390acd0ed749983d26874ee246f4766f3c9aa7699983cf39db848cda3dfd094"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/cloudflare/workerd.git", branch: "main"
@@ -13,12 +13,12 @@ class Workerd < Formula
   end
 
   bottle do
-    manifest_sha256 "100374a89e71099f137f681c238b46f001ae18530d63ec2a7be159ef69e72856"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f5878c1a8d57fb524ff928a92b16983baf78e255f5d7a41225d5e9c0cace8384"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f5878c1a8d57fb524ff928a92b16983baf78e255f5d7a41225d5e9c0cace8384"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4cc8f0dc89aab4ccb8d5b3e22a246c9826d67bd54f3cbb4aaa64b1cace5c1749"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "34790f22d246c575f27a7c8109252fcbb63ac0d77526b11cb1461e5e2ff9419a"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "dfed3813d88b5e0606bdf1ff379260fb63501c34441ff84bc4dbe656131d1859"
+    manifest_sha256 "e50dee4bc9c0dc39cb75f5ec2b1a474d437a492c1f7cbc9929149fb9e093f799"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "762c06c4f13129b4d83dfa59d1e9ec3af5727e21635d5225991ab6785b0ddcf4"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "762c06c4f13129b4d83dfa59d1e9ec3af5727e21635d5225991ab6785b0ddcf4"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "51acfe4617d2341e101cebfc47332fdd8af9c916427acde8b20b557c065b095f"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "bcb179c7c29b3594b98a0d223736a455743b0b01c6c7b3ecdc39bfe0bfd672e5"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "ad45cf65ee643653be880ed38cca03c73ef042b911322d55324be574da434706"
   end
 
   depends_on "bazel" => :build

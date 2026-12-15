@@ -1,18 +1,18 @@
 class Mcpsnoop < Formula
   desc "Transparent proxy and TUI for debugging MCP traffic"
   homepage "https://github.com/kerlenton/mcpsnoop"
-  url "https://ghfast.top/https://github.com/kerlenton/mcpsnoop/archive/refs/tags/v0.29.0.tar.gz"
-  sha256 "1ef9840973ff97b87dd2e5803b8f99017452475a2d06f1e17887a3f8b82566fc"
+  url "https://ghfast.top/https://github.com/kerlenton/mcpsnoop/archive/refs/tags/v0.31.0.tar.gz"
+  sha256 "5e1f480ed9b333152e381edc4e38aa2ef4fc06f6087716a9c8012c842f956d8f"
   license "MIT"
   head "https://github.com/kerlenton/mcpsnoop.git", branch: "main"
 
   bottle do
-    manifest_sha256 "69e85711bfc3d383b78a2f68b0394e764b9f8646146caa322c20af5fe7aee380"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a1ca9bec3f7ed0e96022301ae6da82349a6f8cdb934c8dee896fc30e427d2a55"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a1ca9bec3f7ed0e96022301ae6da82349a6f8cdb934c8dee896fc30e427d2a55"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a1ca9bec3f7ed0e96022301ae6da82349a6f8cdb934c8dee896fc30e427d2a55"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "6b3517e15ac3607d87c723f4b1c693372bb384c6730c4d935ec3d883281b8135"
-    sha256 cellar: :any,                 x86_64_linux:      "9e360190bb77e16cbb636b69a03df272a30353da6732118867593485cf19c44c"
+    manifest_sha256 "6dac89bd4ce2b3bef8e5d18ec258701248efea8170257a93a8ad1c6415210ad1"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9ae4de467e597ce8d4a0794205e9a3b80cf280129eaf7cfae7a138a98ba56f6d"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9ae4de467e597ce8d4a0794205e9a3b80cf280129eaf7cfae7a138a98ba56f6d"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9ae4de467e597ce8d4a0794205e9a3b80cf280129eaf7cfae7a138a98ba56f6d"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "8e8bcdce1d25a06cc2bbf308dbc9d1aae310289075f2306753622f0184b91f7c"
+    sha256 cellar: :any,                 x86_64_linux:      "44e87e20fc78721f30c3e34ff1d2b5939d484353f78254ccca41a1321631821f"
   end
 
   depends_on "go" => :build

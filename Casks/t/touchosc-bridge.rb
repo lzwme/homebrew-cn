@@ -1,6 +1,6 @@
 cask "touchosc-bridge" do
-  version "1.7.3.152"
-  sha256 "fcc6d30e0c2fff5031c6ca8fa731fff832e0f0bb39e370c961b35d0d291c725a"
+  version "1.8.0.155"
+  sha256 "4b7f9a72536741114f077fd15d1e91fb19a1a3aa6bdd265813a21131161db9f9"
 
   url "https://hexler.net/pub/touchosc/touchosc-bridge-#{version}-macos.dmg"
   name "TouchOSC Bridge"
@@ -16,5 +16,8 @@ cask "touchosc-bridge" do
 
   app "TouchOSC Bridge.app"
 
-  zap trash: "~/Library/Preferences/net.hexler.TouchOSCBridge.plist"
+  zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/net.hexler.touchoscbridge.sfl*",
+    "~/Library/Preferences/net.hexler.TouchOSCBridge.plist",
+  ]
 end

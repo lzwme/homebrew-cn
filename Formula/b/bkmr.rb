@@ -1,8 +1,8 @@
 class Bkmr < Formula
   desc "Unified CLI Tool for Bookmark, Snippet, and Knowledge Management"
   homepage "https://github.com/sysid/bkmr"
-  url "https://ghfast.top/https://github.com/sysid/bkmr/archive/refs/tags/v8.11.0.tar.gz"
-  sha256 "cb359ca38798544cd3548a56332253f9c640ffbcefc39904ac484360f2c1f50d"
+  url "https://ghfast.top/https://github.com/sysid/bkmr/archive/refs/tags/v8.11.3.tar.gz"
+  sha256 "b23a9f2b58b0be4a893554cab141b928907c7953d0ff39c6d7aaf541cf414bfe"
   license "BSD-3-Clause"
   head "https://github.com/sysid/bkmr.git", branch: "main"
 
@@ -12,12 +12,12 @@ class Bkmr < Formula
   end
 
   bottle do
-    manifest_sha256 "ccbba47bf55bfb7d0e531b0dcee9e77c6e9a84d5d63571671c39777b80f73f7c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fa523c8afa254ec3fabf6f11a20b140cccee01e667e6428a89bfab7fb09f6892"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "303bd2421b1ae759fd71b9b63bfc9dad7a9579a5ed710d6d4661b0e1b20b8006"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c143800165b4bb8e39048ce46b2314a682f0dd9b51cb973f32f9b59e304e4c81"
-    sha256 cellar: :any,                 arm64_linux:       "4ecb54a24c22e9e46507efdc2f1343229a1a592cc3d098060cb0bd3a63e53977"
-    sha256 cellar: :any,                 x86_64_linux:      "e044da981bb3645654178bc00b7b6150a315a2279505ef61e9bc34ac687db406"
+    manifest_sha256 "d5048aaec6d9c5d179395fdee0387aa700c8dd466df76d3796e26ad683294d8c"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2f63211b361d0512b44b755b129c78a4b5af44c80bccb50631da30a2f40ab25f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "22d0f8b5ab672cbfc94899ab717245ec0da63f39624bc8ceb25be2cbedb8be74"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7a9b2bbd0577c5931ad488c3de5f6c95bb7a64e21478a66e970ca331f24a76ac"
+    sha256 cellar: :any,                 arm64_linux:       "284afa8924ae80e5dae0ce18536375e803d357b954b2e35c0aaeebd7a3194976"
+    sha256 cellar: :any,                 x86_64_linux:      "aac647775652ebb1e835b8bf2ecf7ee2536049a9f6d3944e22d9ff947a08109b"
   end
 
   depends_on "rust" => :build

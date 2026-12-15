@@ -1,5 +1,5 @@
 cask "proxygen-app" do
-  version "6.7"
+  version "6.8"
   sha256 :no_check
 
   url "https://download.proxygen.app/Proxygen.dmg"
@@ -20,10 +20,12 @@ cask "proxygen-app" do
   uninstall quit: "freshbits.Proxygen"
 
   zap trash: [
+    "~/Library/Application Scripts/6ZSJ45TPYC.group.freshbits.Proxygen",
     "~/Library/Application Scripts/freshbits.Proxygen",
     "~/Library/Application Scripts/group.freshbits.Proxygen",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/freshbits.proxygen.sfl*",
     "~/Library/Containers/freshbits.Proxygen",
+    "~/Library/Group Containers/6ZSJ45TPYC.group.freshbits.Proxygen",
     "~/Library/Group Containers/group.freshbits.Proxygen",
   ]
 end
