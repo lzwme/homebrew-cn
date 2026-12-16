@@ -1,18 +1,18 @@
 class Infisical < Formula
   desc "CLI for Infisical"
   homepage "https://infisical.com/docs/cli/overview"
-  url "https://ghfast.top/https://github.com/Infisical/cli/archive/refs/tags/v0.45.21.tar.gz"
-  sha256 "bd69f35a2a4ff0f830a5c3afab49f8c0fa73c029af4023e18802835095db0fed"
+  url "https://ghfast.top/https://github.com/Infisical/cli/archive/refs/tags/v0.46.1.tar.gz"
+  sha256 "b31881f0168bd43fbefbebafd7def50ad954ec50990c9e2ab381fb318f875466"
   license "MIT"
   head "https://github.com/Infisical/cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "ea5874b68697e56a161f16c7cb87a655174ab96a28f4c0ecd8b60b73ea87e622"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "23bb2ba0f15720d1cc6b74fb4c736c5df615dfb5e4ac7543e1dde284c3892603"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "23bb2ba0f15720d1cc6b74fb4c736c5df615dfb5e4ac7543e1dde284c3892603"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "23bb2ba0f15720d1cc6b74fb4c736c5df615dfb5e4ac7543e1dde284c3892603"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "920246b8fb262823bf34545aa3485858d080d5818ef9352c6b5b52c9a2847620"
-    sha256 cellar: :any,                 x86_64_linux:      "9f7215691f4c632474e31f0c4bfab2b5daa6dccf96ad5d1259ebb6cc7ca33559"
+    manifest_sha256 "90c331ddc0b5d2fc6298d9c286adf28934a99132f4c9916ba8c9473767b1cc14"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "27a8b452e590f6cba4fcd849530d0044e28a482495e29b27c0764a19135d0b25"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "27a8b452e590f6cba4fcd849530d0044e28a482495e29b27c0764a19135d0b25"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "27a8b452e590f6cba4fcd849530d0044e28a482495e29b27c0764a19135d0b25"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "c8278e65aadee2c7c496811d0d305619e19984b170f31fb4ae622f8f6ed876fd"
+    sha256 cellar: :any,                 x86_64_linux:      "2d65d796aef34e2b01aeda9922a8e41c2e922b88440d77c90319f09870e6576e"
   end
 
   depends_on "go" => :build

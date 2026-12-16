@@ -1,8 +1,8 @@
 class Depot < Formula
   desc "Build your Docker images in the cloud"
   homepage "https://depot.dev/"
-  url "https://ghfast.top/https://github.com/depot/cli/archive/refs/tags/v2.103.49.tar.gz"
-  sha256 "c3c4cfa8d7db4de1a182b2738b922c2f59124a4b87a54b68add8e847eccaf71e"
+  url "https://ghfast.top/https://github.com/depot/cli/archive/refs/tags/v2.103.53.tar.gz"
+  sha256 "270a4a280367549610f90f8bcb0b3bb7fdf3cd9e4111fa08198d59dbe8b9b273"
   license "MIT"
   head "https://github.com/depot/cli.git", branch: "main"
 
@@ -14,12 +14,12 @@ class Depot < Formula
   end
 
   bottle do
-    manifest_sha256 "32905c124277c3e8f75b94c7105d819a374b881f750bd4c9ed198c46862b3601"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "92393f9a7b3fd74eedcb1276a49f78047f8e2f964da68638d5f294b30d4e3da7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "92393f9a7b3fd74eedcb1276a49f78047f8e2f964da68638d5f294b30d4e3da7"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "92393f9a7b3fd74eedcb1276a49f78047f8e2f964da68638d5f294b30d4e3da7"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "6f7937f0f9957b000524c4a10b6babe3af8801250f1f57c5f71d962c5a0a5715"
-    sha256 cellar: :any,                 x86_64_linux:      "d1f668663bfe8d74b83f8ac2e13254ac7dbb67b40ade915c2f157d4dea4c6804"
+    manifest_sha256 "8f001d45bc71ecc5a9ef207ea14cc4ed1898a1afbfba3e8b070da535a72f2b35"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3ceae232a6cf845e9961c5f974f34790fea277cb1f124ddd77453aea92b807c6"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3ceae232a6cf845e9961c5f974f34790fea277cb1f124ddd77453aea92b807c6"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3ceae232a6cf845e9961c5f974f34790fea277cb1f124ddd77453aea92b807c6"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "5b5a46e4f2cabe5f37da0cfc3eec36d0348decde448a86a93ca079adb4e88566"
+    sha256 cellar: :any,                 x86_64_linux:      "fb0f51dcf7eb501f893f8918caf20b4ca45deb67530fd0206330315a317b6e5d"
   end
 
   depends_on "go" => :build
