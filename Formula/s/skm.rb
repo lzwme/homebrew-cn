@@ -1,18 +1,19 @@
 class Skm < Formula
   desc "Simple and powerful SSH keys manager"
   homepage "https://timothyye.github.io/skm"
-  url "https://ghfast.top/https://github.com/TimothyYe/skm/archive/refs/tags/v0.9.4.tar.gz"
-  sha256 "07aab769c796f662b1f578be579085af9cd96ab494f293ecbbb8e0fd8155158a"
+  url "https://ghfast.top/https://github.com/TimothyYe/skm/archive/refs/tags/v0.9.5.tar.gz"
+  sha256 "400d5ca7a0e4beb827aadc30f06ca5cda14ddc48bba1da9d92e87a1bf46c222f"
   license "MIT"
   head "https://github.com/TimothyYe/skm.git", branch: "master"
 
   bottle do
-    manifest_sha256 "dc3440fdebb0d6ca1fa416b71944d9bbc4ac38775873d75076a8fb33927df028"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ad07c51d8c411f23604b6c3249daad9c5d34d2319b8706ae8088155f77993cf6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ad07c51d8c411f23604b6c3249daad9c5d34d2319b8706ae8088155f77993cf6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ad07c51d8c411f23604b6c3249daad9c5d34d2319b8706ae8088155f77993cf6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "1a76ba6ed8bd47d26411e1d155451856488cff63bca5fb12fc3bcb5e499e78ff"
-    sha256 cellar: :any,                 x86_64_linux:      "8fc9fc9fdd229b3c020f9b5fcc9f86914163885c4c454bba6e17079607369a58"
+    rebuild 1
+    manifest_sha256 "5150c21bc98d2f03c3ed88474d8c30e736977ce7240c2c0b1552d15c36b4ae35"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1dbfeec9bf9ca95588f465da396e00a36aed0e678d6e5b0972f5fc616dfd2039"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1dbfeec9bf9ca95588f465da396e00a36aed0e678d6e5b0972f5fc616dfd2039"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1dbfeec9bf9ca95588f465da396e00a36aed0e678d6e5b0972f5fc616dfd2039"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "8c24d4b196eeae481c72a6a06e55ce7b27aed64e38a44ae55fa309d7197c1431"
+    sha256 cellar: :any,                 x86_64_linux:      "5da3a7ec7430d631d645a0b890e8ab976966283b8d2acc4e0e723e743240e12c"
   end
 
   depends_on "go" => :build
@@ -25,7 +26,7 @@ class Skm < Formula
 
   def install
     system "go", "build", *std_go_args(ldflags: "-X main.Version=#{version}"), "./cmd/skm"
-    bash_completion.install "completions/skm.bash"
+    generate_completions_from_executable(bin/"skm", "completion")
   end
 
   test do

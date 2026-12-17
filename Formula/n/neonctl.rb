@@ -1,17 +1,17 @@
 class Neonctl < Formula
   desc "Neon CLI tool"
   homepage "https://neon.com/docs/cli"
-  url "https://registry.npmjs.org/neonctl/-/neonctl-9.16.2.tgz"
-  sha256 "4e4519a413991eb7aa27d13406889bc5d41c7b1ac59b20a12867c41e1a427667"
+  url "https://registry.npmjs.org/neonctl/-/neonctl-9.19.2.tgz"
+  sha256 "d91c6456f9bb89183b7f0e141650295677c700114b7eead60916ba24d3130548"
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "534f647c26b66f61d04017689ddfdf5d5236edf4003caf321be1b61f8050543d"
-    sha256 cellar: :any,                 arm64_golden_gate: "38abda91e7eb1bf07b1a880df2e1fb9977539a47771125fccbd1890e578f7a74"
-    sha256 cellar: :any,                 arm64_tahoe:       "38abda91e7eb1bf07b1a880df2e1fb9977539a47771125fccbd1890e578f7a74"
-    sha256 cellar: :any,                 arm64_sequoia:     "38abda91e7eb1bf07b1a880df2e1fb9977539a47771125fccbd1890e578f7a74"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8d1029efc833a0440581357250689d40baf6df024c45d20d8ed54e95ec80671b"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "47bc27ffc16a24a48a23c9863f6afa9caabc956800896fd2d8ac44922ae4858f"
+    manifest_sha256 "8f9379e8399f9d0314b2c538056255ce8ac8ca9bd358384207c2322432aecc91"
+    sha256 cellar: :any,                 arm64_golden_gate: "909bb254aab64776dfe9d291d9838982547c2b6268e36b3785520fddcad84ede"
+    sha256 cellar: :any,                 arm64_tahoe:       "909bb254aab64776dfe9d291d9838982547c2b6268e36b3785520fddcad84ede"
+    sha256 cellar: :any,                 arm64_sequoia:     "909bb254aab64776dfe9d291d9838982547c2b6268e36b3785520fddcad84ede"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "545d9f309c053cbe680adacc8afd9c1199988392c859a367446280ac6e56fd75"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "817c082838a01eb55ba7b93f78040aad26e1599deb2e6678a9bd3eb5cb9f3ec2"
   end
 
   depends_on "esbuild" # replaces the bundled copy

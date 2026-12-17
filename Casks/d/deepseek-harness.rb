@@ -1,6 +1,6 @@
 cask "deepseek-harness" do
-  version "0.3.0-rc.2"
-  sha256 "d774c0f3ca10023d71c5d68071374a72dd675889760251b13b645a27d77da30d"
+  version "0.3.0-rc.3"
+  sha256 "6643dedc93729185df33dd76e3fa57bb345411e04a662cd3ce704c68858cc6e5"
 
   url "https://download.deepseek.com/dsh-desk/bin/mac-arm64/stable/deepseek-harness-#{version}-mac-arm64.zip"
   name "DeepSeek Harness"
@@ -24,6 +24,7 @@ cask "deepseek-harness" do
     "~/.dsh",
     "~/Library/Application Support/@deepseek-ai/dsh-desktop",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.deepseek.dsh.sfl*",
+    "~/Library/Application Support/DeepSeek Harness",
     "~/Library/Caches/@deepseek-ai/dsh-desktop",
     "~/Library/Caches/@deepseek-aidsh-desktop-updater",
     "~/Library/Caches/com.deepseek.dsh",

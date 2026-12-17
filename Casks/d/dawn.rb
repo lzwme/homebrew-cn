@@ -1,9 +1,9 @@
 cask "dawn" do
   arch arm: "aarch64", intel: "amd64"
 
-  version "0.2.0.556"
-  sha256 arm:   "ff3e1edff5368e30a67568d6d02dacffa71fca7e4fde08ddb551b7e07efb33af",
-         intel: "3dafef7e8a3b1cd608c157e4be11e3b5328798957649569e0fa3f4e559801a62"
+  version "0.2.0.559"
+  sha256 arm:   "b2f4e50ddaa028e8066dd463be16dfdc6c3539763eb7f538e13d0236e594815d",
+         intel: "2bd3af9d11213d589c1c9f6b054c159c3b2cff4756d6ea2be1d6ce60d5d2edf0"
 
   url "https://cdn.dawn.gg/launcher/builds/#{version}/site/dawn-launcher-#{version}-mac-#{arch}.dmg"
   name "Dawn"

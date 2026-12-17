@@ -1,18 +1,18 @@
 class LovableOj < Formula
   desc "Experimental next generation frontend tooling"
   homepage "https://github.com/lovablelabs/oj"
-  url "https://ghfast.top/https://github.com/lovablelabs/oj/archive/refs/tags/v0.5.16.tar.gz"
-  sha256 "7ff12b5ca3a61af9a1254b5b022c648f4838db0771bfa74580cd8eba71725ecf"
+  url "https://ghfast.top/https://github.com/lovablelabs/oj/archive/refs/tags/v0.5.18.tar.gz"
+  sha256 "683db36817d70723e34e6ce7895f5de47015d555f4c15194165b78c652232cd1"
   license "MIT"
   head "https://github.com/lovablelabs/oj.git", branch: "main"
 
   bottle do
-    manifest_sha256 "efeea6e08000c54a9fc244033b188eac0d293393dc16850db94e1bc9a801cb5c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "586b6ec2bc92721b506af45735082dfc148563c4777d964682543ef09a507f9a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "616c42189a0612f998df526529635760cbe5c76395acdec0ed858cca2290a9c0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "99163ac033b9e80699493b891ee455beb7bb107068acd904427ccd55a13f0b5d"
-    sha256 cellar: :any,                 arm64_linux:       "5bf878b25fce82b3e91d435380ef782fce0c9671cfd860c1690531a967614cef"
-    sha256 cellar: :any,                 x86_64_linux:      "679aab1d598d77200b422186590f638b1923ab274ed57290517eff82ca0a5091"
+    manifest_sha256 "a057411907745ee1f44b88fb564b23c3f31e6faee57257b95d127851e171a9af"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1e8ded02cefd94d464ad6298d27a8b05bb11e0bc4e7ffb2e4e78c1fdfba88f0b"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "be370d7a825558953859adc7af23b2980b3dc37b5ff4eb160d0ea1cdd4c6494c"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fb063182b809d2549047ca1f8f870fac62b833ebfbcd8d4fb7f57b6f3a4a2db4"
+    sha256 cellar: :any,                 arm64_linux:       "6c942d019d114873c4ad279033bd70c987bf6c0b82f0af206d2791dcc333fdef"
+    sha256 cellar: :any,                 x86_64_linux:      "10a86a367347cf933513f429b60d724854432b2c614172248c32d1719323d18a"
   end
 
   depends_on "cmake" => :build

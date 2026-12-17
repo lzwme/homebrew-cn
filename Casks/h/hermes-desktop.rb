@@ -1,6 +1,6 @@
 cask "hermes-desktop" do
-  version "1.0.4,rc.5"
-  sha256 "0a0ff3b7a80e6d8b38e6a0607c70d0c789b9f453422c4faad3ac23cb1a49b06f"
+  version "1.0.6,rc.1"
+  sha256 "ef8f35c7a9c1784bd0d2f82cb939ba0842be8528e7e14374f0834c0668c1c619"
 
   url "https://hermes-assets.nousresearch.com/releases/tag/#{version.csv.second}-v#{version.csv.first}/HermesBundled-#{version.csv.first}-mac-arm64.dmg"
   name "Hermes Agent Desktop"
@@ -31,6 +31,7 @@ cask "hermes-desktop" do
 
   zap trash: [
         "~/.cache/hermes-pycache",
+        "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.nousresearch.hermes-bundled.sfl*",
         "~/Library/Application Support/Hermes",
         "~/Library/Caches/com.nousresearch.hermes-bundled.ShipIt",
         "~/Library/Caches/com.nousresearch.hermes.setup",
