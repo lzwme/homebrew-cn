@@ -1,9 +1,9 @@
 cask "littlebird" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.87.389"
-  sha256 arm:   "7217b31ea228dc4fc2b4f8cd04853cfa407fb85fac27f0865088faa614f0680f",
-         intel: "f9884a1da3a23bd0e043dbef927e56ca8581b767ee696fd99b9139f104f1849a"
+  version "0.87.402"
+  sha256 arm:   "eac9d49537166d26ec1c48e7a09fef62ed5aefa496539a6639556a54cbc5ee57",
+         intel: "354ee7f69fa4758d9198dc4b142ad092b82e29415ec7ceb524592dcaf47d3b52"
 
   url "https://downloads.littlebird.ai/#{arch}/Littlebird-Mac-#{arch}-#{version}-Installer.dmg"
   name "Littlebird"

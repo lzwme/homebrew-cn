@@ -1,8 +1,8 @@
 class Flix < Formula
   desc "Statically typed functional, imperative, and logic programming language"
   homepage "https://flix.dev/"
-  url "https://ghfast.top/https://github.com/flix/flix/archive/refs/tags/v0.81.0.tar.gz"
-  sha256 "5cfa30b79539152b2dfad148e69999ddef47c52e42809c579042dcb7d855550b"
+  url "https://ghfast.top/https://github.com/flix/flix/archive/refs/tags/v0.82.1.tar.gz"
+  sha256 "2caaf38893297fe41a96e2297c792a457f5733deb700fd3645c07ca3bbbe021e"
   license "Apache-2.0"
   head "https://github.com/flix/flix.git", branch: "master"
 
@@ -12,8 +12,12 @@ class Flix < Formula
   end
 
   bottle do
-    manifest_sha256 "80e4a3489bf368aa12a92990ae8f147d3ade03efb16503c0abd34f314afff49f"
-    sha256 cellar: :any_skip_relocation, all: "9cac68b8c6d9a5c6e6de1bfd08d673ad77327b41677a58c03db24799ec18bcec"
+    manifest_sha256 "556304b196a0bf4b8e5bcbd5721cb8ce27b54eb5ad2d04f4a1c27563cfe10974"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "30f166eedecc0c06cfbc961fa584f6a938680a6da041e086df0bc3420e2efdfa"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "30f166eedecc0c06cfbc961fa584f6a938680a6da041e086df0bc3420e2efdfa"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "30f166eedecc0c06cfbc961fa584f6a938680a6da041e086df0bc3420e2efdfa"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "367d52f0d7a9533a311439b64d5253e3b51b31da18ceed6dd226cc1f1ffe1db5"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "367d52f0d7a9533a311439b64d5253e3b51b31da18ceed6dd226cc1f1ffe1db5"
   end
 
   depends_on "mill" => :build

@@ -2,11 +2,11 @@ cask "copilot-language-server" do
   arch arm: "arm64", intel: "x64"
   os macos: "darwin", linux: "linux"
 
-  version "1.580.5"
-  sha256 arm:          "f43e366d62237c9337c5b84c5ce6d4425d9f159e772b28a142244b04bc06f255",
-         intel:        "92a6cb51365f6619dbfd0a54f6b2ed2229748694f2ae154a306da698d7625f92",
-         arm64_linux:  "9164888ead67f155ce62499c9b0e972072cebd09d080ce2de680fa1d5ab8b2fa",
-         x86_64_linux: "255f14442e5a340319b29ef201472a59390db5a0c25cf7596c3e2400aa46f7cf"
+  version "1.582.0"
+  sha256 arm:          "fb6a6177d86c4450e441b32e5479d459cba739271af0855b595835f743b3fa25",
+         intel:        "e9e8b743ac7975da43bac527af5cb0029b7526f20c4ef8c996cf7e90a6f68afc",
+         arm64_linux:  "e1b9e2f95b5b0fa693760ee3e38268d969efd9216044683b62b4bd96ab76a6ec",
+         x86_64_linux: "06424598e27dd48b688efd9b0637df7854c82ac3f0fd7a6d97039d5daaa797b9"
 
   url "https://ghfast.top/https://github.com/github/copilot-language-server-release/releases/download/#{version}/copilot-language-server-#{os}-#{arch}-#{version}.zip"
   name "GitHub Copilot Language Server"
