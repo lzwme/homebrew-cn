@@ -1,8 +1,8 @@
 class Nift < Formula
   desc "Fast dependency-aware website generator"
   homepage "https://nift.dev/"
-  url "https://ghfast.top/https://github.com/nift-dev/nift/archive/refs/tags/v4.14.0.tar.gz"
-  sha256 "424b9ec8cf5d3b2e3574a901a38f0ac135776db762167528e928b8d5fde74767"
+  url "https://ghfast.top/https://github.com/nift-dev/nift/archive/refs/tags/v4.16.0.tar.gz"
+  sha256 "7855e1bf0cc0075d6f75600066a26de75920b904125b123e468404aca61666f7"
   license "MIT"
 
   livecheck do
@@ -11,12 +11,12 @@ class Nift < Formula
   end
 
   bottle do
-    manifest_sha256 "7256901bb0509a10313df5475daf54b24bf023cd30b84d35ad0628b0c78fcff2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b8d3259358f4b1f0d8ae5ac38909a44aa0c27f6dfb1daf06947a0c42e6c6da26"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6a5f35667d5b9cbaceb7d9628895933b07124d8859218cc4fbae25c6ec541c2a"
-    sha256 cellar: :any,                 arm64_sequoia:     "48ff2cccb66236521e02155930a461ae0aff35706c8d115dab11b330734823c5"
-    sha256 cellar: :any,                 arm64_linux:       "131328ae3852da2b5e6113513314e8c5d9de081bd6a89c5d1deca22a6ccf1f5a"
-    sha256 cellar: :any,                 x86_64_linux:      "b8f87f11cdc8bc4bab97d147add662d1aa4489416af7ca536361554e8d05afbb"
+    manifest_sha256 "6eaf86db298156a618f571d6c7d5f52802eacdeaea95014251e30ad0fc9d0947"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9ac7e7e41092ed82fb83990feb430927e552c1f76134fd17cb7cb0ec4b26dcef"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "21b336b10ab1f6501a5e70f89b267771b80f67a136f521e6d27ff4892896f235"
+    sha256 cellar: :any,                 arm64_sequoia:     "8a2c9fde4b7b1f5cbf2b252782ce86a11d1df096d4ae030d0d21a1cbe2b477b6"
+    sha256 cellar: :any,                 arm64_linux:       "317cd95641d2907110592782e620b781267d7ca2b697c7dd02d6adef35619f46"
+    sha256 cellar: :any,                 x86_64_linux:      "c12ba62c081999a8f0ba28b61cdbdd412d2c9c64b71ac077752c2fb022b68e8e"
   end
 
   uses_from_macos "python" => :build
@@ -27,13 +27,6 @@ class Nift < Formula
     fails_with :clang do
       cause "floating-point `std::from_chars` requires macOS 26 libc++"
     end
-  end
-
-  patch do
-    url "https://github.com/nift-dev/nift/commit/ca04565f20c8c8b0b4c2e1f4707c485f6904369d.patch?full_index=1"
-    sha256 "935243c8885c69d194750b8657b096d0578184a87d4e855f08a622cf1f672094"
-    type :unofficial
-    resolves "https://github.com/nift-dev/nift/pull/4"
   end
 
   patch do

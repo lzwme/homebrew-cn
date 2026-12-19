@@ -1,17 +1,17 @@
 class Rollup < Formula
   desc "Next-generation ES module bundler"
   homepage "https://rollupjs.org/"
-  url "https://registry.npmjs.org/rollup/-/rollup-4.71.1.tgz"
-  sha256 "ef8b3d1436845927a7a77c59dd9111ad9bc0d617a7191b14fda9c347257f8f23"
+  url "https://registry.npmjs.org/rollup/-/rollup-5.0.2.tgz"
+  sha256 "a7e095463aa1e530cb55971f1abc504c693ca74c0949df5aeb598a3c15003932"
   license all_of: ["ISC", "MIT"]
 
   bottle do
-    manifest_sha256 "d4ab658ecfa56d76e0bab7b9ccf94c109d51d76434858b6e415b93de929e3fd8"
-    sha256 cellar: :any,                 arm64_golden_gate: "8ff2a1e8728aa9dbcc4d1166048f299e423fd537415aefcc0b2441246a953d85"
-    sha256 cellar: :any,                 arm64_tahoe:       "8ff2a1e8728aa9dbcc4d1166048f299e423fd537415aefcc0b2441246a953d85"
-    sha256 cellar: :any,                 arm64_sequoia:     "8ff2a1e8728aa9dbcc4d1166048f299e423fd537415aefcc0b2441246a953d85"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "bdd7d47d1d30bce3d0dde814229310aa093a66deccc69154b1254c2a5b6433a5"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "b9db08f3f6327fd34c4bbad7729b3a27ac3edec451a6353222ac2638b81421c3"
+    manifest_sha256 "68d7431a884f126cb4e528cf567b562fd7ca3266429041980c8641f15131992b"
+    sha256 cellar: :any,                 arm64_golden_gate: "190c5efad84e803f38f0d905c056baaaee4c7ab2b2c5907ade6047c793c972fe"
+    sha256 cellar: :any,                 arm64_tahoe:       "190c5efad84e803f38f0d905c056baaaee4c7ab2b2c5907ade6047c793c972fe"
+    sha256 cellar: :any,                 arm64_sequoia:     "190c5efad84e803f38f0d905c056baaaee4c7ab2b2c5907ade6047c793c972fe"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "692068d64fded78c18380151a0fa696612d9eb3ae3056c71b7674319fc3f4842"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "166954c25177519637def2d4efa6de3fb2c40fe37499101ec41155280e05ca28"
   end
 
   depends_on "node"
@@ -21,10 +21,6 @@ class Rollup < Formula
   def install
     system "npm", "install", *std_npm_args
     bin.install_symlink libexec.glob("bin/*")
-
-    # Replace universal binaries with their native slices
-    node_modules = libexec/"lib/node_modules/rollup/node_modules"
-    deuniversalize_machos node_modules/"fsevents/fsevents.node"
   end
 
   test do

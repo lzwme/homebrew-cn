@@ -5734,7 +5734,7 @@ Homebrew-homebrew-core/Formula/o/owamp.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/o/owfs.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/o/ox.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/o/oxen.rb, Homebrew/homebrew-core, 1
-Homebrew-homebrew-core/Formula/o/oxfmt.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/o/oxfmt.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/o/oxipng.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/o/oxker.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/o/oxlint.rb, Homebrew/homebrew-core, 1
@@ -6301,6 +6301,7 @@ Homebrew-homebrew-core/Formula/p/pympress.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/p/pymupdf.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/p/pyoxidizer.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/p/pyp.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/p/pyperf.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/p/pyperformance.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/p/pypy.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/p/pypy3.10.rb, Homebrew/homebrew-core, 1
@@ -6330,6 +6331,7 @@ Homebrew-homebrew-core/Formula/p/python-lsp-server.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/p/python-markdown.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/p/python-matplotlib.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/p/python-packaging.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/p/python-sbom.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/p/python-setuptools.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/p/python-tabulate.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/p/python-tk@3.10.rb, Homebrew/homebrew-core, 0
@@ -7711,6 +7713,7 @@ Homebrew-homebrew-core/Formula/t/texres.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/t/text-embeddings-inference.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/t/textidote.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/t/texttest.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/t/texturecraft-cli.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/t/tf-profile.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/t/tf-summarize.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/t/tfautomv.rb, Homebrew/homebrew-core, 1
@@ -14289,6 +14292,7 @@ Homebrew-homebrew-cask/Casks/m/mqtt-explorer.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/m/mqttfx.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/mqttx.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/m/msgfiler.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/m/msty-handy.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/msty.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/mstystudio.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/mtmr.rb, Homebrew/homebrew-cask, 1
@@ -15164,6 +15168,7 @@ Homebrew-homebrew-cask/Casks/r/raven-reader.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/r/raw-photo-processor.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/r/rawtherapee.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/r/ray.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/r/raycast-agents.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/r/raycast-glaze.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/r/raycast.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/r/rayon.rb, Homebrew/homebrew-cask, 0
@@ -15776,7 +15781,7 @@ Homebrew-homebrew-cask/Casks/s/strongvpn.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/structuredlogviewer.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/studio-3t-community.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/studio-3t.rb, Homebrew/homebrew-cask, 0
-Homebrew-homebrew-cask/Casks/s/studiolinkstandalone.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/s/studiolink.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/subethaedit.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/subgit.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/subler.rb, Homebrew/homebrew-cask, 1

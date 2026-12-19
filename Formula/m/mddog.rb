@@ -1,18 +1,18 @@
 class Mddog < Formula
   desc "GitHub-style terminal Markdown viewer with big headings, diagrams, and math"
   homepage "https://github.com/qu8n/mddog"
-  url "https://ghfast.top/https://github.com/qu8n/mddog/archive/refs/tags/v1.16.0.tar.gz"
-  sha256 "e45c26fab6891e14ea95d5c69fe5a916b3442d7fd244f95397c72dd6b8e29dad"
+  url "https://ghfast.top/https://github.com/qu8n/mddog/archive/refs/tags/v1.18.0.tar.gz"
+  sha256 "252520c1fe2bdd92d95d1aa4d6f36c956036e66521288a1a0c5f2df6398c21dc"
   license "MIT"
   head "https://github.com/qu8n/mddog.git", branch: "main"
 
   bottle do
-    manifest_sha256 "eb2e2886bd2a8a299545d068835bc287ad53e93602ed2c3779e1323aeb5404ac"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8dd5852a1a8f0cefaeefac9c724732d6783efdf520c0e17d3be6021cd64156fd"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d618d3cb3f9e60239060c1419f3502fbbcf507ac203b64b9475f1adc403347fb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f8d061dca129ea29c1fb1dd54c0381176dae2edcec2274d06fcfdc27d39f4d37"
-    sha256 cellar: :any,                 arm64_linux:       "a3af0c615138f9e91b387e7c209adff8504fab9d69d730cac9c4797c3feb8398"
-    sha256 cellar: :any,                 x86_64_linux:      "492604268506e48b808c48476eb461f96a9a1634016a733f3556292d0ecf3bbd"
+    manifest_sha256 "64141a2365f58068e8e46907de858ed2524f96243a9961237bd57afe7b130619"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2c2aa30e6d74c222a0df7ba3dd821ce99cec019875614e988cd9ff7ea5d26990"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4344f99dada7e67c6d682e681a14e852c614bfadb552dc14d371d87ff6bf50df"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "01b4a23fe9323a7ef0fd5daa90e4898149d9950a38493e6cdd8a4e55f6ddebc3"
+    sha256 cellar: :any,                 arm64_linux:       "2739d7356aeccbaf825802c6092864ba87d0f626eec41047b1ab274aa51e9b0b"
+    sha256 cellar: :any,                 x86_64_linux:      "302f80f1eb9ceeacb22005cc54852331b1bf519d3a23063269c4ee40021aa65c"
   end
 
   depends_on "rust" => :build

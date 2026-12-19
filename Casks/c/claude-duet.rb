@@ -1,6 +1,6 @@
 cask "claude-duet" do
-  version "1.261217,50165717354"
-  sha256 "e95be3d72d6555910cf7e146bf17735f7f2258aa0766e7f3473c91d21a095704"
+  version "1.261218,50395306924"
+  sha256 "07f62b131f005637f794b079050d5770509ef1c6801a22f273afda7d2cd0dfa1"
 
   url "https://downloads.claude.ai/claude-duet/mac/builds/#{version.csv.second}/AiboMac-#{version.csv.first}.zip"
   name "Claude Duet"
