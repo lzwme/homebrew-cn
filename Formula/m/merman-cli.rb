@@ -1,17 +1,17 @@
 class MermanCli < Formula
   desc "Mermaid.js, but headless, in Rust"
   homepage "https://frankorz.com/merman/"
-  url "https://ghfast.top/https://github.com/Latias94/merman/archive/refs/tags/v0.12.5.tar.gz"
-  sha256 "274925e8577fb6540647851b600e74ce89049f0ca062f14fcdf7281ff93be7dd"
+  url "https://ghfast.top/https://github.com/Latias94/merman/archive/refs/tags/v0.13.1.tar.gz"
+  sha256 "1d757307a6e99aa4dd66110def278406dfd79c16c06fdfe36d0c2e440b664ec7"
   license any_of: ["MIT", "Apache-2.0"]
 
   bottle do
-    manifest_sha256 "09e5825b16f352c56c90f701c3b65a31af936ce7126cdaf4600d6cd073f83720"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "21b79ed6f51ed4011fd3286608645fd0a2b435345bc39638d130618dfecd4b71"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cecb76901d0f565829a018263e53bd5844a18d6192e2504ca2566ff45de15fa9"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f682317942060da72d6302762b26322a3a6cd99451a3d6ae1602fb27c69013e5"
-    sha256 cellar: :any,                 arm64_linux:       "72fefa9431be57b1e7d06475f31224991fb7911903dc520b500f02bb9bd7336e"
-    sha256 cellar: :any,                 x86_64_linux:      "4d7058f0e31c2d2bcf64e099b494cb7b7939ea216279ecb7db1dac29ae7d7d9a"
+    manifest_sha256 "8a23e1ad39c98f6abed47948270e01c4361d149ee9033e12e9a4aa784d2c6abe"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c7a7e7ad348a34e072c2e64691e509e18906d8e63eb5047cc000f6c03670977b"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "89ca84f31f2351320cc5b0be45431eeaac5109ff2372b633bd176f51abd3c029"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "497976abdf36083ae755c711750b61ad37699c95b9aef1167f6580e29113128e"
+    sha256 cellar: :any,                 arm64_linux:       "7a3191e7bf984c9403bf2ed04922144ae84871acf934a57f5cfcc86317ea5522"
+    sha256 cellar: :any,                 x86_64_linux:      "243f03be897b1bef28534950fee121ca4ecb2c9d959e9bbb8c8c385096d2dd8a"
   end
 
   depends_on "rust" => :build
@@ -23,7 +23,7 @@ class MermanCli < Formula
   end
 
   def install
-    system "cargo", "install", *std_cargo_args(path: "crates/merman-cli")
+    system "cargo", "install", *std_cargo_args(path: "crates/merman-cli", features: %w[math network-icons])
 
     generate_completions_from_executable(bin/"merman-cli", "completion", shells: [:bash, :zsh, :fish, :pwsh])
     man1.install Dir["crates/merman-cli/assets/man/*.1"]

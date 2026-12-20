@@ -317,6 +317,7 @@ Homebrew-homebrew-core/Formula/a/asroute.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/assh.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/assimp.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/assimp@5.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/a/ast-bro.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/ast-grep.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/astgen.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/astra.rb, Homebrew/homebrew-core, 1
@@ -2066,6 +2067,7 @@ Homebrew-homebrew-core/Formula/e/ezstream.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/f/f2.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/f/f3.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/f/f3d.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/f/f5c.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/f/faac.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/f/faad2.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/f/faas-cli.rb, Homebrew/homebrew-core, 1
@@ -4779,6 +4781,7 @@ Homebrew-homebrew-core/Formula/m/massdriver.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/m/massren.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/m/mat2.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/m/matcha.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/m/materialcraft-cli.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/m/math-comp.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/m/matlab2tikz.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/m/matplotplusplus.rb, Homebrew/homebrew-core, 1
@@ -5339,7 +5342,7 @@ Homebrew-homebrew-core/Formula/n/nifi-toolkit.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/n/nifi.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/n/nift.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/n/nikto.rb, Homebrew/homebrew-core, 1
-Homebrew-homebrew-core/Formula/n/nim.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/n/nim.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/n/ninja.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/n/ninvaders.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/n/nip4.rb, Homebrew/homebrew-core, 1
@@ -6299,6 +6302,7 @@ Homebrew-homebrew-core/Formula/p/pylyzer.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/p/pymol.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/p/pympress.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/p/pymupdf.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/p/pynitrokey.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/p/pyoxidizer.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/p/pyp.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/p/pyperf.rb, Homebrew/homebrew-core, 0
@@ -6541,6 +6545,7 @@ Homebrew-homebrew-core/Formula/r/rbenv.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/r/rbspy.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/r/rbtools.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/r/rbw.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/r/rclip.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/r/rclone.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/r/rcm.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/r/rcs.rb, Homebrew/homebrew-core, 0
@@ -6775,7 +6780,7 @@ Homebrew-homebrew-core/Formula/r/ruby@3.1.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/r/ruby@3.2.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/r/ruby@3.3.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/r/ruby@3.4.rb, Homebrew/homebrew-core, 0
-Homebrew-homebrew-core/Formula/r/rubyfmt.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/r/rubyfmt.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/r/ruff-lsp.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/r/ruff.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/r/rulesync.rb, Homebrew/homebrew-core, 0
@@ -9493,6 +9498,7 @@ Homebrew-homebrew-cask/Casks/c/charles@4.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/c/charmstone.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/c/chatall.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/c/chatbox.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/c/chatcut.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/c/chatglm.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/c/chatgpt-atlas.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/c/chatgpt-classic.rb, Homebrew/homebrew-cask, 0
@@ -9782,6 +9788,7 @@ Homebrew-homebrew-cask/Casks/d/dangerzone.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/d/dante-controller.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/d/dante-via.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/d/dante-virtual-soundcard.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/d/darkline.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/d/darkmodebuddy.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/d/darktable.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/d/daruma.rb, Homebrew/homebrew-cask, 0
@@ -14747,6 +14754,7 @@ Homebrew-homebrew-cask/Casks/p/paragon-camptune.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/p/paragon-extfs.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/p/paragon-extfs@11.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/p/paragon-ntfs.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/p/parallel-code.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/p/parallels-client.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/p/parallels-toolbox.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/p/parallels-virtualization-sdk.rb, Homebrew/homebrew-cask, 0
@@ -14769,6 +14777,7 @@ Homebrew-homebrew-cask/Casks/p/paste.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/p/pastebot.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/p/pastebot@2.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/p/pastenow.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/p/patchy.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/p/path-finder.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/p/paulxstretch.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/p/pb.rb, Homebrew/homebrew-cask, 1
@@ -15767,6 +15776,7 @@ Homebrew-homebrew-cask/Casks/s/stockbit.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/stolendata-mpv.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/stoplight-studio.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/storyboarder.rb, Homebrew/homebrew-cask, 1
+Homebrew-homebrew-cask/Casks/s/strata-files.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/stratoshark.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/strawberry-wallpaper.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/strawberry.rb, Homebrew/homebrew-cask, 0

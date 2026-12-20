@@ -1,21 +1,25 @@
 class Webpack < Formula
   desc "Bundler for JavaScript and friends"
   homepage "https://webpack.js.org/"
-  url "https://registry.npmjs.org/webpack/-/webpack-5.113.0.tgz"
-  sha256 "095755cb8e271b3f38615ae794264f314b1e4dd3158c5677e8700aee9ea20bb7"
+  url "https://registry.npmjs.org/webpack/-/webpack-5.114.1.tgz"
+  sha256 "b56e6ef5b9658b56984fd9a02fcb35fbc226edb38155165cab8e8cdfbc752a4c"
   license "MIT"
   head "https://github.com/webpack/webpack.git", branch: "main"
 
   bottle do
-    manifest_sha256 "8ad096a18b617c8282f04e6d0795d3c1b8d62409fb9ee84ece594501c0beb529"
-    sha256 cellar: :any_skip_relocation, all: "45bdf52e3b3fad78e82a36ce8f9b95c5e4d9b2a3fa5c9846b80ba091a4ccb711"
+    manifest_sha256 "7dfe6c18083d0fd1d57971818690ea97d319d7acbcd078467403f1025dac33a2"
+    sha256 cellar: :any_skip_relocation, all: "fbf1a3dbea22a95d9940cad676e6988854e43b73b428f54a39bf9d04a193d382"
   end
 
   depends_on "node"
 
   resource "webpack-cli" do
-    url "https://registry.npmjs.org/webpack-cli/-/webpack-cli-7.3.1.tgz"
-    sha256 "833aab597a1f8748bd943a961763fe4a5640c7efa6c6e5c0e88a497db90c42dd"
+    url "https://registry.npmjs.org/webpack-cli/-/webpack-cli-7.3.3.tgz"
+    sha256 "2816776f9c9103da44b40a6d2d37f133242e6194e37ec5dc929b22aa1450375a"
+
+    livecheck do
+      url :url
+    end
   end
 
   allow_network_access! :build
@@ -52,6 +56,6 @@ class Webpack < Formula
     JS
 
     system bin/"webpack", "bundle", "--mode=production", testpath/"index.js"
-    assert_match 'const e=document.createElement("div");', (testpath/"dist/main.js").read
+    assert_match "document.createElement(`div`)", (testpath/"dist/main.js").read
   end
 end

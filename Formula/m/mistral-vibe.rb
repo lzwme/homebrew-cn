@@ -3,18 +3,18 @@ class MistralVibe < Formula
 
   desc "Minimal CLI coding agent"
   homepage "https://github.com/mistralai/mistral-vibe"
-  url "https://files.pythonhosted.org/packages/8e/fb/15f1bb8aa0aee3e9f6d9da368c46ad39e14a6b5148b77537f8631b7b2bb2/mistral_vibe-3.2.4.tar.gz"
-  sha256 "6565e86f98e881f6c2104108551fcea44aaff8f8226696122256c60dd109d30c"
+  url "https://files.pythonhosted.org/packages/16/64/02673555b1266ff002a360685b929d696edf5abba776e20ef0027bb37f93/mistral_vibe-3.2.7.tar.gz"
+  sha256 "fb3cc1da79a6ca8ae2f099e131db9fda016b8c2586356ddec5148f382b8ac96b"
   license "Apache-2.0"
   head "https://github.com/mistralai/mistral-vibe.git", branch: "main"
 
   bottle do
-    manifest_sha256 "6d14977dd13b6ff8603ba3b5334a6059543c69840c43ba5413c688fb2ecc1817"
-    sha256 cellar: :any, arm64_golden_gate: "e96a0d0db122f70ce71ceae46c0b68ef942f1cc867daa115ea8beb476ef41682"
-    sha256 cellar: :any, arm64_tahoe:       "93ea7d280f3ce081538cb49f26851c5073f754fc0de9bdb1c73b20ad8c418a6b"
-    sha256 cellar: :any, arm64_sequoia:     "e6a2364270248a741bca16580ee330493aebb040a8671019be5d793993564ae9"
-    sha256 cellar: :any, arm64_linux:       "5dde5fee6bb0bf75f001e877f87cd99fe84f954079e4e2bdaec01afbfa6e4d71"
-    sha256 cellar: :any, x86_64_linux:      "117047feeae7bdd87e62ed44fb41be54551383f36019f86bd7defadc5f5113eb"
+    manifest_sha256 "5dbafa817ab10a8cc569503bd3a95c292500dd0f84c8585a5f7c9b09132047d6"
+    sha256 cellar: :any, arm64_golden_gate: "069110441a9e5ab5583ad388b7b087496a976c21958d0e831ef00c8f92bc25f4"
+    sha256 cellar: :any, arm64_tahoe:       "63f318264b1d600c3e9136398bce74701ed1583390190a562baa980a4d582983"
+    sha256 cellar: :any, arm64_sequoia:     "901ef5b5f8a276562f3ade5cf280a68e616bbea5923b1f01dd60d533f113a3bd"
+    sha256 cellar: :any, arm64_linux:       "dac73423255e9bd2ce6621f93b9fe66dcd2e83d36e2bf21e999fdf57f1e832d3"
+    sha256 cellar: :any, x86_64_linux:      "320ca2565d861872e67ff15583efe12e001be4ccdb003a7de4132ea1dbd436f7"
   end
 
   depends_on "pkgconf" => :build
@@ -233,13 +233,13 @@ class MistralVibe < Formula
   end
 
   resource "mistralai-otel-observability" do
-    url "https://files.pythonhosted.org/packages/33/b0/d081b7324b4c750922501e3b09a53363e1b0d8833a6a5b63ae41fe0f8cd8/mistralai_otel_observability-0.5.2.tar.gz"
-    sha256 "8f3c22361e31594552fd14753bb8dcf83617b39fab1dc3f3912b8f5080e1d6d9"
+    url "https://files.pythonhosted.org/packages/7c/e8/69ba3274a38cfb43b4c521d7fed8d4126f5aa347d046c111653841511de3/mistralai_otel_observability-0.6.1.tar.gz"
+    sha256 "1b3e507e07ac6d2c893a86f3453ca7ab9dcc6500d5c2d6b3d16c54f30d645140"
   end
 
   resource "mistralai-vibe-harness" do
-    url "https://files.pythonhosted.org/packages/ef/f1/cbea465a17915e21a67e056cf8cbab58646535bf7e028345607cbabadb0c/mistralai_vibe_harness-0.1.44.tar.gz"
-    sha256 "2fd73f692969dc08635109ae1ba10c3691a94da1017d509548287b1a06519bbe"
+    url "https://files.pythonhosted.org/packages/dc/26/aec2d47fc7003926c383f8e80b325ec3dca434c3ab428c7eeab0130140e0/mistralai_vibe_harness-0.1.49.tar.gz"
+    sha256 "2b210e8e9d2239d48d10d6896d71822ed64eeb7419ef79141c5059344a08924d"
   end
 
   resource "more-itertools" do

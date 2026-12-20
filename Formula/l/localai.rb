@@ -1,18 +1,19 @@
 class Localai < Formula
   desc "OpenAI alternative"
   homepage "https://localai.io"
-  url "https://ghfast.top/https://github.com/mudler/LocalAI/releases/download/v5.2.0/LocalAI-v5.2.0-source.tar.gz"
-  sha256 "70a69b7b03bb3176bff1e763363215905f0272a9ad762e2b0bc8280164add0f8"
+  url "https://ghfast.top/https://github.com/mudler/LocalAI/releases/download/v5.3.0/LocalAI-v5.3.0-source.tar.gz"
+  sha256 "37cd9083eb18126773ded62830f90704b37612f98498db16f7648b808f781f16"
   license "MIT"
+  revision 1
   head "https://github.com/mudler/LocalAI.git", branch: "master"
 
   bottle do
-    manifest_sha256 "5b97457177d6047e994240f32e5e08bf959026c194c40b797531a2cbc35aec04"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "84730d205868d650af8fbcf0c4a8d86865f3123de129be69cebdb2124b3f361b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fa1c4e5205a1a9941b05c5f2c6d91f4a799e735c6135c6d30bec9ec795041de2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d6e01a53c18e53a1b9f694e86245c7afde6ea4fc89d19f2f7c941d135584e35a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "78d03dbfb71b5aab1c53dcc3acf867a5a0c34d61501f50f98670e6d0ca9619da"
-    sha256 cellar: :any,                 x86_64_linux:      "280d5c8741e23877935fda2b9a8b5951e8f384903441283a5e706ebf4d3d661e"
+    manifest_sha256 "9e0d5a998cb4016c6e2beac3804e392d9dfe65471dc112126467f8dcd23d556b"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3ba46986e60244e17a5f9e74aabcd2d8fc044a9d9e71f627ee1133c07b945f63"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8d316f114298c9861519e377caabad31f4b901baeaf3e765a71eee49d1cefcf0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1c086f1a5041fb2ab09fe61b4c562e26167c5d988b051b29d104f8f5aa5b996a"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "8b2bb1896406f7c330a61016c125ae01d3ebccd5963d6f6c075f5f16649207aa"
+    sha256 cellar: :any,                 x86_64_linux:      "ffd8de730fd0bf985b4656d634e30809f3cb11f2e5f8ede8f035ddcf7510ce72"
   end
 
   depends_on "go" => :build
@@ -24,11 +25,14 @@ class Localai < Formula
   def install
     ENV["SDKROOT"] = MacOS.sdk_path if OS.mac?
 
-    system "make", "build", "VERSION=#{version}"
+    # Upstream only treats a `v`-prefixed version as a tagged release
+    system "make", "build", "VERSION=v#{version}"
     bin.install "local-ai"
   end
 
   test do
+    assert_match "v#{version}", shell_output("#{bin}/local-ai --version")
+
     addr = "127.0.0.1:#{free_port}"
 
     # The add-on owner opens `/` at startup, which the Linux test sandbox denies

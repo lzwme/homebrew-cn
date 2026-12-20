@@ -1,8 +1,8 @@
 class Aqua < Formula
   desc "Declarative CLI Version manager"
   homepage "https://aquaproj.github.io/"
-  url "https://ghfast.top/https://github.com/aquaproj/aqua/archive/refs/tags/v2.66.2.tar.gz"
-  sha256 "437480ff9cfd982849dd5a3d03977a1618d00bd5552422b8cedfe14a28cb6df6"
+  url "https://ghfast.top/https://github.com/aquaproj/aqua/archive/refs/tags/v2.66.6.tar.gz"
+  sha256 "a28c26fbcf08369e87b5c75aa4ea2f9835f71b03fda60ccfb953799ee001e111"
   license "MIT"
   head "https://github.com/aquaproj/aqua.git", branch: "main"
 
@@ -15,12 +15,12 @@ class Aqua < Formula
   end
 
   bottle do
-    manifest_sha256 "224e18dc6cf0c2087fb2de03ffe8a636f91d571313ec0fe48dc0d7cce9f84424"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a213cf0cde3d5900e8d88ecaa9e46d03afee83e208fd1a76a44610fc8bf11e48"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a213cf0cde3d5900e8d88ecaa9e46d03afee83e208fd1a76a44610fc8bf11e48"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a213cf0cde3d5900e8d88ecaa9e46d03afee83e208fd1a76a44610fc8bf11e48"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "0ed2838ad511a365805889b3e7e8f7ee75942454385bd41b6fddb0696ce8b326"
-    sha256 cellar: :any,                 x86_64_linux:      "4e15b3b42bc742325444a69372821ee368ce3262359c6b8c87e8888ab9a79ede"
+    manifest_sha256 "838b4e3f15fb0c7b5c70e740fd4308a5763913f9168662bf1c86ac5c0c785689"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ec8db62f32bd3cc3f044ca9c5cbdde80078fe950dbe2212d0ae5870ca81ddb61"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ec8db62f32bd3cc3f044ca9c5cbdde80078fe950dbe2212d0ae5870ca81ddb61"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ec8db62f32bd3cc3f044ca9c5cbdde80078fe950dbe2212d0ae5870ca81ddb61"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "d45fe56c600a0e3aa5d0c2d1624a76d5ddb2271fbfcd38cb03c8b8f10d373666"
+    sha256 cellar: :any,                 x86_64_linux:      "2e97285df34f231483f0c58eccd6fa1dd6fe4d05e557392182c8db7c4726ea5a"
   end
 
   depends_on "go" => :build

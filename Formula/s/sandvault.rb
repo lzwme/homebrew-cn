@@ -1,15 +1,15 @@
 class Sandvault < Formula
   desc "Run AI agents isolated in a sandboxed macOS user account"
   homepage "https://github.com/webcoyote/sandvault"
-  url "https://ghfast.top/https://github.com/webcoyote/sandvault/archive/refs/tags/v1.50.0.tar.gz"
-  sha256 "07cdbe88663567b791b59d2d55c923f31e2422f9844d8bda41d3564ecbb80e65"
+  url "https://ghfast.top/https://github.com/webcoyote/sandvault/archive/refs/tags/v1.52.0.tar.gz"
+  sha256 "ee04ace941868eeb8c592576d60bb116965782c65e4e147df2169a410b147f52"
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "95c526e899ff924f56c7c8408dddce1cda744bac72097a39538148993ed43930"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2d389988fd0c89ec97768e9cb31352531d6e9aa08fe6a96a312283db537ccef8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "44e98d1451a341b8347fa7f6b97982562c3331ae94fc787d47607ba55c1d4a24"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "014a164b56b4c22f883e8665e756aabfce1eea62e325f0fff78ec21083ede06a"
+    manifest_sha256 "b681269b9973a4d4395e54ae7ac756b0f059cadd2e6caa1ff09308f5b9d4ff5e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "da0861e22ab8c273a165dadb480d22923294eb88d45cce163fc25335addaf50f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6ed130c1d11b590200fbe13871eae8189a3d0fa9bc3e17074d0dcc58798a0b60"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "06658c3cbb0b7e54990119057f931f01d9bbd7a58be91bd88edb82dc93f2a316"
   end
 
   depends_on :macos
@@ -49,9 +49,9 @@ class Sandvault < Formula
     if Hardware::CPU.arm?
       assert_match(/^sv2 \d+\.\d+\.\d+$/, shell_output("#{bin}/sv2 --version"))
       # The built-in agent and browser definitions are found in share/sandvault2.
-      help = shell_output("#{bin}/sv2 --help")
+      help = shell_output("#{bin}/sv2 help all")
       assert_match(/^AGENTS\n.*\bclaude\b/, help)
-      assert_match(/--browser=BROWSER .*\bchrome\b/, help)
+      assert_match(/^BROWSERS\n.*\bchrome\b/, help)
     else
       refute_path_exists bin/"sv2"
     end
