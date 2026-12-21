@@ -1,8 +1,8 @@
 class Nift < Formula
   desc "Fast dependency-aware website generator"
   homepage "https://nift.dev/"
-  url "https://ghfast.top/https://github.com/nift-dev/nift/archive/refs/tags/v4.16.0.tar.gz"
-  sha256 "7855e1bf0cc0075d6f75600066a26de75920b904125b123e468404aca61666f7"
+  url "https://ghfast.top/https://github.com/nift-dev/nift/archive/refs/tags/v4.18.0.tar.gz"
+  sha256 "a1c9846593bbe3856c407f6271b13474ac4add22c07bd3fb290f777fca2f18a6"
   license "MIT"
 
   livecheck do
@@ -11,12 +11,12 @@ class Nift < Formula
   end
 
   bottle do
-    manifest_sha256 "6eaf86db298156a618f571d6c7d5f52802eacdeaea95014251e30ad0fc9d0947"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9ac7e7e41092ed82fb83990feb430927e552c1f76134fd17cb7cb0ec4b26dcef"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "21b336b10ab1f6501a5e70f89b267771b80f67a136f521e6d27ff4892896f235"
-    sha256 cellar: :any,                 arm64_sequoia:     "8a2c9fde4b7b1f5cbf2b252782ce86a11d1df096d4ae030d0d21a1cbe2b477b6"
-    sha256 cellar: :any,                 arm64_linux:       "317cd95641d2907110592782e620b781267d7ca2b697c7dd02d6adef35619f46"
-    sha256 cellar: :any,                 x86_64_linux:      "c12ba62c081999a8f0ba28b61cdbdd412d2c9c64b71ac077752c2fb022b68e8e"
+    manifest_sha256 "a73bc474c247a08d4f5258b830e49cefbab505dbdcf483b48e61db72db268819"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1b346ea39327c5964b283fb9e71127a612e814815c38dfc3e30820392fc535ee"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "be39dd0f20930e1b5d0a78f308702707d2061894bb4552d205027a7f96f7b0c8"
+    sha256 cellar: :any,                 arm64_sequoia:     "0fbd1f9ce6d2a658564b3f24a9a81a5fc6bd807ade81ae69c4ea6ab68c338902"
+    sha256 cellar: :any,                 arm64_linux:       "89ef9a07d0a773e97a58cdc76781e0fc319e172d433edb14f2d2fceef8396e51"
+    sha256 cellar: :any,                 x86_64_linux:      "c13eec4a604c32105c54b4fc72df512a9f84b6165fe3814a55a744594e25368b"
   end
 
   uses_from_macos "python" => :build

@@ -1,9 +1,9 @@
 cask "raven-reader" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.2.0"
-  sha256 arm:   "7894b78af24db2f52ed2bf534345ecf06f4469eb5bd67dd8e9b2a9c3f787fca8",
-         intel: "32d3fffc43b54f09da56486f4ca4c77f532eefd2952090139dd60621d421aaaa"
+  version "2.4.0"
+  sha256 arm:   "127b7626bbd25b4c06ef12703fd857e72c6068a15750e35fcd3aed3cd6d24f11",
+         intel: "10c842d35188e3ec2097877324c668ae576b38ff46fca564c4d248e364568d6f"
 
   url "https://ghfast.top/https://github.com/mrgodhani/raven-reader/releases/download/v#{version}/raven-reader-#{version}-#{arch}.dmg"
   name "Raven Reader"

@@ -1,6 +1,6 @@
 cask "meetingrecorder" do
-  version "1.6.12"
-  sha256 "a3270417fc02eabf164b77cda58a0996113f2223fcfead262bf14f4d92e783b1"
+  version "1.6.15"
+  sha256 "e7b567fad31b34e851a278d1d068da09dc2c25fdc01c577fdbd634a06903c0a4"
 
   url "https://meetingsrecorder.com/downloads/MeetingRecorder-#{version}.dmg"
   name "MeetingRecorder"
@@ -23,5 +23,6 @@ cask "meetingrecorder" do
     "~/Library/Caches/com.meetingrecorder.app",
     "~/Library/HTTPStorages/com.meetingrecorder.app",
     "~/Library/Preferences/com.meetingrecorder.app.plist",
+    "~/Library/WebKit/com.meetingrecorder.app",
   ]
 end

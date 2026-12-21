@@ -1,15 +1,15 @@
 class Sandvault < Formula
   desc "Run AI agents isolated in a sandboxed macOS user account"
-  homepage "https://github.com/webcoyote/sandvault"
-  url "https://ghfast.top/https://github.com/webcoyote/sandvault/archive/refs/tags/v1.52.0.tar.gz"
-  sha256 "ee04ace941868eeb8c592576d60bb116965782c65e4e147df2169a410b147f52"
+  homepage "https://sandvault.codeofhonor.com"
+  url "https://ghfast.top/https://github.com/webcoyote/sandvault/archive/refs/tags/v1.53.0.tar.gz"
+  sha256 "7981481c87efe757c7bad364d6e6de99c049ba81c1d95726da122bb93efee62f"
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "b681269b9973a4d4395e54ae7ac756b0f059cadd2e6caa1ff09308f5b9d4ff5e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "da0861e22ab8c273a165dadb480d22923294eb88d45cce163fc25335addaf50f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6ed130c1d11b590200fbe13871eae8189a3d0fa9bc3e17074d0dcc58798a0b60"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "06658c3cbb0b7e54990119057f931f01d9bbd7a58be91bd88edb82dc93f2a316"
+    manifest_sha256 "8645587b62ad6cf7661489ef002b8cfc0630755f7592aed630f1b3f267ce93c0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "641e0981042e375594f7313040ceb065dd05f011964335f8673f0504286b762c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b4dbd2168537fe4ce658ccde9663af10ce9ab5c7d03e35a3f89ba87448ba67c0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "63f66e2e8710b579c5b1c6baff757d9c5a7864fa0583945be194e905ed676e04"
   end
 
   depends_on :macos
@@ -38,6 +38,7 @@ class Sandvault < Formula
       system "cargo", "install", *std_cargo_args(root: buildpath/"helper", path: "sv2/crates/helper")
       libexec.install buildpath/"helper/bin/sv2-helper"
       (share/"sandvault2").install "sv2/agents", "sv2/browsers"
+      generate_completions_from_executable(bin/"sv2", "host", "completions")
     end
 
     libexec.install "guest", "helpers", "skills", "sv", "sv-clone", "sv-agentsview-setup", "sv-gh-token"
@@ -52,6 +53,7 @@ class Sandvault < Formula
       help = shell_output("#{bin}/sv2 help all")
       assert_match(/^AGENTS\n.*\bclaude\b/, help)
       assert_match(/^BROWSERS\n.*\bchrome\b/, help)
+      assert_match "#compdef sv2", shell_output("#{bin}/sv2 host completions zsh")
     else
       refute_path_exists bin/"sv2"
     end

@@ -1489,6 +1489,7 @@ Homebrew-homebrew-core/Formula/d/dark-mode.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/d/darker.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/d/darkhttpd.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/d/darkice.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/d/darkline-cli.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/d/darklua.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/d/darkstat.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/d/dart-sass.rb, Homebrew/homebrew-core, 1
@@ -7010,6 +7011,7 @@ Homebrew-homebrew-core/Formula/s/servus.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/s/sesh.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/s/setconf.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/s/setweblocthumb.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/s/seven-kingdoms-ambition.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/s/seven-kingdoms.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/s/sevenzip.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/s/sexpect.rb, Homebrew/homebrew-core, 1
@@ -7717,6 +7719,7 @@ Homebrew-homebrew-core/Formula/t/texmath.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/t/texres.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/t/text-embeddings-inference.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/t/textidote.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/t/textql.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/t/texttest.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/t/texturecraft-cli.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/t/tf-profile.rb, Homebrew/homebrew-core, 1
@@ -8764,7 +8767,6 @@ Homebrew-homebrew-core/Formula/z/zsh-completions.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/z/zsh-f-sy-h.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/z/zsh-fast-syntax-highlighting.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/z/zsh-git-prompt.rb, Homebrew/homebrew-core, 1
-Homebrew-homebrew-core/Formula/z/zsh-history-enquirer.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/z/zsh-history-substring-search.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/z/zsh-lovers.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/z/zsh-navigation-tools.rb, Homebrew/homebrew-core, 1
@@ -8775,6 +8777,7 @@ Homebrew-homebrew-core/Formula/z/zsh-vi-mode.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/z/zsh-you-should-use.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/z/zsh.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/z/zshdb.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/z/zshireki.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/z/zsign.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/z/zssh.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/z/zstd.rb, Homebrew/homebrew-core, 1
@@ -9106,6 +9109,7 @@ Homebrew-homebrew-cask/Casks/a/atlauncher.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/a/atok.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/a/atoll.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/a/atomcode.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/a/atomic-chat.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/a/atomic-wallet.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/a/attachecase.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/a/atuin-desktop.rb, Homebrew/homebrew-cask, 1
@@ -9755,6 +9759,7 @@ Homebrew-homebrew-cask/Casks/c/crossover.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/c/crosspaste.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/c/crunch-app.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/c/crushftp.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/c/crypt.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/c/crypto-native-app-ng.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/c/cryptomator.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/c/crystaldiffract.rb, Homebrew/homebrew-cask, 0
@@ -9905,6 +9910,7 @@ Homebrew-homebrew-cask/Casks/d/dhs.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/d/diagnostics.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/d/dialpad.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/d/dictionaries.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/d/diffcode.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/d/diffmerge.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/d/diffusionbee.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/d/digicheck-ng.rb, Homebrew/homebrew-cask, 0
@@ -10004,6 +10010,7 @@ Homebrew-homebrew-cask/Casks/d/drawio.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/d/drawpen.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/d/drawpile.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/d/dremel-slicer.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/d/drivecraft.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/d/drivedx.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/d/drivethrurpg.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/d/droid.rb, Homebrew/homebrew-cask, 0
@@ -10055,6 +10062,7 @@ Homebrew-homebrew-cask/Casks/e/easy-move+resize.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/e/easydevo.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/e/easydict.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/e/easydmg.rb, Homebrew/homebrew-cask, 1
+Homebrew-homebrew-cask/Casks/e/easyeda-pro.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/e/easyeda.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/e/easyfind.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/e/easymac-cleaner.rb, Homebrew/homebrew-cask, 0
@@ -14298,6 +14306,7 @@ Homebrew-homebrew-cask/Casks/m/mps.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/mqtt-explorer.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/m/mqttfx.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/mqttx.rb, Homebrew/homebrew-cask, 1
+Homebrew-homebrew-cask/Casks/m/mrbizarro-phosphene.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/msgfiler.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/msty-handy.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/msty.rb, Homebrew/homebrew-cask, 0
@@ -14347,6 +14356,7 @@ Homebrew-homebrew-cask/Casks/m/muzzle.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/mweb-pro.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/mx-power-gadget.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/my-image-garden.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/m/myagents.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/m/mycard.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/mycloud.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/mycrypto.rb, Homebrew/homebrew-cask, 1
@@ -14565,6 +14575,7 @@ Homebrew-homebrew-cask/Casks/o/onlyoffice.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/o/ontime.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/o/onyx.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/o/onyx@beta.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/o/op-studio.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/o/opal-app.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/o/opal-composer.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/o/opcode.rb, Homebrew/homebrew-cask, 1
@@ -15584,7 +15595,7 @@ Homebrew-homebrew-cask/Casks/s/sleipnir.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/slicer.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/slicer@preview.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/slidepad.rb, Homebrew/homebrew-cask, 0
-Homebrew-homebrew-cask/Casks/s/slidepilot.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/s/slidepilot.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/slideshower.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/slimhud.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/slippi-dolphin.rb, Homebrew/homebrew-cask, 1
@@ -15937,6 +15948,7 @@ Homebrew-homebrew-cask/Casks/t/taskpaper.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/t/taskwarrior-pomodoro.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/t/tastytrade.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/t/tau.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/t/tauon.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/t/tauritavern.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/t/tavotto.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/t/tcp-viewer.rb, Homebrew/homebrew-cask, 0
@@ -16649,6 +16661,7 @@ Homebrew-homebrew-cask/Casks/x/xsplit-vcam.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/x/xtool-studio.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/y/yaak.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/y/yaak@beta.rb, Homebrew/homebrew-cask, 1
+Homebrew-homebrew-cask/Casks/y/yab.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/y/yacreader.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/y/yakit.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/y/yam-display.rb, Homebrew/homebrew-cask, 0
