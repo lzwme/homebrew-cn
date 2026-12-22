@@ -1,17 +1,17 @@
 class BacklogMd < Formula
   desc "Markdown‑native Task Manager & Kanban visualizer for any Git repository"
   homepage "https://github.com/MrLesk/Backlog.md"
-  url "https://ghfast.top/https://github.com/MrLesk/Backlog.md/archive/refs/tags/v2.0.3.tar.gz"
-  sha256 "17b2e14e6dd780cb44200c0e68e825f429bd9e1a1749e348137483db84eb37db"
+  url "https://ghfast.top/https://github.com/MrLesk/Backlog.md/archive/refs/tags/v2.0.5.tar.gz"
+  sha256 "f5ae3ce0e47587571368316c68fbab1e4f9f62c788d00f013f964bf3be8c155c"
   license "MIT"
 
   bottle do
-    manifest_sha256 "5a9d5966b9d6e4b36ec1ae9c98bde9260dbda9c0885178b9f247fa33f97c3852"
-    sha256 arm64_golden_gate: "e1ac6d4032b41970270cda583bae55ac3f687548ea91e09630d0c77a532e5d2d"
-    sha256 arm64_tahoe:       "f53a55602421c969f0542f1ca97ad9a7a2d15d30597bd60e8a50142de305fc09"
-    sha256 arm64_sequoia:     "78246755e3cdf4e0df9abb844116efb997adac46846222c2c600bf309cb3b266"
-    sha256 arm64_linux:       "96934dc3af91a61d95c8d51b4e98f05cdae86b2a408292cfd74678a07ce69ae2"
-    sha256 x86_64_linux:      "11d683d0b2e16749d0201378124063ad92a62bac419967398722d919adcf7460"
+    manifest_sha256 "6cdeb553e3b6afffe412e9bc451b909c174f2e0c86d27d45497baca62ed826b0"
+    sha256 arm64_golden_gate: "9a6e7525b984471280834635facc29fefcdaad5a9272b2f363e5c8d7d0bd71a9"
+    sha256 arm64_tahoe:       "951715dd07ab91f9a899c3b521b7056237b0b0a3e3d2332d590f5a25cf937b59"
+    sha256 arm64_sequoia:     "5be39a259003919b78388c0c5b5af886dbfb2531c887cfe5b927d563b49533c3"
+    sha256 arm64_linux:       "2d7b97132d099bb0b7b372c2a35d11b6854b58ddf1aff0d867b349a94fef0ec2"
+    sha256 x86_64_linux:      "87163f16a02e0f60bba546a781d8fa312ee3ada03d09c0bee3c3acde70bdb65e"
   end
 
   depends_on "bun" => :build

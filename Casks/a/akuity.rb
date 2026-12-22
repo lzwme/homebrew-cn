@@ -2,11 +2,11 @@ cask "akuity" do
   arch arm: "arm64", intel: "amd64"
   os macos: "darwin", linux: "linux"
 
-  version "0.34.0-rl.1.0.20261220023312-8aace59cfaf4"
-  sha256 arm:          "8d4b095e6539022a8f25733b5462d72bc8adba772901ea361cc7ad6195d28f13",
-         intel:        "ffc4409166283fd010df733e2b4198dfdaf26ba7e407990e6ad7f60eb6d935ad",
-         arm64_linux:  "3066a3cf758ad37f5ed1648f2476da36e338b3751d25c5f9b87f525c872fa09b",
-         x86_64_linux: "24a2fbe5038df922d9817a7e674e6d2e2c6a2954454573c75bec5aa57a8194db"
+  version "0.34.0-rl.1.0.20261221223120-8d5f362479bc"
+  sha256 arm:          "e8ede271c00610f7c063007f4cd4c2846c95f63e97212dc29f939c96335fac2c",
+         intel:        "445087c6b4b3c14bd420c4605096f081b29127613dcf3243bc6964f8aad6c2b7",
+         arm64_linux:  "1f1f41c6b6a97e424f9411361464a9178815efa7ce9cb754b4f1e4fa4ac0c9cb",
+         x86_64_linux: "46ff5b5f839d6ee6385cee0fc807ff5ccbc8f9f1daea153ccc67fe8460619dd3"
 
   url "https://dl.akuity.io/akuity-cli/v#{version}/#{os}/#{arch}/akuity"
   name "Akuity"

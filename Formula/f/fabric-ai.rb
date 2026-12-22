@@ -1,18 +1,18 @@
 class FabricAi < Formula
   desc "Open-source framework for augmenting humans using AI"
   homepage "https://github.com/danielmiessler/fabric"
-  url "https://ghfast.top/https://github.com/danielmiessler/fabric/archive/refs/tags/v1.4.620.tar.gz"
-  sha256 "f2d45269c2e04cdb62c131ed7da56d38b9875d56dd766e0e653e27971ff27139"
+  url "https://ghfast.top/https://github.com/danielmiessler/fabric/archive/refs/tags/v1.4.623.tar.gz"
+  sha256 "6b339bd00844ed91f767f8105ad95029fff129b018962e1f9222f51edceb569e"
   license "MIT"
   head "https://github.com/danielmiessler/fabric.git", branch: "main"
 
   bottle do
-    manifest_sha256 "b766cf871874f2f0cd7eecb6abc32cca855387daf1bb17ebfdaf22de99e789b6"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3461d0587b1383e8d2693d96e6fcfe0ad2aafe1fc995eb69a0a02538f7b1baf3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3461d0587b1383e8d2693d96e6fcfe0ad2aafe1fc995eb69a0a02538f7b1baf3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3461d0587b1383e8d2693d96e6fcfe0ad2aafe1fc995eb69a0a02538f7b1baf3"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "adb1a8754d55cccbe896cc541ac89ceecc5eb63cb0ebb610441d44ac37cc63ef"
-    sha256 cellar: :any,                 x86_64_linux:      "70d061335b888b24880586b2544604b67cd04bb30007bf8a62c03b3972f01526"
+    manifest_sha256 "1346dd3af4a1c02866f2ea85a0db55d6c61ef3685b85fe339e229296156730f8"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "edaf47c4be44a97302b0c08ee300f94591fb7a5ffe044fb8ad836742831fc639"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "edaf47c4be44a97302b0c08ee300f94591fb7a5ffe044fb8ad836742831fc639"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "edaf47c4be44a97302b0c08ee300f94591fb7a5ffe044fb8ad836742831fc639"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "c856b2d567bfc3101fd3f0ab90bc822295b789c92cfb95c88f1addcbec7eb7b2"
+    sha256 cellar: :any,                 x86_64_linux:      "63c7f1cfdc2fcfeb768c05af7accb242c4c8cdc8dab5b5de6f04fa8a06f88c56"
   end
 
   depends_on "go" => :build

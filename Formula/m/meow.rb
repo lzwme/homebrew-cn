@@ -1,18 +1,18 @@
 class Meow < Formula
   desc "High-performance, rule-based tunneling proxy kernel"
   homepage "https://meow-rs.github.io/meow-rs/"
-  url "https://ghfast.top/https://github.com/meow-rs/meow-rs/archive/refs/tags/v0.32.0.tar.gz"
-  sha256 "f7ef0621ec0601bb95f8fcc003538126388884211bc2a5f9188f3e72819b608f"
+  url "https://ghfast.top/https://github.com/meow-rs/meow-rs/archive/refs/tags/v0.33.1.tar.gz"
+  sha256 "e46ee4d0401ae6c2639b9dd4be93822397f8c35d7ecc6fbcd1ec1ea252e60b72"
   license "MIT"
   head "https://github.com/meow-rs/meow-rs.git", branch: "main"
 
   bottle do
-    manifest_sha256 "c093a8a87ac5002b50d8dcd969cc03f46b1031375365e13fb4b4831d50af59e1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d0ee2e7606d621ac174bdefa0fe1c437c2da6dd21b2a026d9d66527fa0f24f33"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "05154016df6de6b3d8b574666b89c013f68195711928d07022340b0858561a9f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "179436448e207a19f872cc82b1620be2485f76c773e108d5577f85e828c5769f"
-    sha256 cellar: :any,                 arm64_linux:       "557b184adaa251274043dfec1a834b1543af84cb8ab79b1a40a830c805501097"
-    sha256 cellar: :any,                 x86_64_linux:      "f8fdb8eeda8b59cd90b983b8e84cfd1b2a3c44c3d9c3e4921169ea48518cae16"
+    manifest_sha256 "52605887e811e0708daadf125147325c1a40d9ab7a485b422b66348dfdd66fe2"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3dabf6e36c08dc93e0d6c32bcb64f5ae2ed25c007657395cc7ff704f21073a5a"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bde29363c520b0e902ce3dc4cfd2b1d4fa4dbbc9fdad7268ae91a24f8aa3a70e"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b98eeef2c33d6774c2481e6ea5ffb78db35e21f8b5254cc0e089ec396012c263"
+    sha256 cellar: :any,                 arm64_linux:       "da8d9b8a12e6f41a85a29a7e4fd4122f517c61161929b5aca1ac14218ed4d81d"
+    sha256 cellar: :any,                 x86_64_linux:      "9f692438e5e2e1c18dbf14e7ba1311bbc69d580b4d4a1c1858f041bcc9f0c270"
   end
 
   depends_on "cmake" => :build # For the vendored BoringSSL library

@@ -1,18 +1,19 @@
 class Toast < Formula
   desc "Tool for running tasks in containers"
   homepage "https://github.com/stepchowfun/toast"
-  url "https://ghfast.top/https://github.com/stepchowfun/toast/archive/refs/tags/v0.48.1.tar.gz"
-  sha256 "ca7e7f37410ce1e6e168f037d5d201527c373cac35cf3e1262a5cbd760433afe"
+  url "https://ghfast.top/https://github.com/stepchowfun/toast/archive/refs/tags/v0.48.2.tar.gz"
+  sha256 "45fadfadfc7ec64223dfa5a15878a0969ab6d9488471ed0f5b2017ac10d89165"
   license "MIT"
   head "https://github.com/stepchowfun/toast.git", branch: "main"
 
   bottle do
-    manifest_sha256 "2e8812bf2e329dfb9de371dab69270c72a1658d75b210bf80b573a9687ab16db"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7396551189793fec3df3e0522a0cb1cf433b65f15623a99eb6865da90870a421"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5d96cdfd7b19849cb671944e771c0e4dda6d83745eac7230447e46293cffbd90"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bf8f25bf6664a12a4f7c71a9124303c88452b647aed1ce6aceed5bb93b908ce6"
-    sha256 cellar: :any,                 arm64_linux:       "2ff7d2395e4cdbdc7af911a507e19acc5b644c915703590d733186834978eb24"
-    sha256 cellar: :any,                 x86_64_linux:      "51c1e0decc0c8ea1ef95962d43b69119117a0724475a6bd4ac6e4a22fce35acf"
+    rebuild 1
+    manifest_sha256 "d0e51bbf1730e56fca6cdc678821357d400f0e499233c4077f63e1ca7be1395c"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "de8af4b6fd62fb73ae92b16384d95b0c3162711a64fb74d68e1789122ea022f7"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b77813184ec415d5e61c306974a78e6cd705b7abf6c58c102a372cf013a797d1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1684385fae4c2fe86eef9cefe7c4fbf8efc769915d4b653ab6388ce86dae4a27"
+    sha256 cellar: :any,                 arm64_linux:       "eabdad0ad6a6b333225ff7cc3339a330ea4ae54d4f3979de6dcab34f665fd1a4"
+    sha256 cellar: :any,                 x86_64_linux:      "30cabcedfa77067a5633ea3e697b10383a3c6376db65d23feee1a451ea49b726"
   end
 
   depends_on "rust" => :build
@@ -27,6 +28,7 @@ class Toast < Formula
 
   def install
     system "cargo", "install", *std_cargo_args
+    man1.install "man/toast.1"
   end
 
   test do
