@@ -1,8 +1,8 @@
 class Nub < Formula
   desc "Fast TypeScript runtime and package manager that augments Node"
   homepage "https://nubjs.com"
-  url "https://ghfast.top/https://github.com/nubjs/nub/archive/refs/tags/v0.11.5.tar.gz"
-  sha256 "d0e1423248128b7d813b083a975afb01e2875c56c8bbc821846cff65196c868a"
+  url "https://ghfast.top/https://github.com/nubjs/nub/archive/refs/tags/v0.11.7.tar.gz"
+  sha256 "5d33f0ade8c0b8a8e6c98adc0e12acbdbbf1064a4d6deaa2bb744723c96dde7a"
   license "MIT"
 
   livecheck do
@@ -11,12 +11,12 @@ class Nub < Formula
   end
 
   bottle do
-    manifest_sha256 "a8a9960b09cf50e0f1e079d28235299b8b66a6ebe330dcfb8297dbe2f7b767b0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cbf403f68d7346fc7874bbda9b7613b6002cf2a076bda7cfb830bb3842baf133"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "160b9767e912cee3b6f13de6945d2e2d093597599196815dfc747e052f3e603f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6a5cee257d51b7f4c5bd89e0e09b5226dd409d7f8dc2564e67bcb7dc7d8c6d11"
-    sha256 cellar: :any,                 arm64_linux:       "bf1a0e2373ef93afdca6947774297b2490a68974d601de83ead23dfd2acd10b0"
-    sha256 cellar: :any,                 x86_64_linux:      "fa4bf08c67f8f949a365ea544c23c5b5183228d052f6ef6947e251093aa784c6"
+    manifest_sha256 "8817e1e545ee67a3300971e1d08d85d9ddaf3d28e9e973dc77d1ece780256bb0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "57c68dddacbf326ea4bcc332be834edd0c05348b93f51ae2c74d99b07c5a3aff"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e1719174ef45d6b82c05401072136317921de69fbc2324b46ec88afe504b2491"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "dfa16c2dff954a2595254064cb23eb7e0124cee28d55f649b8639ba0a73e052a"
+    sha256 cellar: :any,                 arm64_linux:       "91f87c625bb641acd055d4088efb1f1a3d925551889beb399f7efef8a69716a8"
+    sha256 cellar: :any,                 x86_64_linux:      "df837f0f44a3c12b0c944a5297424e406865c6e01bbda6614da71a52a5ce9330"
   end
 
   depends_on "cmake" => :build

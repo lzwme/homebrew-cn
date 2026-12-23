@@ -1,9 +1,9 @@
 cask "ivpn" do
   arch arm: "-arm64"
 
-  version "3.16.1"
-  sha256 arm:   "27a1c4c13e2db82e8b9eec29fd0a4b88daefcd08023add16431ab6c4956e2938",
-         intel: "f392087d0835592d5d9e62bdda68e905cc3f99b473f1fcc2b7abb4f286789dd7"
+  version "3.17.1"
+  sha256 arm:   "123e181e97c5fd661c2f24afbdbf74ec4a606146de0530211d11f40fba3a9e50",
+         intel: "379d79dcee1c158d60b08924f840be780b5f8d98cb33fc9c2db5e2911a14e7ab"
 
   url "https://repo.ivpn.net/macos/bin/IVPN-#{version}#{arch}.dmg"
   name "IVPN"
@@ -31,5 +31,10 @@ cask "ivpn" do
               "/Library/PrivilegedHelperTools/net.ivpn.client.Helper",
             ]
 
-  zap trash: "~/Library/Preferences/net.ivpn.client.IVPN.plist"
+  zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.electron.ivpn-ui.sfl*",
+    "~/Library/Application Support/IVPN",
+    "~/Library/Preferences/com.electron.ivpn-ui.plist",
+    "~/Library/Preferences/net.ivpn.client.IVPN.plist",
+  ]
 end

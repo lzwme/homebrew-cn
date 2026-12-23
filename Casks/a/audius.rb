@@ -1,8 +1,8 @@
 cask "audius" do
-  version "1.5.192"
-  sha256 "8083c893287b000a94d1f4a6ff025f98f3eaba17e2736c14373aed8039cc6839"
+  version "1.5.195"
+  sha256 "917440a4efc171ab84be160af3e2518dc82ada89faf161a382f0c877ab6ba69a"
 
-  url "https://download.audius.co/Audius-#{version}-arm64.dmg"
+  url "https://download.audius.co/Audius-#{version}-universal.dmg"
   name "Audius"
   desc "Music streaming and sharing platform"
   homepage "https://audius.co/"
@@ -13,7 +13,6 @@ cask "audius" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :monterey
 
   app "Audius.app"

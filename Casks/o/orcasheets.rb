@@ -1,9 +1,9 @@
 cask "orcasheets" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "27.1.1"
-  sha256 arm:   "b4e640d94ccc23a53fea77af5910efca4eaa2b0513f2d87351c5b9768cdf946a",
-         intel: "6fb928e33d1ca7bd24e74bbd8d5f7c1b7130cfa95ae28c54b918736f63b0372c"
+  version "27.1.3"
+  sha256 arm:   "af0f74d611368a73e35369b0e9387f168b2aeaf9d7c492b78adefcf5bb43f67d",
+         intel: "5f234dc8f6f72ee42b46dae72ed888e9c0ad1823bf907ffa986107290e33ed0b"
 
   url "https://ghfast.top/https://github.com/dataorchestration/homebrew-orcasheets/releases/download/#{version}/orcasheets_#{version}_#{arch}.dmg"
   name "OrcaSheets"
@@ -17,7 +17,7 @@ cask "orcasheets" do
 
   depends_on :macos
 
-  app "OrcaSheets.app"
+  app "orcasheets.app"
 
   zap trash: [
     "~/Library/Application Support/OrcaSheets",
