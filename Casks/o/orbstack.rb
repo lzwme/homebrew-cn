@@ -1,9 +1,9 @@
 cask "orbstack" do
   arch arm: "arm64", intel: "amd64"
 
-  version "2.2.5,21124"
-  sha256 arm:   "f2b887d26a21e0a12147eb005297782794b26f461f77c6b9cdfb57f576ad5e6d",
-         intel: "48f66df42357ba0294ea9c625dda84ac72e10f0d23710d5afcf079bcb6ae865b"
+  version "2.3.1,25428"
+  sha256 arm:   "468bc1e2912913ab8b231b6698d844adfb0254c8f0cf285ae5642b7402f435c9",
+         intel: "4b5cdc6690369961d6af3030841df1db9dbd8a560ae36fe1543ea5ddf7dd86b7"
 
   url "https://cdn-updates.orbstack.dev/#{arch}/OrbStack_v#{version.csv.first}_#{version.csv.second}_#{arch}.dmg"
   name "OrbStack"
@@ -18,7 +18,7 @@ cask "orbstack" do
   end
 
   auto_updates true
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
 
   app "OrbStack.app"
   binary "#{appdir}/OrbStack.app/Contents/MacOS/bin/orb"

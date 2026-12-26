@@ -1,6 +1,6 @@
 cask "nativ" do
-  version "1.0.2"
-  sha256 "d09ba7225051c682c0511b1ab0b636dca5569a746bc66c2b23d57b9a3e51a3c9"
+  version "1.1.0"
+  sha256 "62f6f660b541821e80864e900757e43dba02f4937f847c54ee4a779ccf25edde"
 
   url "https://ghfast.top/https://github.com/Neywa-Labs/nativ/releases/download/v#{version}/Nativ-#{version}.dmg"
   name "Nativ"
@@ -22,6 +22,7 @@ cask "nativ" do
     "~/Library/HTTPStorages/ai.neywalabs.nativ.mac*",
     "~/Library/HTTPStorages/io.github.blaizzy.nativ*",
     "~/Library/Preferences/ai.neywalabs.nativ.mac.plist",
+    "~/Library/Preferences/group.ai.neywalabs.nativ.mac.firebase.plist",
     "~/Library/Preferences/io.github.blaizzy.nativ.plist",
     "~/Library/WebKit/ai.neywalabs.nativ.mac",
   ]

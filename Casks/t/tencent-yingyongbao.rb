@@ -1,6 +1,6 @@
 cask "tencent-yingyongbao" do
-  version "0.8.8.2428,fpxL6kvmfyvGjp4E"
-  sha256 "b10bfcca0a2023e81024bd6c5262136eb028a461cd603a58b6ff2f58c11d4463"
+  version "0.9.1.2511,xxCM5EHSDoJjvbFX"
+  sha256 "680b7a266ce0240d33836b1754d15c6fad5c7520a3a4a6c9e0276a5725da1b26"
 
   url "https://downmac.yyb.qq.com/channel/formal/raw/#{version.csv.second}/mac_yyb_#{version.csv.first}.dmg"
   name "腾讯应用宝"
@@ -8,7 +8,7 @@ cask "tencent-yingyongbao" do
   homepage "https://sj.qq.com/download/macbrand"
 
   livecheck do
-    url "https://sj.qq.com/download/macbrand"
+    url :homepage, user_agent: :browser
     strategy :page_match do |page|
       require "digest"
 

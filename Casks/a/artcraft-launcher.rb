@@ -2,11 +2,11 @@ cask "artcraft-launcher" do
   arch arm: "aarch64", intel: "x86_64"
   platform_suffix = on_system_conditional macos: "macos-universal.dmg", linux: "linux-#{arch}.AppImage"
 
-  version "0.21.1"
-  sha256 arm:          "30a5c41cf992256277824f146da0efa2d98535b005d65f6f77d6d6a167bf11ea",
-         intel:        "30a5c41cf992256277824f146da0efa2d98535b005d65f6f77d6d6a167bf11ea",
-         arm64_linux:  "d76d87640388b9c1e87435213ad808c035901547887981aa70faf2bfc6a2a422",
-         x86_64_linux: "a16262f3e4c67d86accc8cedb8b3eb5b4f73a9ce3ef088466668ccbc5785daab"
+  version "0.21.3"
+  sha256 arm:          "97a86410debffd98fa599d4a8d3420eac5b9fea1273213fa317bff739c98ec63",
+         intel:        "97a86410debffd98fa599d4a8d3420eac5b9fea1273213fa317bff739c98ec63",
+         arm64_linux:  "04400877c2d720b8431f9ebaf423631fda50d5742a1cc592b80ef9338c0d8eb7",
+         x86_64_linux: "fd4ef8babfbea0683ef65f4a0f89958dd1fac2f86df0a8c7c3d3fc20b0439520"
 
   on_macos do
     app "ArtCraft Launcher.app"
@@ -17,6 +17,7 @@ cask "artcraft-launcher" do
       "~/Library/Application Support/ai.storyteller.artcraft-launcher",
       "~/Library/Application Support/ArtCraft Launcher",
       "~/Library/Caches/ArtCraft Launcher",
+      "~/Library/Preferences/ai.storyteller.artcraft-launcher.plist",
     ]
   end
   on_linux do

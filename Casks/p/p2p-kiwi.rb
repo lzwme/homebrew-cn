@@ -2,11 +2,11 @@ cask "p2p-kiwi" do
   arch arm: "arm64", intel: "x86_64"
   url_end = on_system_conditional macos: "universal.dmg", linux: "#{arch}.AppImage"
 
-  version "4.4.1"
-  sha256 arm:          "52b1b6bc269fb2f20c1c940cc4f0f12389097f01381e2f0681166190f0e53eb2",
-         intel:        "52b1b6bc269fb2f20c1c940cc4f0f12389097f01381e2f0681166190f0e53eb2",
-         arm64_linux:  "1abfa3598d1144ac4594f9120513b9c8050dd443c78c3f91afef2709e4275275",
-         x86_64_linux: "d9c6c3c2d4fcf716a3a2ee7bb883b2db0e03758a5bc429e83f787adced36df8d"
+  version "4.6.0"
+  sha256 arm:          "2af919dc460050da003f7f7a2e136815b32a31bc43ddb4b452308259b13ab713",
+         intel:        "2af919dc460050da003f7f7a2e136815b32a31bc43ddb4b452308259b13ab713",
+         arm64_linux:  "7ca92e65b63c5ab94ecf31b884c65c052b54f285c904b35b290f6f45e23fa505",
+         x86_64_linux: "e2b570f81c3c3f3e3afae8be93d5444985ef6ceb3ff7ae568b0f99a9ba5b2e13"
 
   on_macos do
     depends_on macos: :ventura

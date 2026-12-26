@@ -1,6 +1,6 @@
 cask "robbietilton-compositor" do
-  version "2.1.1"
-  sha256 "5468402d08cc47811c1e141039f24facc88e203862fdf90f3625f86ccb8f4390"
+  version "2.2.1"
+  sha256 "616746940b069c0908d6b996bd4ebe552ea4c10729375f9fa9b49e3c76e4673b"
 
   url "https://ghfast.top/https://github.com/robbietilton/Compositor/releases/download/v#{version}/Compositor.dmg"
   name "Compositor"

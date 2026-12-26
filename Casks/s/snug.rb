@@ -1,6 +1,6 @@
 cask "snug" do
-  version "2.16.4"
-  sha256 "bdaa8361383679f872975d5c1f2b4fa6e309dbb4fb8320e2dd4a0f9f0adf1a6e"
+  version "2.17.0"
+  sha256 "80bf081349d184c60a17953b139720b70b1ea1a6cf075b593b7536301b7f2f4c"
 
   url "https://ghfast.top/https://github.com/zephyr4123/snug/releases/download/v#{version}/Snug-#{version}.dmg"
   name "Snug"

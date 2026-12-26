@@ -1,8 +1,8 @@
 class DarklineCli < Formula
   desc "Command-line tools for PDFs"
   homepage "https://anoma.ly/darkline/"
-  url "https://ghfast.top/https://github.com/anomalyco/darkline/archive/refs/tags/v1.5.5.tar.gz"
-  sha256 "b20316ec7c9211a98daeb776851b83f31f9a41287d4e88a2d3b845ed7a190c14"
+  url "https://ghfast.top/https://github.com/anomalyco/darkline/archive/refs/tags/v1.5.11.tar.gz"
+  sha256 "d09fb94e7607aac31e61ea5d438f0fd66a5eb6762bdc6ac967f6358adc138ae4"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/anomalyco/darkline.git", branch: "dev"
 
@@ -12,12 +12,12 @@ class DarklineCli < Formula
   end
 
   bottle do
-    manifest_sha256 "561a309a1a944d229bbf479602e838b40242aa9c658f6f5df436d81f9e459596"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "28631cf27451acc674eb63758f821fe77100517cbdedf8139fc30952149c275a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9909a30b81991f2c9e32929eadb16108ad444f3c7fe925ef56d07d7f626d54c1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e30fa9c1858593f5b05f6dd11eccf67c309c60599e50b3e916bdf98fb5376a4c"
-    sha256 cellar: :any,                 arm64_linux:       "371ce99e2f8230996e7aa1fcdb971981025314a8c49bb7e47bd9acdaaf45f5eb"
-    sha256 cellar: :any,                 x86_64_linux:      "73f0efd7d2bdbb0b0ebb04013f4ede76b572f377fbb3c3b379f79d2f25ed2aed"
+    manifest_sha256 "54ca5e8796c86c9e35218e54c3cfa2510007e46d7a19b697ea64f2bd67857b7d"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e11332fe76ad331ae9dd6c6279008f65c13c9e9b10787ebaa2a64753811dab4f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4eecac097e153cacbda90831645b1e51c7d6ee483a7cc5505b9f138834d32106"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bdeff1f8e728ac1954b1570f71d407953a3fef66ef9db1baebee4e3fdec7e1b6"
+    sha256 cellar: :any,                 arm64_linux:       "2e5a172c7e3ea0e90c735a223547430cc6d74053406f3dfd71db2e1ec24db375"
+    sha256 cellar: :any,                 x86_64_linux:      "5246927e0f1ca052e84d8f46b0442caf3e1f8d46cd6b84a828539fc418f921ce"
   end
 
   depends_on "rust" => :build

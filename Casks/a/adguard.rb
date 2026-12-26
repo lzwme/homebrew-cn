@@ -1,6 +1,6 @@
 cask "adguard" do
-  version "2.20.5.2645"
-  sha256 "02cd43799de07c8133a050c33b49a93adbf5659e512f9aa0f447794c4ed04af5"
+  version "2.20.6.2655"
+  sha256 "eb3ba83a85bc6b0de7a660ef62c7d55980258874756bc09d5fdf6e8e63b6a518"
 
   url "https://static.adguard.com/mac/release/AdGuard-#{version}.dmg"
   name "AdGuard"
@@ -20,7 +20,7 @@ cask "adguard" do
 
   auto_updates true
   conflicts_with cask: "adguard@nightly"
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   pkg "AdGuard.pkg"
 

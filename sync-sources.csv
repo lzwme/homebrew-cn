@@ -156,6 +156,7 @@ Homebrew-homebrew-core/Formula/a/android-file-transfer-linux.rb, Homebrew/homebr
 Homebrew-homebrew-core/Formula/a/angband.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/angle-grinder.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/angular-cli.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/a/anicraft-cli.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/animdl.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/a/annotsv.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/ansible-builder.rb, Homebrew/homebrew-core, 0
@@ -2480,7 +2481,6 @@ Homebrew-homebrew-core/Formula/g/gedit.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/g/geeqie.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/g/geesefs.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/g/gegl.rb, Homebrew/homebrew-core, 0
-Homebrew-homebrew-core/Formula/g/gel.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/g/gem-completion.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/g/gemgen.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/g/gemini-api-cli.rb, Homebrew/homebrew-core, 1
@@ -3164,6 +3164,7 @@ Homebrew-homebrew-core/Formula/h/hilite.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/h/himalaya.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/h/hindent.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/h/hiredis.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/h/hisat2.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/h/hishtory.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/h/historian.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/h/hive.rb, Homebrew/homebrew-core, 0
@@ -9049,7 +9050,6 @@ Homebrew-homebrew-cask/Casks/a/apple-juice.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/a/applepi-baker.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/a/applite.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/a/approf.rb, Homebrew/homebrew-cask, 1
-Homebrew-homebrew-cask/Casks/a/apptivate.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/a/appvolume.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/a/appzapper.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/a/aptakube.rb, Homebrew/homebrew-cask, 0
@@ -10109,7 +10109,7 @@ Homebrew-homebrew-cask/Casks/e/electron-fiddle.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/e/electron.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/e/electronmail.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/e/electrum-grs.rb, Homebrew/homebrew-cask, 1
-Homebrew-homebrew-cask/Casks/e/electrum-ltc.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/e/electrum-ltc.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/e/electrum.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/e/electrumsv.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/e/elegoo-slicer.rb, Homebrew/homebrew-cask, 1
@@ -10551,7 +10551,6 @@ Homebrew-homebrew-cask/Casks/font/font-a/font-anaheim.rb, Homebrew/homebrew-cask
 Homebrew-homebrew-cask/Casks/font/font-a/font-ancizar-sans.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/font/font-a/font-ancizar-serif.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/font/font-a/font-andada-pro.rb, Homebrew/homebrew-cask, 0
-Homebrew-homebrew-cask/Casks/font/font-a/font-andagii.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/font/font-a/font-andale-mono.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/font/font-a/font-andika.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/font/font-a/font-andron-scriptor-web.rb, Homebrew/homebrew-cask, 0
@@ -11355,7 +11354,6 @@ Homebrew-homebrew-cask/Casks/font/font-h/font-honk.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/font/font-h/font-host-grotesk.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/font/font-h/font-hubballi.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/font/font-h/font-hubot-sans.rb, Homebrew/homebrew-cask, 1
-Homebrew-homebrew-cask/Casks/font/font-h/font-humor-sans.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/font/font-h/font-hundar.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/font/font-h/font-huninn.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/font/font-h/font-hurmit-nerd-font.rb, Homebrew/homebrew-cask, 1
@@ -13405,7 +13403,6 @@ Homebrew-homebrew-cask/Casks/i/ibm-notifier.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/i/ibored.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/i/icab.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/i/icanhazshortcut.rb, Homebrew/homebrew-cask, 1
-Homebrew-homebrew-cask/Casks/i/iceberg.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/i/icestudio.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/i/icollections.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/i/icon-composer.rb, Homebrew/homebrew-cask, 0
@@ -13416,7 +13413,6 @@ Homebrew-homebrew-cask/Casks/i/iconizer.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/i/iconjar.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/i/iconscout.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/i/iconset.rb, Homebrew/homebrew-cask, 1
-Homebrew-homebrew-cask/Casks/i/id3-editor.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/i/idagio.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/i/ideamaker.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/i/ideashell-cn.rb, Homebrew/homebrew-cask, 0
@@ -14133,7 +14129,6 @@ Homebrew-homebrew-cask/Casks/m/merlin-project.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/meru.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/m/mesh.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/meshlab.rb, Homebrew/homebrew-cask, 1
-Homebrew-homebrew-cask/Casks/m/messenger.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/meta-quest-virtual-display.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/meta-vr-developer-hub.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/meta.rb, Homebrew/homebrew-cask, 0
@@ -14467,7 +14462,7 @@ Homebrew-homebrew-cask/Casks/n/no-ip-duc.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/n/nod.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/n/nodebox.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/n/nodeterm.rb, Homebrew/homebrew-cask, 0
-Homebrew-homebrew-cask/Casks/n/nomachine-enterprise-client.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/n/nomachine-player.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/n/nomachine.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/n/nook.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/n/nordic-nrf-command-line-tools.rb, Homebrew/homebrew-cask, 0
@@ -14554,7 +14549,6 @@ Homebrew-homebrew-cask/Casks/o/ok-json.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/o/oka-unarchiver.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/o/okta-advanced-server-access.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/o/okta-verify.rb, Homebrew/homebrew-cask, 0
-Homebrew-homebrew-cask/Casks/o/old-school-runescape.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/o/oleafly.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/o/olive.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/o/ollama-app.rb, Homebrew/homebrew-cask, 1
@@ -14563,6 +14557,8 @@ Homebrew-homebrew-cask/Casks/o/ollamac.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/o/olympus.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/o/omegat.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/o/omegat@latest.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/o/omlx.rb, Homebrew/homebrew-cask, 1
+Homebrew-homebrew-cask/Casks/o/omni.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/o/omnidisksweeper.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/o/omnifocus.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/o/omnigent.rb, Homebrew/homebrew-cask, 0
@@ -15160,7 +15156,6 @@ Homebrew-homebrew-cask/Casks/q/quickgeojson.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/q/quickhash.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/q/quickjson.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/q/quicklook-csv.rb, Homebrew/homebrew-cask, 1
-Homebrew-homebrew-cask/Casks/q/quicklook-json.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/q/quicklook-pfm.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/q/quicklook-video.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/q/quicklookase.rb, Homebrew/homebrew-cask, 1
@@ -15411,7 +15406,6 @@ Homebrew-homebrew-cask/Casks/s/satellite-eyes.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/satyrn.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/sauce-connect.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/sauerbraten.rb, Homebrew/homebrew-cask, 0
-Homebrew-homebrew-cask/Casks/s/save-hollywood.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/sc-menu.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/scansnap-home.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/scape.rb, Homebrew/homebrew-cask, 0
@@ -15595,6 +15589,7 @@ Homebrew-homebrew-cask/Casks/s/skim.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/skint.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/sky.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/skychart.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/s/skyfall.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/skyfonts.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/skype-for-business.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/skype.rb, Homebrew/homebrew-cask, 0
@@ -16016,7 +16011,6 @@ Homebrew-homebrew-cask/Casks/t/tendedero.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/t/tentacle-sync-studio.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/t/terax.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/t/terminal-browser.rb, Homebrew/homebrew-cask, 0
-Homebrew-homebrew-cask/Casks/t/terminology.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/t/termius.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/t/termius@beta.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/t/termora.rb, Homebrew/homebrew-cask, 1
@@ -16280,7 +16274,6 @@ Homebrew-homebrew-cask/Casks/u/unclack.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/u/unclutter.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/u/understand.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/u/unetbootin.rb, Homebrew/homebrew-cask, 1
-Homebrew-homebrew-cask/Casks/u/unexpectedly.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/u/ungoogled-chromium.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/u/uniclipboard.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/u/unicodechecker.rb, Homebrew/homebrew-cask, 0
@@ -16633,7 +16626,6 @@ Homebrew-homebrew-cask/Casks/x/x-moto.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/x/x-swiftformat.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/x/x2goclient.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/x/x32-edit.rb, Homebrew/homebrew-cask, 0
-Homebrew-homebrew-cask/Casks/x/xact.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/x/xampp.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/x/xampp@7.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/x/xaos.rb, Homebrew/homebrew-cask, 1

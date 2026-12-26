@@ -1,14 +1,19 @@
 cask "libation" do
   arch arm: "arm64", intel: "x64"
 
-  version "14.3.3"
-  sha256 arm:   "f2231bc44276768326f1e119a203cfc107b219038180f566c9d7a629b5aa48f1",
-         intel: "1f33924674e147ffab7c6ffd05951c16b9aa608d62ae25e9386f3eab1320e17c"
+  version "14.3.6"
+  sha256 arm:   "8d9fa0dbe5982e93be8d81592d1e62c6717f8b84f88c7d8c1e035d3243aa1eb3",
+         intel: "f3c6d4fff290cefb9bbcaefbb7eebed72220e97ee5dea960e13b42439556ec4a"
 
   url "https://ghfast.top/https://github.com/LibationOrg/Libation/releases/download/v#{version}/Libation.#{version}-macOS-chardonnay-#{arch}.dmg"
   name "Libation"
   desc "Audible audiobook manager and liberator"
   homepage "https://getlibation.com/"
+
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
 
   depends_on macos: :ventura
 

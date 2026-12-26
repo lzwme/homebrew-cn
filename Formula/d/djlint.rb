@@ -3,18 +3,18 @@ class Djlint < Formula
 
   desc "Lint & Format HTML Templates"
   homepage "https://djlint.com"
-  url "https://files.pythonhosted.org/packages/9c/c3/db198b89171cf3065068ccadc9c9180e2d41f7f38ec1e15497ae827d1f60/djlint-1.54.9.tar.gz"
-  sha256 "6bad4d137a654c4aa1b7cfc9badb9dc040b7b1446475a550627b0905e4d3eed2"
+  url "https://files.pythonhosted.org/packages/57/12/735f839f24abf381bceed87f98c234ec9a8ea79aeacb7cbdf1e49b56b5c5/djlint-1.54.11.tar.gz"
+  sha256 "7416d3f00f59ba5ad66eb883cc28afce79b65609ffcd68e00c474024045bf09a"
   license "GPL-3.0-or-later"
   head "https://github.com/djlint/djLint.git", branch: "master"
 
   bottle do
-    manifest_sha256 "32bbc4b3ae910bbeddb6feab350840b645602e9eec246bea32a413fb432a2b64"
-    sha256 cellar: :any, arm64_golden_gate: "ba7f25ee201f1c0b54eaf5541ca9842141bbe81fc6a5d3fb765778158cd5c481"
-    sha256 cellar: :any, arm64_tahoe:       "2e84593c78aa604360f27223efc13cda5b1d2684f5c2469ba8364de81a268e3e"
-    sha256 cellar: :any, arm64_sequoia:     "25c424ac61e12dec0a588766636e27475ac58bdeceb3663d5fcaed4ac36fa593"
-    sha256 cellar: :any, arm64_linux:       "3bab453ad1c0ed8ee0fecd303fc34324dd126c9d1ab750703b245ab744fb7a50"
-    sha256 cellar: :any, x86_64_linux:      "b5d7be5717e99468ac41fe3bf820909d3267613ae9c6180ef15b32ea7979b597"
+    manifest_sha256 "034794109d34bf9dc2534e8b02b64e0f4c732855129c056723e5ae409e4baf33"
+    sha256 cellar: :any, arm64_golden_gate: "bcb50ed1836ca5417c59fcadf5c4647b0c9879084ad5b397525ccfbfea6791eb"
+    sha256 cellar: :any, arm64_tahoe:       "9295673d5918ab85cb503250557cd8ea96bb2f82a207d47d19e0cf931099df40"
+    sha256 cellar: :any, arm64_sequoia:     "0561aa337d2af87b5e0c93a657cf4a7dd4694425110cceb6e57734b17ccc721d"
+    sha256 cellar: :any, arm64_linux:       "8f2bf86ad1baa3cc1fb9d2c547b6d0e54a9697320b1b800beb47a6c1aab5e10c"
+    sha256 cellar: :any, x86_64_linux:      "4187972934378f79b55bbb81550d71b1ff0f29ec7aeac57d5645fb45e0ec5ad8"
   end
 
   depends_on "libyaml"
@@ -56,8 +56,8 @@ class Djlint < Formula
   end
 
   resource "regex" do
-    url "https://files.pythonhosted.org/packages/d0/26/2cd27250d7c1734919a02a3a4db7212e4ea3615ccf24109d9f5bc4258692/regex-2026.12.10.tar.gz"
-    sha256 "85c33bab61df950b78b0084d72bd1ef636da68aaab453bd7a9852d3cbdb98c0f"
+    url "https://files.pythonhosted.org/packages/d9/ba/c90ca0c8ab62bd547a9d200c2402c19147c2247f5deb4e21701474398be0/regex-2026.12.19.tar.gz"
+    sha256 "a37cc60c211acc3964e62acea22188636f90c6d4a017e0b1adf171219f7ae724"
   end
 
   allow_network_access! :build

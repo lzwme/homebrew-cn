@@ -1,14 +1,14 @@
 cask "captains-deck" do
-  version "1.5.11"
-  sha256 "d7579ed2c7e5a7275193e94c9072c5568b161e67dd14fe67df16faa2dc2035e9"
+  version "1.5.15"
+  sha256 "0e0a798c16bd9164de287bfd8d3813d22c0f778f0f6c45ee01ae0f5ab7fcac14"
 
-  url "https://captains-deck.com/downloads/CaptainsDeck-#{version}.dmg"
+  url "https://www.captains-deck.com/downloads/CaptainsDeck-#{version}.dmg"
   name "Captain's Deck"
   desc "Dual-pane file manager inspired by Norton Commander"
-  homepage "https://captains-deck.com/"
+  homepage "https://www.captains-deck.com/"
 
   livecheck do
-    url "https://captains-deck.com/appcast.xml"
+    url "https://www.captains-deck.com/appcast.xml"
     strategy :sparkle, &:short_version
   end
 

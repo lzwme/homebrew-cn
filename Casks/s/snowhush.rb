@@ -1,6 +1,6 @@
 cask "snowhush" do
-  version "0.15.0"
-  sha256 "5bbdfd43fa1ac75d52091922b0e4616f86f67cc125859485c7eb6419a48a1062"
+  version "0.17.0"
+  sha256 "f205748be8f75f6065c69ca534dd489ec06308c562c7565ff91e8102322f675d"
 
   url "https://ghfast.top/https://github.com/mbezruchko/Snowhush/releases/download/v#{version}/Snowhush.dmg"
   name "Snowhush"
@@ -13,7 +13,7 @@ cask "snowhush" do
   end
 
   auto_updates true
-  depends_on macos: :sonoma
+  depends_on macos: :monterey
 
   app "Snowhush.app"
 

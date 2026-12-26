@@ -1,6 +1,6 @@
 cask "cog-app" do
-  version "4084,c23434fe8"
-  sha256 "4ba13abe95e24b1ad294806129dc6b75c4457606b7faccf251645fefe0bbdfd8"
+  version "4098,35feb9726"
+  sha256 "aa5488c3c12b1d344cee164bff2fb9b4ee9b7e19595dda4222a46f36341ff9f4"
 
   url "https://cogcdn.cog.losno.co/Cog-#{version.csv.second}.zip"
   name "Cog"

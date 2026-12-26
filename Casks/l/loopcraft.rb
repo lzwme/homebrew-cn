@@ -1,9 +1,9 @@
 cask "loopcraft" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.1.1-nightly.20261222.51132855598.1.g7c926f247ac1"
-  sha256 arm:   "82600acfc4baf345443e5ee2390e17212dbc1c70cff99cf5313112a46a25eef3",
-         intel: "826c121a044f35bbb9e681b218eb28c7195c7455e2a1b625a9059659966096ea"
+  version "0.1.1-nightly.20261225.51739432259.1.gb8c44d83bc36"
+  sha256 arm:   "b865a6bf484215aa0a482500aaf579e49e6b0df1152cf9d0687997047de154f2",
+         intel: "e71ed4b11fc4fcbfe228be38b7274758470fdcee7210926c60dae414cb32d235"
 
   url "https://ghfast.top/https://github.com/storytold/loopcraft/releases/download/v#{version}/loopcraft-#{version}-macos-#{arch}-nightly.zip"
   name "LoopCraft"

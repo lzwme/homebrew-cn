@@ -1,6 +1,6 @@
 cask "chatterfly" do
-  version "1.0.17.13685,2026121822"
-  sha256 "9c1795f0e38ef66ea7e62f3835916ccda0665e95225e6202c50422fc31189649"
+  version "1.0.18.13699,2026122500"
+  sha256 "67785535ecafce40a04078048f623079b614563acb5113d6e26d70749a0c0c28"
 
   url "https://chatterfly.gtimg.com/fe/pkg/#{version.csv.second}/Chatterfly_V#{version.csv.first}.zip"
   name "Chatterfly"

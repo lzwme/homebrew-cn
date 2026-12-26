@@ -3,18 +3,18 @@ class Pipenv < Formula
 
   desc "Python dependency management tool"
   homepage "https://github.com/pypa/pipenv"
-  url "https://files.pythonhosted.org/packages/30/f5/512284ee3ba554f0cfb680934a3e67114143125ba732278401bade6882dd/pipenv-2026.14.3.tar.gz"
-  sha256 "a7e9b8ba9b55fe9d930b1b72d652da7835cc531f168327c1707fda396a70ecf1"
+  url "https://files.pythonhosted.org/packages/2c/ac/a0ec4a96364be3822a170700d11efc9a6a4dc9c6a121e6e7295755b4024b/pipenv-2026.14.5.tar.gz"
+  sha256 "b2479626f54df3816c37db2565f7ed3a9f614d770358ba8ccc1705386de716f1"
   license "MIT"
   head "https://github.com/pypa/pipenv.git", branch: "main"
 
   bottle do
-    manifest_sha256 "bc47768656946cc0428f7c13878ab397941486b3b5b88816f92b135b953d7d55"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "957eb6db2e1d51f128729e0dcc089d52e35a59652e4318cb2d1e471f7dfa852f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "957eb6db2e1d51f128729e0dcc089d52e35a59652e4318cb2d1e471f7dfa852f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "957eb6db2e1d51f128729e0dcc089d52e35a59652e4318cb2d1e471f7dfa852f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "30133f38cafd9a6f2a7a3afc9790c4908d02344c82a8b35c8f6ff09046283c52"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "30133f38cafd9a6f2a7a3afc9790c4908d02344c82a8b35c8f6ff09046283c52"
+    manifest_sha256 "228cf40e7c859ba9485a1e2cbc1219d946354c27827697375489daedc8e3eade"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1260d3a55336125486015e4dafe1eba6dbd85b0ccea8f4069812ebfe5fbef25d"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1260d3a55336125486015e4dafe1eba6dbd85b0ccea8f4069812ebfe5fbef25d"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1260d3a55336125486015e4dafe1eba6dbd85b0ccea8f4069812ebfe5fbef25d"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "3812585bdecdb83760bac8c1b29d89099a05e802664d5d6d529a9577c7875ca6"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "3812585bdecdb83760bac8c1b29d89099a05e802664d5d6d529a9577c7875ca6"
   end
 
   depends_on "rust" => :build # for filelock
@@ -52,11 +52,6 @@ class Pipenv < Formula
   resource "python-discovery" do
     url "https://files.pythonhosted.org/packages/bb/5b/1d6f44ff97f88e99aa3aded23f86bf39b31344f5264624075d9e460a780c/python_discovery-1.9.15.tar.gz"
     sha256 "8d15f34d9132be6d6c9aa3293f46a793341172c5f12aeefd591daa3adcc61d12"
-  end
-
-  resource "setuptools" do
-    url "https://files.pythonhosted.org/packages/70/b3/c19426f783614d625699a4b247faf628ea9ab1db228674491767b417f9e1/setuptools-84.2.1.tar.gz"
-    sha256 "3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc"
   end
 
   resource "virtualenv" do

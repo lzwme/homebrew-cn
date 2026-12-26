@@ -1,6 +1,6 @@
 cask "ibabel" do
-  version "6.0,2026,12"
-  sha256 "1c55e9156c843467abba187cfa436a27f88d580636a1968e1545b77553c62bb8"
+  version "6.1.1,2026,12"
+  sha256 "0d5ab6f849ddd8897f5857f357d05ea4cfc2a67b5735510a5d3f783358b659ca"
 
   url "https://macinchem.org/wp-content/uploads/#{version.csv.second}/#{version.csv.third}/iBabel-#{version.csv.first}.zip"
   name "iBabel"
@@ -24,7 +24,9 @@ cask "ibabel" do
   app "iBabel.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.macinchem.ibabel.sfl*",
     "~/Library/Caches/com.macinchem.iBabel",
+    "~/Library/Preferences/com.macinchem.iBabel.plist",
     "~/Library/WebKit/com.macinchem.iBabel",
   ]
 end

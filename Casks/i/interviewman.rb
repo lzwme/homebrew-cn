@@ -1,6 +1,6 @@
 cask "interviewman" do
-  version "2.7.22"
-  sha256 "50ce102de1c29895444bbafd6d7025e24142793ac769be31adf989213f5bba62"
+  version "2.7.26"
+  sha256 "2a786678d7371470bdad0b25bf3e3af7fbfa8d77c1e0936e37dd07af308b04e2"
 
   url "https://releases.interviewman.com/macos-stealth/InterviewMan-#{version}.dmg"
   name "InterviewMan"

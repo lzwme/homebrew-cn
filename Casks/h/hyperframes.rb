@@ -1,9 +1,9 @@
 cask "hyperframes" do
   arch arm: "arm64", intel: "x64"
 
-  version "1916,cd5cb7c93"
-  sha256 arm:   "ef259221d9c852f7c2b3a82102a8e2f5dd796566fdaf97f78d6efce1823548c5",
-         intel: "ab346bd6c661db9021659986202ed36b0f5262b1e79264ba2b371097233a0bd9"
+  version "2001,cbaf45461"
+  sha256 arm:   "cbab452ccab56fbfd6b261cf4a0547fdf519b6e8d58bc4e742a826167872f54b",
+         intel: "cc93687e6081232e9f64ecf11bef2f6dda15c8c576b06e0908aa517c7488a463"
 
   url "https://static.heygen.ai/hyperframes-oss/desktop/HyperFrames-b#{version.csv.first}-#{version.csv.second}-#{arch}.zip"
   name "HyperFrames"
@@ -27,6 +27,7 @@ cask "hyperframes" do
   app "HyperFrames.app"
 
   zap trash: [
+    "~/.hyperframes*",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/dev.hyperframes.desktop.sfl*",
     "~/Library/Application Support/HyperFrames",
     "~/Library/Logs/HyperFrames",

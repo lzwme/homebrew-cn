@@ -1,25 +1,25 @@
 class TodoistCli < Formula
   desc "Official command-line interface for Todoist"
   homepage "https://github.com/todoist/todoist-cli"
-  url "https://registry.npmjs.org/@todoist/cli/-/cli-8.0.3.tgz"
-  sha256 "6c42d6b185d3810b8d4d79140938761865e1dea458e4ab65698feff553e831fb"
+  url "https://registry.npmjs.org/@todoist/cli/-/cli-8.1.0.tgz"
+  sha256 "d8252c54db7b3d25a8401992a8c3de354628da8cec93ffe644974086138254cf"
   license "MIT"
 
   bottle do
-    manifest_sha256 "31e9d0b964bd7c97c4ee655f8443a6e795203847519fd85f751e60f5fd6ad37e"
-    sha256 cellar: :any,                 arm64_golden_gate: "82c09da798c8ba8fc5eb88fa1074240c87ec1410eae2925ecefc43e606476f06"
-    sha256 cellar: :any,                 arm64_tahoe:       "9c2e98075801af018362a30656b2bf77492afe76ea1a743dc417a7f156020d87"
-    sha256 cellar: :any,                 arm64_sequoia:     "383b90ae954b172998d40c57f6303765881fc102e8b4c645fd71e68389654ced"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "7a801abce089f9414f8cf73706e28c534c0a480eee38e08d1881994423a0c892"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "a757b23fb36afef74494984e1b911d9b43d5a021d3da4fd778af04717be98c05"
+    manifest_sha256 "0d04dc577fbecb42beb4e02d2a2808889132c49e20640976c62d86d5311ca656"
+    sha256 cellar: :any,                 arm64_golden_gate: "5b677d9a48b262ca1e5534f77ec9d544a663bea449f0eb9c2c66f3af19e6701a"
+    sha256 cellar: :any,                 arm64_tahoe:       "7c2ff06d980fc03f4b10571667564222b2ba668199c09131519edcaea1083494"
+    sha256 cellar: :any,                 arm64_sequoia:     "ae5067c845698879e70f50c274971f0661f6af2ecd29efcc1ddb5f638b043e30"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "a2f96a9a85b6bd8e921551770b0a1ef766e1083d734458bce11522acff71dddc"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "2adabc93220e90f8e3b9c651d637331d43f1e0791b356d77fa61c96cc781d540"
   end
 
   depends_on "rust" => :build
   depends_on "node"
 
   resource "keyring" do
-    url "https://ghfast.top/https://github.com/Brooooooklyn/keyring-node/archive/refs/tags/v2.1.2.tar.gz"
-    sha256 "b461a450df324a73219c6352186b95e4501b3f9099b876b023c9cdcf1d8cbf9d"
+    url "https://ghfast.top/https://github.com/Brooooooklyn/keyring-node/archive/refs/tags/v2.1.3.tar.gz"
+    sha256 "e5e626dacf2a3d5474258e12a90d642631b8aa768c691def81384efd3293aca8"
 
     livecheck do
       url "https://ghfast.top/https://raw.githubusercontent.com/todoist/todoist-cli/v#{LATEST_VERSION}/package-lock.json"
