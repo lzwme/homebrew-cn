@@ -1,6 +1,6 @@
 cask "diri" do
-  version "2.0.18"
-  sha256 "dc1d02d218cc90517be2cb8eb1a92db60fd0d2abb400d53474b6d98790c85521"
+  version "2.0.19"
+  sha256 "85b8bb732e96145c8f65cc559353cd22a546339c514a5e6074dc5a4a492b13e2"
 
   url "https://ghfast.top/https://github.com/cristicretu/diri/releases/download/v#{version}/diri-#{version}-universal.dmg"
   name "diri"
@@ -26,12 +26,13 @@ cask "diri" do
   # daemon's state (sessions, saved agent logins, notes the user wrote) and is
   # shared with the legacy Dirijor.app, so it is left out entirely for now.
   zap trash: [
+    "~/Library/Application Support/CrashReporter/diri-odin_*.plist",
     "~/Library/Application Support/diri",
-    "~/Library/Application Support/Dirijor",
     "~/Library/Caches/com.dirijor.diri",
     "~/Library/Caches/diri",
     "~/Library/HTTPStorages/com.dirijor.diri",
     "~/Library/HTTPStorages/com.dirijor.diri.binarycookies",
+    "~/Library/Logs/DiagnosticReports/diri-odin-*.ips",
     "~/Library/Preferences/com.dirijor.diri.plist",
     "~/Library/Saved Application State/com.dirijor.diri.savedState",
     "~/Library/WebKit/com.dirijor.diri",

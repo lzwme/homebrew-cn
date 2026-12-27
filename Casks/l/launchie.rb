@@ -1,6 +1,6 @@
 cask "launchie" do
-  version "1.6.7"
-  sha256 "8509853c63671c38fdb1dafebbff624ef6f2e6803ceb8daaa7a9820b5ec7397b"
+  version "1.7.0"
+  sha256 "8d1a0568c8c140ab41458645fa68567cb885043519015874a40f0a1c50aa4351"
 
   url "https://ghfast.top/https://github.com/nick-friedrich/launchie-launchpad-replacement-mac-os/releases/download/#{version}/Launchie_#{version}.dmg"
   name "Launchie"

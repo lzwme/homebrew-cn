@@ -1,6 +1,6 @@
 cask "darkline" do
-  version "1.5.21"
-  sha256 "811005f5e26966b04db2f1632caf635175c01e3dcdc94ac09fbba67869257b65"
+  version "1.7.1"
+  sha256 "3117a081683331b3c3c9d7f0aa34d2129bb802ab8f04d126cf0f43dba2841453"
 
   url "https://ghfast.top/https://github.com/anomalyco/darkline/releases/download/v#{version}/Darkline-#{version}-macos-universal.dmg"
   name "Darkline"

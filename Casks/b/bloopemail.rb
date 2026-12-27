@@ -1,8 +1,8 @@
 cask "bloopemail" do
-  version "1.8.20"
-  sha256 "0f1f3a651b4412e3807bdc8408a65066bc04e3a54fb6549dbff040229dd96fed"
+  version "1.8.27"
+  sha256 "28c85b3414983fc96223a0e09129289e3154c41f16bbc642260aa49e7a303c77"
 
-  url "https://25aickwyk13jptn2.public.blob.vercel-storage.com/releases/Bloop.email-#{version}.zip"
+  url "https://ghfast.top/https://github.com/bloop-email/releases/releases/download/mac-v#{version}/Bloop.email-#{version}.zip"
   name "Bloop.email"
   desc "Email client"
   homepage "https://bloop.email/"

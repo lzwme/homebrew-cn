@@ -3,10 +3,10 @@ cask "mindwtr" do
   os macos: "mindwtr_", linux: "Mindwtr-"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "1.4.0"
-  sha256 arm:          "97cc8c7e66e57de5b786849b747689120a2190ce8d56081f37dcd9abd103e3f0",
-         intel:        "caa395f8cd100c627bb5a1742988b85ed240e173a9da351c88fbfa45694e68ea",
-         x86_64_linux: "f5a47fd9b9229c1f67821d0ecdc8927ebfd6e7d3eccdace2c0c29e7b70339ace"
+  version "1.4.1"
+  sha256 arm:          "476801480cececba3bbb6743329f1ad78eb7479a9d7c766bced26508f6549aaa",
+         intel:        "2aeed466f8ae326c4a2cc3c070a1507894ae0155539819a9688c4e62415fe547",
+         x86_64_linux: "7efb4fe0e42f8aa605f1b68854a2161efb1d4c1f3c72f48f2ce245885f630c0c"
 
   on_macos do
     depends_on macos: :monterey

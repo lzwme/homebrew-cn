@@ -3,11 +3,11 @@ cask "rscode" do
   os macos: "darwin", linux: "linux"
   url_end = on_system_conditional macos: "zip", linux: "AppImage"
 
-  version "1.151.0.5"
-  sha256 arm:          "5ca6c4f791cfd3e8e1f9e1ed0463c2b95e01f5b8c295b16280d05745202a75eb",
-         intel:        "06f7ac94354d9c9070d7cc38bb0c19061d248490dcc3b262872419978c752606",
-         arm64_linux:  "4fc67973a6114f077f1b3cf32b1cb12c54f14965f2b9a708c83f08d06e6897e4",
-         x86_64_linux: "46352b7d64ce76f51aa440b63f0939beaa261c13e494bba3c72a0ec94e3a9cdc"
+  version "1.151.0.6"
+  sha256 arm:          "c4923648e276e00bcb4942754e9f2ee3308082ee6b73511ddc4e9058403d2c67",
+         intel:        "939f0a12ae4e817a4404c46ac4861558f975b6bf528dd33232390074537e1fde",
+         arm64_linux:  "186d408031018d24cc9bffbe0eac50a80c3d13506060dfa2967acd831aa7d400",
+         x86_64_linux: "ebbd1751190905ffeedc9ebd03e3d43e48334c10611b4db7fcbadbc52ed2b373"
 
   on_macos do
     auto_updates true
@@ -22,6 +22,7 @@ cask "rscode" do
       "/Library/Logs/DiagnosticReports/rscode_*.cpu_resource.diag",
       "~/.rscode",
       "~/.vscode-gpui-shared",
+      "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.rokartur.rscode.sfl*",
       "~/Library/Application Support/CrashReporter/rscode_*.plist",
       "~/Library/Caches/com.rokartur.rscode",
       "~/Library/Caches/com.rokartur.rscode.ShipIt",
