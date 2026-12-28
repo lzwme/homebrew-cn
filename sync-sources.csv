@@ -98,7 +98,7 @@ Homebrew-homebrew-core/Formula/a/aider.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/aiken.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/ain.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/air.rb, Homebrew/homebrew-core, 1
-Homebrew-homebrew-core/Formula/a/aircrack-ng.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/a/aircrack-ng.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/airshare.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/a/airspy.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/airspyhf.rb, Homebrew/homebrew-core, 1
@@ -2246,7 +2246,7 @@ Homebrew-homebrew-core/Formula/f/flawz.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/f/flecs.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/f/fleet-cli.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/f/flex.rb, Homebrew/homebrew-core, 1
-Homebrew-homebrew-core/Formula/f/flexget.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/f/flexget.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/f/flexiblas.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/f/flickcurl.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/f/flif.rb, Homebrew/homebrew-core, 1
@@ -4282,6 +4282,7 @@ Homebrew-homebrew-core/Formula/lib/libgit2-glib.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/lib/libgit2.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libgit2@1.7.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libgit2@1.8.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/lib/libglvnd.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/lib/libgnt.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/lib/libgoa.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/lib/libgosu.rb, Homebrew/homebrew-core, 1
@@ -4339,7 +4340,9 @@ Homebrew-homebrew-core/Formula/lib/libkiwix.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libklvanc.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libkml.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libkrun.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/lib/libkrun@1.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libkrunfw.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/lib/libkrunfw@5.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libks.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libksba.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/lib/liblbfgs.rb, Homebrew/homebrew-core, 1
@@ -9917,6 +9920,7 @@ Homebrew-homebrew-cask/Casks/d/dfu-blaster-pro.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/d/dhs.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/d/diagnostics.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/d/dialpad.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/d/dictator.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/d/dictionaries.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/d/diffcode.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/d/diffmerge.rb, Homebrew/homebrew-cask, 0
@@ -10099,6 +10103,7 @@ Homebrew-homebrew-cask/Casks/e/effectcraft.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/e/egnyte.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/e/ego-lite.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/e/egovframedev.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/e/egron.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/e/eigent.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/e/eiskaltdcpp.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/e/elan.rb, Homebrew/homebrew-cask, 0
@@ -10324,6 +10329,7 @@ Homebrew-homebrew-cask/Casks/f/flame.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/f/flameshot.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/f/flashspace.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/f/fldigi.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/f/flectar-mail.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/f/fleet-desktop.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/f/flexoptix.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/f/flic.rb, Homebrew/homebrew-cask, 0
@@ -13354,6 +13360,7 @@ Homebrew-homebrew-cask/Casks/h/hive-app.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/h/hma-vpn.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/h/hol-guard.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/h/holavpn.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/h/holeberry.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/h/holst.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/h/home-assistant.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/h/homebrew-app.rb, Homebrew/homebrew-cask, 1
@@ -14609,6 +14616,7 @@ Homebrew-homebrew-cask/Casks/o/openaudible.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/o/openbci.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/o/openboard.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/o/openboardview.rb, Homebrew/homebrew-cask, 1
+Homebrew-homebrew-cask/Casks/o/openbot.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/o/opencat.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/o/openchamber.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/o/openchrom.rb, Homebrew/homebrew-cask, 0
@@ -14908,6 +14916,7 @@ Homebrew-homebrew-cask/Casks/p/pixel-shift-combiner.rb, Homebrew/homebrew-cask, 
 Homebrew-homebrew-cask/Casks/p/pixelorama.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/p/pixelsnap.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/p/pixieditor.rb, Homebrew/homebrew-cask, 1
+Homebrew-homebrew-cask/Casks/p/pixivbiu-app.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/p/pixpin.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/p/pktriot.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/p/plamo-translate.rb, Homebrew/homebrew-cask, 0
@@ -15401,7 +15410,7 @@ Homebrew-homebrew-cask/Casks/s/safeincloud-password-manager.rb, Homebrew/homebre
 Homebrew-homebrew-cask/Casks/s/sage.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/sakura.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/saleae-logic.rb, Homebrew/homebrew-cask, 0
-Homebrew-homebrew-cask/Casks/s/salesforce-cli.rb, Homebrew/homebrew-cask, 1
+Homebrew-homebrew-cask/Casks/s/salesforce-cli.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/salt.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/sameboy.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/samsung-magician.rb, Homebrew/homebrew-cask, 0
@@ -15533,6 +15542,7 @@ Homebrew-homebrew-cask/Casks/s/shift.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/shifty.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/shimo.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/shimonote.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/s/shiyin.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/shop-different.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/shortcat.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/shortcutor.rb, Homebrew/homebrew-cask, 0

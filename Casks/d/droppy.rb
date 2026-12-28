@@ -1,6 +1,6 @@
 cask "droppy" do
-  version "16.0.1"
-  sha256 "727f1a5876dc5a99cbc0a9bc2008e2089b3615ab44d04fd6958c13f1455e0093"
+  version "17.0.2"
+  sha256 "e63a4ef898bc61988544f93076e4561c0224030577432c744eb51266ed7579a0"
 
   url "https://droppy-releases.jordylegrand.workers.dev/app-releases/Droppy-#{version}.dmg"
   name "Droppy"

@@ -1,8 +1,8 @@
 class Zerolang < Formula
   desc "AI-native machine-code development system"
   homepage "https://zerolang.ai/"
-  url "https://ghfast.top/https://github.com/vercel-labs/zerolang/archive/refs/tags/v0.17.0.tar.gz"
-  sha256 "2d120ea1f4812929ea76cb6bb6401eb7fae95e2d2d06bcec3a0938174838b5c9"
+  url "https://ghfast.top/https://github.com/vercel-labs/zerolang/archive/refs/tags/v0.19.0.tar.gz"
+  sha256 "e49418ed373235c92e1defd01fe4b42ca5f74005c19114ae00eb1166ad47446d"
   license "Apache-2.0"
   head "https://github.com/vercel-labs/zerolang.git", branch: "main"
 
@@ -12,12 +12,12 @@ class Zerolang < Formula
   end
 
   bottle do
-    manifest_sha256 "6074bf7e4204477d54d79bc8f4c3d29571b7bc6a504b03fb0a3e53d77203149b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "610c2a0cc890619bc0f6ff9394c9c33b1be12e384609378e9c25e43b7908a8e6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "610c2a0cc890619bc0f6ff9394c9c33b1be12e384609378e9c25e43b7908a8e6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "610c2a0cc890619bc0f6ff9394c9c33b1be12e384609378e9c25e43b7908a8e6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "610c2a0cc890619bc0f6ff9394c9c33b1be12e384609378e9c25e43b7908a8e6"
-    sha256 cellar: :any,                 x86_64_linux:      "82d1783422dd28821d7e241e4bdc2e42980bdc6b16be5fa58189f82f804a19f4"
+    manifest_sha256 "72d59f9fdcb7cb32577bd203935bf653ed8cd11a704eb9b9026ef146ceed4d3d"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "23c6bc11ccefbb50cd09551cfce5af079ea2fb60f41c2d55f3bbf904095e9483"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "23c6bc11ccefbb50cd09551cfce5af079ea2fb60f41c2d55f3bbf904095e9483"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "23c6bc11ccefbb50cd09551cfce5af079ea2fb60f41c2d55f3bbf904095e9483"
+    sha256 cellar: :any,                 arm64_linux:       "d2cff87b5671a0124d2fbd6f8bfa887851519388ffa8daf7fd4f64035fe6eb9f"
+    sha256 cellar: :any,                 x86_64_linux:      "5a036bcca4c1676b52d266c73cc9ae6b46dd4551b262a4f1f0eb117c8ee8908c"
   end
 
   depends_on "node"
@@ -26,10 +26,12 @@ class Zerolang < Formula
 
   def install
     libexec.install "catalog", "package.json", "src"
-    (bin/"zero").write_env_script formula_opt_bin("node")/"node", libexec/"src/cli.ts", {}
+    # The bundled catalog is rejected as untrusted when the Cellar is group-writable unless set explicitly
+    (bin/"zero").write_env_script formula_opt_bin("node")/"node", libexec/"src/cli.ts",
+                                  ZERO_CATALOG_DIR: "${ZERO_CATALOG_DIR:-#{libexec}/catalog}"
 
-    # The isolated guest helper that runs leaves only supports x86-64 Linux
-    if OS.linux? && Hardware::CPU.intel?
+    # The isolated guest helper that runs leaves only supports Linux
+    if OS.linux?
       system ENV.cc, "-std=c11", "-O2", "-o", "guest-exec", "native/guest-exec.c"
       (libexec/"dist").install "guest-exec"
     end

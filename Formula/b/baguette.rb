@@ -1,15 +1,15 @@
 class Baguette < Formula
   desc "Headless iOS Simulator manager and host-side input injection for iOS 26"
   homepage "https://tddworks.github.io/baguette/"
-  url "https://ghfast.top/https://github.com/tddworks/baguette/archive/refs/tags/v0.6.1.tar.gz"
-  sha256 "44b79086cf30ca5c66867d272d4d176723f7787b7600aba7cabd544d2ce89064"
+  url "https://ghfast.top/https://github.com/tddworks/baguette/archive/refs/tags/v0.7.0.tar.gz"
+  sha256 "350fe2b7dacd3ce0cb31fe26a8186356b844562eea45614608c1d5ed95c850f1"
   license "Apache-2.0"
   head "https://github.com/tddworks/baguette.git", branch: "main"
 
   bottle do
-    manifest_sha256 "38d3ce24e850badf47c7cac40294ae1b81dd110ee728950b0c7d71162f749125"
-    sha256 cellar: :any, arm64_golden_gate: "0815df9e7760ace87d2fa7d26942ea1433b595ab0a9e2ee8cdd74fb0aa091ed9"
-    sha256 cellar: :any, arm64_tahoe:       "90645d4ecc03b34e72d17d8c09b047c0a22bd73c27c6ddda070f636736014041"
+    manifest_sha256 "44811a92b5240cf617e68e5c53ff9ac2501f92057a3d9c9c63358c261adb9bd3"
+    sha256 cellar: :any, arm64_golden_gate: "e01c961f17ae09bc3b9dcb8064656c6c069bfb4766c5137df8c3e15f525885d5"
+    sha256 cellar: :any, arm64_tahoe:       "b977fe434064a13a77d665cfb6e3d84625b7ed68f4326467af6e4aff267a10a1"
   end
 
   depends_on xcode: ["26.0", :build]
@@ -63,7 +63,8 @@ class Baguette < Formula
       system "xcrun", "clang", *clang_args
     end
 
-    system "swift", "build", *std_swift_args
+    # Swift Build bypasses our compiler and linker shims, so use the native build system.
+    system "swift", "build", "--build-system", "native", *std_swift_args
 
     # Binary and its SPM resource bundle must sit side-by-side at runtime —
     # WebRoot resolves the bundle via dladdr from the executable's directory.
