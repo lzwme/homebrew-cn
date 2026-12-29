@@ -1,6 +1,6 @@
 cask "grandtotal" do
-  version "10.1.1.9"
-  sha256 "a69bac8787aac1d1693f1a374cf1308c59bdad8c394b5a67f0e6c10581f4fc08"
+  version "10.1.1.12"
+  sha256 "07f2e6fdd29bac967155220f64b0dd7820bed75deb8b77c7f05e04b2d34c088b"
 
   url "https://www.mediaatelier.com/GrandTotal#{version.major}/GrandTotal_#{version}.dmg"
   name "GrandTotal"

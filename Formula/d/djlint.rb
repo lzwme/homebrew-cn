@@ -3,18 +3,18 @@ class Djlint < Formula
 
   desc "Lint & Format HTML Templates"
   homepage "https://djlint.com"
-  url "https://files.pythonhosted.org/packages/fc/f5/145664f9a4313b115c7ead5c0292d1ec5514a80e66b035711a47b2bf6deb/djlint-1.54.18.tar.gz"
-  sha256 "71c53c3c451b03a363f534fbe4b2df0349de835904d24ba41ecae4ad4b04b8c3"
+  url "https://files.pythonhosted.org/packages/28/1a/6ed65467026ef516b1eec664bed9f78b5565290120ba49cf7ced90c0ade0/djlint-1.54.20.tar.gz"
+  sha256 "43bab4d2413050c914b70820b8d6623299516becdcb5549879aa5bbe9f47bb00"
   license "GPL-3.0-or-later"
   head "https://github.com/djlint/djLint.git", branch: "master"
 
   bottle do
-    manifest_sha256 "e59b51d4a1f3dfcdf965451acd6f646cdca1ceda7c506909993803a27a0a680a"
-    sha256 cellar: :any, arm64_golden_gate: "581fab1a7e5ca0c495fa4ace7b896dc81d2907e17066d8ed5339a3784908c3da"
-    sha256 cellar: :any, arm64_tahoe:       "5396fbb3cba118be3e3a7eb2a53afb32dd03d65476263b877179c93343e8bfaa"
-    sha256 cellar: :any, arm64_sequoia:     "dc1fb05bc3ad4c5b578f6f764e561423bef7c5b6c963d85421a79e453eb6a4b4"
-    sha256 cellar: :any, arm64_linux:       "b1b9bd1f7d089b1eb6a38fba8d8d74258e1774e258c467857afed83de732bde5"
-    sha256 cellar: :any, x86_64_linux:      "b7cb7d73585c50e108e25cbdbcfd8ab5f8c0b2bb11cc0a375f55cff82bee1c55"
+    manifest_sha256 "30ba649dd9e038376b11a4b9c0cdfa9cf9afd675dfe212d5e4adae3c93c85570"
+    sha256 cellar: :any, arm64_golden_gate: "6e82dc5704de038053e306ae5a7315e2b807c8f013b6bf822bbe2a600733ec19"
+    sha256 cellar: :any, arm64_tahoe:       "6093912462bad2fc10383a702d00551aaed3d7b8b49b938872713c4eb4f7eefc"
+    sha256 cellar: :any, arm64_sequoia:     "3741f064db16e8dc7109101fb5cefa0d140d977589456e2e34f5e88f66232799"
+    sha256 cellar: :any, arm64_linux:       "8374a8062d53a1050248518bf5436dfc9581c722408a60abb0b4e79ce2ad43b9"
+    sha256 cellar: :any, x86_64_linux:      "a982b7c8bade0275eed3f746fb4c245e39e51137375ac754382c2de4c0a48806"
   end
 
   depends_on "libyaml"

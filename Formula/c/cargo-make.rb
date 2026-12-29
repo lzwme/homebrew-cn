@@ -1,21 +1,17 @@
 class CargoMake < Formula
   desc "Rust task runner and build tool"
   homepage "https://sagiegurari.github.io/cargo-make/"
-  url "https://ghfast.top/https://github.com/sagiegurari/cargo-make/archive/refs/tags/0.37.24.tar.gz"
-  sha256 "a7f6f7332862442e6020e8d8b2568a6fa8eed28156be0dddd61982e1e644cf02"
+  url "https://ghfast.top/https://github.com/sagiegurari/cargo-make/archive/refs/tags/0.38.0.tar.gz"
+  sha256 "2187599882e0efc8937d31d49ae91756293ef0701f509bf3b08a767815a258a3"
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "b9a88449f51cbc1f33ee16a9141a60f96da63b249aaf0bc66ce319e9d3501786"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d29c932c3c16d06d7e284749edaa76a89a0833314b1df2aff88de0179eea6bd1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c85317163c83d67bdc08f66186d287ab4ade17702716118c30dffc60300d2416"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "19d759576565d7abaf24e1333ae5e52383f998571025a563c7f994df57dd30fe"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "d51b915c4a7eb13107f048b8086be05eac529766f6b61d94238f6de7f95e183c"
-    sha256 cellar: :any_skip_relocation, arm64_ventura:     "03378097976272095569b5c44ec8cf5ed5220318ea3c0d03eaa3a4f1d91ce8e5"
-    sha256 cellar: :any_skip_relocation, sonoma:            "086c607cd949bf09f50993d4a486137350c6a69df15bcc8bffcde33228aa330c"
-    sha256 cellar: :any_skip_relocation, ventura:           "4d4e6df0408ec7ee1110e0380a32c280d1d657b744a302279fdfbc9811a7e8df"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "a38ee58a40f555beed4820c611cb375ae11ced7c35f294b799434407f2287075"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "476ba3af76f954ed24d8cb84e7e57eab3a32b86d51d21f7e219be831264137f5"
+    manifest_sha256 "810742eb55491a3ea43d25851a7c16f26f176e3865523e85fcba426a29281a2f"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3be24dd96e17755a252901100e96a45cf044974d9ef840104f29a7c18c5209b2"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6fa08dda4cb19bf7282873a23e5d5bfae456ff1d1664ae98aa5648fdc769a129"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9592861a49bf7c2c37fa664fe65d3a87169632755c50679df102c43ae11a3b02"
+    sha256 cellar: :any,                 arm64_linux:       "8c057b75985c073d9e88d1321a27bf49c5f242f0b6b58cc62be4af806fd1f898"
+    sha256 cellar: :any,                 x86_64_linux:      "5ce391157fb7a44b12e57108d4d749a6d6b9af0dc5d0e57d1eecfe03c9dea00d"
   end
 
   depends_on "rust" => :build

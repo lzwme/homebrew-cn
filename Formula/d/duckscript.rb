@@ -1,25 +1,22 @@
 class Duckscript < Formula
   desc "Simple, extendable and embeddable scripting language"
   homepage "https://sagiegurari.github.io/duckscript"
-  url "https://ghfast.top/https://github.com/sagiegurari/duckscript/archive/refs/tags/0.11.1.tar.gz"
-  sha256 "2e23b16359fb9b2c521f0bd250f6eb754bcb8ef40a7f8bf8076f87387276032a"
+  url "https://ghfast.top/https://github.com/sagiegurari/duckscript/archive/refs/tags/0.13.1.tar.gz"
+  sha256 "322b3798bd7e2b729328cbd0798b44fdef0e630a2c76deba433609e836eda2e6"
   license "Apache-2.0"
   head "https://github.com/sagiegurari/duckscript.git", branch: "master"
 
   bottle do
-    rebuild 1
-    manifest_sha256 "e70ca22ef5756719aac45543ef507b0ac2f3b6743ea36f017c8b6de0e1aa7a24"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "85dff50620212b1131a69adc0c3d049d3f104b0a5f1d893736412aee39dea451"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fac39965b287a7a902b514a7aa9c1e735925914521e5b477001a74fc8353db50"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "88738c2f2440ce279be8dc4a4be77af2358d214a74f809fb7b3bff6672d56cc9"
-    sha256 cellar: :any,                 arm64_linux:       "8c96048f672a0902dd41db269145519b9fb084d1600c5e3ff376e86056a9b25e"
-    sha256 cellar: :any,                 x86_64_linux:      "7ed735f2fa7cad3adfbdf80e812ab2c987fbb7f08588cac11d16f36803d13339"
+    manifest_sha256 "c18791a120e7cf483d6bfc33e0638d1eb3c6e81c8e4f55c986d3b7bef9678614"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "79b33d77fdafd7201b52b8b7e837f9f27e41234759e05e98da23bd2f2ef07970"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4ed37d2fb09cfb893e64011d3c9f653890ba5c07fcc1f2b9dcdb31a81aa9e3ee"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "80c557ef67687acdd61213e51f6e9e46025b3c3a0c93ab019cc294238cc89a18"
+    sha256 cellar: :any,                 arm64_linux:       "f486a51c2cf63b9422a4c5f372d53181554a6d8375ae36d673a97e4e6f2204c2"
+    sha256 cellar: :any,                 x86_64_linux:      "b81ad832ea0142a09dd8b50d3f00480c9153485dde03416d6b68ca96d779236b"
   end
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
-
-  uses_from_macos "bzip2"
 
   on_linux do
     depends_on "openssl@4" # Uses Secure Transport on macOS
@@ -30,14 +27,6 @@ class Duckscript < Formula
   deny_network_access!
 
   def fetch
-    # Update to openssl 0.10.78 and openssl-sys 0.9.114 for minimum needed to use OpenSSL 4
-    if build.stable?
-      openssl_sys_version = File.read("Cargo.lock")[/name = "openssl-sys"\nversion = "(\d+(?:\.\d+)+)/i, 1]
-      odie "Remove `cargo update` workaround!" if Version.new("0.9.114") <= openssl_sys_version
-    end
-    system "cargo", "update", "openssl-sys", "--precise", "0.9.114"
-    system "cargo", "update", "openssl", "--precise", "0.10.78"
-
     system "cargo", "fetch", *std_cargo_fetch_args
   end
 

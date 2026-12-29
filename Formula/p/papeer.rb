@@ -1,17 +1,17 @@
 class Papeer < Formula
   desc "Convert websites into eBooks and Markdown"
   homepage "https://papeer.tech"
-  url "https://ghfast.top/https://github.com/lapwat/papeer/archive/refs/tags/v0.9.3.tar.gz"
-  sha256 "a883b3dd21c86ca8efd87f4cf703277c5241f1b95d7c29325dc2d92d947b6767"
+  url "https://ghfast.top/https://github.com/lapwat/papeer/archive/refs/tags/v0.9.5.tar.gz"
+  sha256 "38d098d8468aa449720bcb5a0287051d658e394aba2864bdf426210ad16cfb86"
   license "GPL-3.0-only"
 
   bottle do
-    manifest_sha256 "2ecde735965ba8bcf7d0c7862870939f71b45e87ee2f30c8db9d524a7d27a9d2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c709aa22b375a43e7482a732f3dd411d9df4541f26427fa4e141bb47d7604728"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c709aa22b375a43e7482a732f3dd411d9df4541f26427fa4e141bb47d7604728"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c709aa22b375a43e7482a732f3dd411d9df4541f26427fa4e141bb47d7604728"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d5299348e9d736e046d73ed093777acbbe95494b743df582db91aabb4183ec03"
-    sha256 cellar: :any,                 x86_64_linux:      "ca5ba2190acf076c9a2b78ad0352f968fed105043d81f2819c779698e179edbf"
+    manifest_sha256 "474e4a5f425d6ab638de9dc3f9cd1e2c3f55c640c0aec593ce6495990ac3b208"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "df9372bc1888987a1f082370625cdcdd1cdb27f201f4209a1f0dc8fdbe3c6b81"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "df9372bc1888987a1f082370625cdcdd1cdb27f201f4209a1f0dc8fdbe3c6b81"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "df9372bc1888987a1f082370625cdcdd1cdb27f201f4209a1f0dc8fdbe3c6b81"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "4393319c54a9f0ae6890cc288cdf8a0e5993459665b314337a815b60872ccb85"
+    sha256 cellar: :any,                 x86_64_linux:      "2cf190e43680882c2adc24f9708ed9996da4dea96bd1222e57964b8dba00372b"
   end
 
   depends_on "go" => :build

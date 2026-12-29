@@ -1,17 +1,17 @@
 class Mago < Formula
   desc "Toolchain for PHP to help developers write better code"
   homepage "https://github.com/carthage-software/mago"
-  url "https://ghfast.top/https://github.com/carthage-software/mago/releases/download/1.72.2/source-code.tar.gz"
-  sha256 "93af0842c25b2b81aada8eb2551f7092e7d5ca5d3e0bcec9ed520848f7a4f1f4"
+  url "https://ghfast.top/https://github.com/carthage-software/mago/releases/download/1.73.0/source-code.tar.gz"
+  sha256 "84b994195e24a1376ffad8957bd53df525917dba28085350285ce613c7c0e42f"
   license any_of: ["Apache-2.0", "MIT"]
 
   bottle do
-    manifest_sha256 "ad1d8745abb93ab8a0eaacf608f1f9f8cc3c219e82b10b6e95ae6ad83096c846"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b39ff5451f000a47f8c9e5f7c1ead7f7372161880bbcd8f5cd313ceea0daac2b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0d383a882f9df144d28c7bf503a3042f1b807e464253d6815ad0af94bfc0fad8"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0241fed942f34d96798f66ffeaf16cc8f2cbab4aa5a9a46dea2b1039504a6ff5"
-    sha256 cellar: :any,                 arm64_linux:       "9ded1d783c68bb18a047e9316eaa08e55d5bb24c91e16df67f8619cf03b60ec5"
-    sha256 cellar: :any,                 x86_64_linux:      "d003a5436b0d5fd5ddee81a5f63ddcae8533f651ae74d96a0152d7784fa0da7a"
+    manifest_sha256 "b65266d034f531350426ba7221ec8e21f88afe7501f3d2abd6977338fbf1dbc8"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2208c9ec688ea3ccfb921e866d3653f97f6003eb1a3ed8940106e1d916238dde"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "edbbef2fd63ba7589efb05355abf3d2861e5a0fa26c3788e990458eb4bdef728"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "378a45e2d485137d0abbf7904bc843d235997d274548d77a27401ade01e40420"
+    sha256 cellar: :any,                 arm64_linux:       "24b01d95fd6811ac1bbf1b9b2f6af0472a47272f35d9f84a313569c02fd2e229"
+    sha256 cellar: :any,                 x86_64_linux:      "46da5125704bc93cca6a6bfbf2a57af079ff96a694f5d387733996ead766432c"
   end
 
   depends_on "pkgconf" => :build

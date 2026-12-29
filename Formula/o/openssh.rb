@@ -1,10 +1,10 @@
 class Openssh < Formula
   desc "OpenBSD freely-licensed SSH connectivity tools"
   homepage "https://www.openssh.com/"
-  url "https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-10.6p2.tar.gz"
-  mirror "https://cloudflare.cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-10.6p2.tar.gz"
-  version "10.6p2"
-  sha256 "9ae44872090cf2f06b3cf9ff147e7f16f309671340763ed2f99248398ae29d5b"
+  url "https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-10.7p2.tar.gz"
+  mirror "https://cloudflare.cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-10.7p2.tar.gz"
+  version "10.7p2"
+  sha256 "16f91007ae0b9730bafaa2d5f2ecf085e03e815d2c4283c325b4bfbb20d12460"
   license "SSH-OpenSSH"
   compatibility_version 1
 
@@ -14,12 +14,12 @@ class Openssh < Formula
   end
 
   bottle do
-    manifest_sha256 "093902add8e956512d685c54736f4c4fca380614137f2d1b0a4e0cf13c7e2702"
-    sha256 arm64_golden_gate: "c420fda22de5514ea105cf753099f41ff47a31fb2bb5ecd041e3debbe451373f"
-    sha256 arm64_tahoe:       "5686aec4f22f807d68dc4cba6b22d32e86f0f41b5e93391a533b04bdb65ffb45"
-    sha256 arm64_sequoia:     "a0bb9799d7939bf20297f1e8daae9aa1c9966858abf9ac2832574abedc67ab9d"
-    sha256 arm64_linux:       "c64f1a845789b2c8f314edb656b4af280acf11ab47a2bd4ad197812fd72685b4"
-    sha256 x86_64_linux:      "576afcac1eb216303c1a3170c5492e3e04d597a9ed920374d9e371d2d2ab997d"
+    manifest_sha256 "3a40a2c2ea5222051763fd69c438c9e5e8c9181307b0852dada0385e12b7a3c0"
+    sha256 arm64_golden_gate: "5c971b6be87b61cd8aea068f06fd0b5150e55ba0404b59cd2e0c6a2b2b1bb76f"
+    sha256 arm64_tahoe:       "f6d0cf28a84330c767bc1c18b89ab71d8f97885a6afa1723b99d688737733844"
+    sha256 arm64_sequoia:     "86f9502a51a4922f99de17994228e1aa1e40c12188de7c19324d048b7d3c0e8b"
+    sha256 arm64_linux:       "f01f783795f13b26bcbac6040ef6986b4d85bfd80eca7a26271e327ef8214e28"
+    sha256 x86_64_linux:      "4d8a26a8c0e624edbc8b129413a34df08f7504e24fe5b2dbf841319e391f6686"
   end
 
   head do

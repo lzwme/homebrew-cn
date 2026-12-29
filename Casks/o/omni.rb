@@ -1,6 +1,6 @@
 cask "omni" do
-  version "0.25.1"
-  sha256 "5e0e54de836e18daec4e9992bc147b0b2326bbf4f49b797e426e356c85ae38b8"
+  version "0.25.3"
+  sha256 "cef183cdb3880b641db9cecb2ee61c629d2559c56cf658c590396bedbcf34005"
 
   url "https://ghfast.top/https://github.com/hanxiao/omni-macos/releases/download/v#{version}/Omni-#{version}.dmg"
   name "Omni"

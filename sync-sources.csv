@@ -3373,7 +3373,6 @@ Homebrew-homebrew-core/Formula/i/inlyne.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/i/innoextract.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/i/innotop.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/i/inotify-tools.rb, Homebrew/homebrew-core, 1
-Homebrew-homebrew-core/Formula/i/insect.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/i/inshellisense.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/i/inspectrum.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/i/inspircd.rb, Homebrew/homebrew-core, 1
@@ -4591,6 +4590,7 @@ Homebrew-homebrew-core/Formula/lib/libusb-compat.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/lib/libusb.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libusbmuxd.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libusrsctp.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/lib/libuuid.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/lib/libuv.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/lib/libuvc.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libva.rb, Homebrew/homebrew-core, 1
@@ -5359,6 +5359,7 @@ Homebrew-homebrew-core/Formula/n/nixfmt.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/n/nixpacks.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/n/nkf.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/n/nkt.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/n/nless.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/n/nload.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/n/nlohmann-json.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/n/nlopt.rb, Homebrew/homebrew-core, 1
@@ -6789,6 +6790,7 @@ Homebrew-homebrew-core/Formula/r/ruby@3.1.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/r/ruby@3.2.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/r/ruby@3.3.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/r/ruby@3.4.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/r/ruby@4.0.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/r/rubyfmt.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/r/ruff-lsp.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/r/ruff.rb, Homebrew/homebrew-core, 1
@@ -7466,6 +7468,7 @@ Homebrew-homebrew-core/Formula/s/strip-nondeterminism.rb, Homebrew/homebrew-core
 Homebrew-homebrew-core/Formula/s/stripe-cli.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/s/stripe-mock.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/s/strobealign.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/s/stronghold.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/s/strongswan.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/s/structurizr-cli.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/s/structurizr.rb, Homebrew/homebrew-core, 1
@@ -8297,6 +8300,7 @@ Homebrew-homebrew-core/Formula/v/vtclock.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/v/vtcode.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/v/vte3.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/v/vtk.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/v/vtracer-cli.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/v/vtsls.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/v/vttest.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/v/vtzero.rb, Homebrew/homebrew-core, 1
@@ -9471,6 +9475,7 @@ Homebrew-homebrew-cask/Casks/c/captains-deck.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/c/captin.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/c/capto.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/c/capy.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/c/capybar.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/c/carbide-create.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/c/carbon-copy-cloner.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/c/carbon-copy-cloner@6.rb, Homebrew/homebrew-cask, 0
@@ -16575,7 +16580,7 @@ Homebrew-homebrew-cask/Casks/w/winclone.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/w/windowkeys.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/w/windows-app.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/w/windows95.rb, Homebrew/homebrew-cask, 1
-Homebrew-homebrew-cask/Casks/w/windscribe.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/w/windscribe.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/w/windterm.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/w/wine-stable.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/w/wine@devel.rb, Homebrew/homebrew-cask, 1

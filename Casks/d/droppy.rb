@@ -1,6 +1,6 @@
 cask "droppy" do
-  version "17.0.2"
-  sha256 "e63a4ef898bc61988544f93076e4561c0224030577432c744eb51266ed7579a0"
+  version "17.0.4"
+  sha256 "714383bcab2db0564e7fc8dab34fd5a99f0b8f76972162d7f8f8cdddb8c3339e"
 
   url "https://droppy-releases.jordylegrand.workers.dev/app-releases/Droppy-#{version}.dmg"
   name "Droppy"
@@ -21,6 +21,8 @@ cask "droppy" do
 
   zap trash: [
     "~/Library/Application Support/Droppy",
+    "~/Library/Application Support/iordv.Droppy",
+    "~/Library/Caches/iordv.Droppy",
     "~/Library/Preferences/iordv.Droppy.plist",
   ]
 end

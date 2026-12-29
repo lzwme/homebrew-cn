@@ -1,18 +1,18 @@
 class Kubecm < Formula
   desc "KubeConfig Manager"
   homepage "https://kubecm.cloud"
-  url "https://ghfast.top/https://github.com/sunny0826/kubecm/archive/refs/tags/v0.36.0.tar.gz"
-  sha256 "ae03e76d4401c1d705a4a2684d5ba2eef8e8eb47a30df5bb80abfb65ba19f34a"
+  url "https://ghfast.top/https://github.com/sunny0826/kubecm/archive/refs/tags/v0.36.2.tar.gz"
+  sha256 "c4d2dcf6b5f40a4dc2442f54d1b7613871edfcddca0de0a71bad044904277f76"
   license "Apache-2.0"
   head "https://github.com/sunny0826/kubecm.git", branch: "master"
 
   bottle do
-    manifest_sha256 "929443738622b078474ab5fe8f250a41f02ddf7c4207738da375f5544fae84d8"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "29c168a553c3504bb4389284cb38536b772eb80ad969d2f584eaf8b821686466"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "29c168a553c3504bb4389284cb38536b772eb80ad969d2f584eaf8b821686466"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "29c168a553c3504bb4389284cb38536b772eb80ad969d2f584eaf8b821686466"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "66efde356eb0be1587f763c9646afd315d04721cc9437eb395e4da35edb89910"
-    sha256 cellar: :any,                 x86_64_linux:      "d5eb5aa29bd3bbedbdfb9ef0876160a6690ed49ecdcf39e15d8f9e41acd3b4dd"
+    manifest_sha256 "3d31f1853bbe5e44d23541be396d9119d9226d6e4dd15355663baf60bf5d5187"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0aa8f74345c8772e9203ece1b62d2ccba62b6aee60cbd225902d60aec71403c4"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0aa8f74345c8772e9203ece1b62d2ccba62b6aee60cbd225902d60aec71403c4"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0aa8f74345c8772e9203ece1b62d2ccba62b6aee60cbd225902d60aec71403c4"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "fd9a8c6427485a1ecdc16ac4e110a4a5cd9568d6784bc855778abf1fb776cb00"
+    sha256 cellar: :any,                 x86_64_linux:      "db0fac06f840de7cf5215a9fff38487b2c89916bf02f08120d3731537d45fcc8"
   end
 
   depends_on "go" => :build

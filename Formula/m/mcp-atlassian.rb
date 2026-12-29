@@ -3,20 +3,22 @@ class McpAtlassian < Formula
 
   desc "MCP server for Atlassian tools (Confluence, Jira)"
   homepage "https://github.com/sooperset/mcp-atlassian"
-  url "https://files.pythonhosted.org/packages/68/3c/b81b3e6c34d9f4e9e105584c723a3876a6f154fd3e93a374ea1ef8531efa/mcp_atlassian-0.25.0.tar.gz"
-  sha256 "a55d4ac062d18ffb99ba83bb7f8a7f53d679b7e1e153fccce7f47d5921a8cc2e"
+  url "https://files.pythonhosted.org/packages/71/f7/057c5881e4f50417e106f751bc8ffd8a7c12529b72ab54159e91a35aad3f/mcp_atlassian-0.25.2.tar.gz"
+  sha256 "9f530a2c531becb5339243d95a942a1ad72ac0d6b44a7fcffcd06626046329d0"
   license "MIT"
   head "https://github.com/sooperset/mcp-atlassian.git", branch: "main"
 
   bottle do
-    manifest_sha256 "ff7af07ac3db5c595f07a91e11c7c238053d6b362a69288749462fc93f1dc6f9"
-    sha256 cellar: :any, arm64_golden_gate: "f951b572a3ab74dce6d554b5fa3e2e70088843645009ac459bf929fa3ba96e30"
-    sha256 cellar: :any, arm64_tahoe:       "ba328cd96c63fbdd62d46f4822e0a0995a12b78a612c4274c01eb8ea9698a153"
-    sha256 cellar: :any, arm64_sequoia:     "d453c31235366af3c0cc3da98c23253519cae4930a334787f410ea9e94afc264"
-    sha256 cellar: :any, arm64_linux:       "7fb2e1881fe1d4ab0b902700539652d4b01cf52e294f1468ed4ad09962dd59b3"
-    sha256 cellar: :any, x86_64_linux:      "b0e354665a3706509992fcc2a2a36a9585e64c23074f20d8d85f6d0b8fe00f28"
+    manifest_sha256 "d5ab5899298042d6c036920b8e42aaa647c24ac74bbf58952f379226bb846262"
+    sha256 cellar: :any, arm64_golden_gate: "172b678c3f10bc136e1e91f08540723cec2570c6f6a4fc5989fc57cf8929de14"
+    sha256 cellar: :any, arm64_tahoe:       "048cca78223b19f9b26fb44309a993306ef73669186a2b7c023646c1260d1d09"
+    sha256 cellar: :any, arm64_sequoia:     "0b836e80dd8d38b8e0570f63931df0e39bc623f38ac22d994ccf26eaf88f0acd"
+    sha256 cellar: :any, arm64_linux:       "bf8d0bf7b6a7af661913a26896053ebe640c3483d812429e6442f0ac80152a0d"
+    sha256 cellar: :any, x86_64_linux:      "d38384ce08440b44213b00ce66f43b247fbb80bdac7378c6fc4419481f1d9590"
   end
 
+  depends_on "cmake" => :build # for rapidfuzz
+  depends_on "ninja" => :build # for rapidfuzz
   depends_on "pkgconf" => :build
   depends_on "rust" => :build # for py_key_value_aio > uv_build > maturin
   depends_on "certifi" => :no_linkage
@@ -428,8 +430,8 @@ class McpAtlassian < Formula
   end
 
   resource "sse-starlette" do
-    url "https://files.pythonhosted.org/packages/58/af/24c17900062dc8707632fa44de66573d6dc587d4fb3fe270a0f74be3c9a2/sse_starlette-4.0.3.tar.gz"
-    sha256 "e5c1b6f43ff93c072b086902b8be604d94c74baa804901e2d0c8aac1adf751e4"
+    url "https://files.pythonhosted.org/packages/a2/d3/37cada7ae803bfcc3ad05d2aa12b2d7fabd3a6c23f0441346b226d3ed543/sse_starlette-4.0.4.tar.gz"
+    sha256 "bad1511af5b5033d067df6d9d45d3bb5158e31439d269eb9f6fd4ddd8e40a288"
   end
 
   resource "starlette" do
