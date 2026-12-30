@@ -1,18 +1,22 @@
 class McpPublisher < Formula
   desc "Publisher CLI tool for the Official Model Context Protocol (MCP) Registry"
   homepage "https://github.com/modelcontextprotocol/registry"
-  url "https://ghfast.top/https://github.com/modelcontextprotocol/registry/archive/refs/tags/v1.8.48.tar.gz"
-  sha256 "12bd4dc347053cf871431fe4835163f4baddda3b4c434f007f85988a734a562c"
+  url "https://ghfast.top/https://github.com/modelcontextprotocol/registry/archive/refs/tags/v1.8.59.tar.gz"
+  sha256 "bc7af2a555dc0c48ba8a23eeff028ac334ab6e1c616f6872417cd441464bc3ed"
   license "MIT"
   head "https://github.com/modelcontextprotocol/registry.git", branch: "main"
 
+  livecheck do
+    throttle days: 1
+  end
+
   bottle do
-    manifest_sha256 "0723e0f9a9777ec60e75297dc640dbce7585589f7664406a7f0d7d8034cfb149"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "de25dbbc6c0771019429bad3eaa39fc06100e7de280550285bd81f867e9462fe"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "de25dbbc6c0771019429bad3eaa39fc06100e7de280550285bd81f867e9462fe"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "de25dbbc6c0771019429bad3eaa39fc06100e7de280550285bd81f867e9462fe"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "079c1c3caf4d682fa358dd58503128f6b1f992e15dd3fe43dcb78e8dd0cf5f97"
-    sha256 cellar: :any,                 x86_64_linux:      "fdef54e7e0fe4c288cee0e84aaebfaf3083abed555c747a19fbb4a2db08d1774"
+    manifest_sha256 "4ab8271c0cab6df31cb9ba3452744ee1b99313739854596d46962d305e0e0747"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cfdcb681a7d6251a670709b4753dd25d2e8339c2bf7dd84ca1ce32c3af173720"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cfdcb681a7d6251a670709b4753dd25d2e8339c2bf7dd84ca1ce32c3af173720"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cfdcb681a7d6251a670709b4753dd25d2e8339c2bf7dd84ca1ce32c3af173720"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "b824157d628ad1e2c9309b8692afff5f72f4eb2169b0136530ca8b207957c50e"
+    sha256 cellar: :any,                 x86_64_linux:      "bc2e77b173e4d2eda2e4509f100833b6b5cad86012015cd8933bbd38145473e1"
   end
 
   depends_on "go" => :build

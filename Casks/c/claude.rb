@@ -1,6 +1,6 @@
 cask "claude" do
-  version "20.3155.1,36341367c8cb1f07dc05a61b28902830e86018f4"
-  sha256 "0b9b6cd05c500d56c5bb2ac48a2fdbd3e13206d7e8577eb3d49cef2da717bea4"
+  version "20.10192.1,b81958af7ad0348194b33c2aca8125a96c00cdf9"
+  sha256 "7df1e1d02a05d8170906b8cc479861b04e3c0a70118644b841f3d96f7281f3c7"
 
   url "https://downloads.claude.ai/releases/darwin/universal/#{version.csv.first}/Claude-#{version.csv.second}.zip"
   name "Claude"

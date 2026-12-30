@@ -41,6 +41,7 @@ Homebrew-homebrew-core/Formula/a/activemq-cpp.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/a/activemq.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/a/ad.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/ada-url.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/a/ada.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/adamstark-audiofile.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/adapterremoval.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/a/adaptivecpp.rb, Homebrew/homebrew-core, 1
@@ -964,7 +965,7 @@ Homebrew-homebrew-core/Formula/c/cellpose.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/c/censys.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/c/center-im.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/c/cereal.rb, Homebrew/homebrew-core, 1
-Homebrew-homebrew-core/Formula/c/ceres-solver.rb, Homebrew/homebrew-core, 0
+Homebrew-homebrew-core/Formula/c/ceres-solver.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/c/cern-ndiff.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/c/certbot.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/c/certgraph.rb, Homebrew/homebrew-core, 1
@@ -4147,6 +4148,7 @@ Homebrew-homebrew-core/Formula/lib/libbinio.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libbitcoin-consensus.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libbladerf.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/lib/libblastrampoline.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/lib/libblkid.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/lib/libbluray.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/lib/libbpf.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libbs2b.rb, Homebrew/homebrew-core, 0
@@ -10136,6 +10138,7 @@ Homebrew-homebrew-cask/Casks/e/elemental@6.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/e/elephas.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/e/elephas@beta.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/e/elephicon.rb, Homebrew/homebrew-cask, 1
+Homebrew-homebrew-cask/Casks/e/elevenai.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/e/elgato-camera-hub.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/e/elgato-capture-device-utility.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/e/elgato-control-center.rb, Homebrew/homebrew-cask, 0
@@ -10148,6 +10151,7 @@ Homebrew-homebrew-cask/Casks/e/ellipsus.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/e/elmedia-player.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/e/eloquent.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/e/elpass.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/e/elyx.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/e/emacs-app.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/e/emacs-app@nightly.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/e/emacs-app@pretest.rb, Homebrew/homebrew-cask, 0
@@ -13770,6 +13774,7 @@ Homebrew-homebrew-cask/Casks/k/kubeterm.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/k/kugelblitz.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/k/kui.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/k/kunkun.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/k/kurlo.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/k/kvirc.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/k/kyokan-bob.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/l/label-live.rb, Homebrew/homebrew-cask, 0
@@ -13916,7 +13921,7 @@ Homebrew-homebrew-cask/Casks/l/logos.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/l/logseq-og.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/l/logseq.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/l/lolgato.rb, Homebrew/homebrew-cask, 1
-Homebrew-homebrew-cask/Casks/l/longbridge-pro.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/l/longbridge.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/l/longplay.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/l/look.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/l/lookaway.rb, Homebrew/homebrew-cask, 1
@@ -14395,6 +14400,7 @@ Homebrew-homebrew-cask/Casks/m/mysql-shell.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/mysqlworkbench.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/m/mysteriumdark.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/m/mythic.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/m/myxterm.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/n/n1ghtshade.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/n/nagbar.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/n/nagstamon.rb, Homebrew/homebrew-cask, 1
@@ -15722,6 +15728,7 @@ Homebrew-homebrew-cask/Casks/s/space-capsule.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/space-rabbit.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/space-saver.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/spacedrive.rb, Homebrew/homebrew-cask, 1
+Homebrew-homebrew-cask/Casks/s/spaceeye.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/spaceid.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/s/spacejump.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/spacelauncher.rb, Homebrew/homebrew-cask, 0
@@ -15830,6 +15837,7 @@ Homebrew-homebrew-cask/Casks/s/strawberry-wallpaper.rb, Homebrew/homebrew-cask, 
 Homebrew-homebrew-cask/Casks/s/strawberry.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/streamlabs.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/streamlink-twitch-gui.rb, Homebrew/homebrew-cask, 1
+Homebrew-homebrew-cask/Casks/s/stremio-native.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/stremio.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/stremio@beta.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/s/stremioservice.rb, Homebrew/homebrew-cask, 1
