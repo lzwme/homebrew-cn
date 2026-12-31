@@ -1,6 +1,6 @@
 cask "sessionwatcher" do
-  version "7.5.50"
-  sha256 "af9f6592fb2c22a20d2ce6e7f1e7a2936e2b5b6c1bec136bdb0b22e3f62ef1a6"
+  version "7.5.52"
+  sha256 "00743972527862d48a8b40e27cd43932c7d4630e846e5a3465d62ebfe410e7ee"
 
   url "https://sessionwatcher-updates.vercel.app/downloads/SessionWatcher-#{version}.dmg"
   name "SessionWatcher"

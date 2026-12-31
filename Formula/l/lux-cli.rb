@@ -1,8 +1,8 @@
 class LuxCli < Formula
   desc "Luxurious package manager for Lua and Luau"
   homepage "https://lux.lumen-labs.org"
-  url "https://ghfast.top/https://github.com/lumen-oss/lux/archive/refs/tags/v0.55.12.tar.gz"
-  sha256 "c8e5b2a0d053b2ab9d94db6755aaa037fff787cf6dd880d2c2f35c69753cd778"
+  url "https://ghfast.top/https://github.com/lumen-oss/lux/archive/refs/tags/v0.55.13.tar.gz"
+  sha256 "3fdf1942608569fd2a872696051582f17181738eab5de4065514b5a261debc4b"
   license "LGPL-3.0-or-later"
   head "https://github.com/lumen-oss/lux.git", branch: "main"
 
@@ -12,12 +12,12 @@ class LuxCli < Formula
   end
 
   bottle do
-    manifest_sha256 "bcb1ed2dcf9dd3b93461386dc1ca285af348c6f87167162e54bc6aabbc940ee6"
-    sha256 cellar: :any, arm64_golden_gate: "f014d70fb45b82c1573b76714c098885a2536a62e01dcbcdc764f60645f27843"
-    sha256 cellar: :any, arm64_tahoe:       "38bd6cf85325e86a0389c58737c25a9bf1f573b142dad208df2d84ec8f52b61a"
-    sha256 cellar: :any, arm64_sequoia:     "c1e59c7cd597a6920bcf79d8558dcee6ef7db57236ddfd10b10937e253a8f0ae"
-    sha256 cellar: :any, arm64_linux:       "22a49f60d209db0d192e324b8d78e222246d4158f3c369c88edab66569f3223c"
-    sha256 cellar: :any, x86_64_linux:      "a1d72b63214699066de75eddd32abd710247eace8aa81f5169ba44a169d821d1"
+    manifest_sha256 "e94c1a147b5653422539b8a1c51714c9d6236ba1e83e220e19395eb4be110c87"
+    sha256 cellar: :any, arm64_golden_gate: "a30c3d9b892eaed326d621bf1035ceab12fc6c0c9c8f17088cbe638cbe748016"
+    sha256 cellar: :any, arm64_tahoe:       "aaa33e97a63733afcf268909ea67db0226c2a995ea394afaba7e5f0e9b5167bb"
+    sha256 cellar: :any, arm64_sequoia:     "e5637636c5660f890f27fb3dde1b3878f2110fc1a50ee9f32e50f3bf16f2502a"
+    sha256 cellar: :any, arm64_linux:       "25e0a84200126854e19a9c0003b4be37f24c4fc22ebdebbad4c038c367c65501"
+    sha256 cellar: :any, x86_64_linux:      "cbcaacddb991305dac925fa8621ced355c667c190c78279be6627fd72c20484c"
   end
 
   depends_on "pkgconf" => :build
@@ -59,8 +59,8 @@ class LuxCli < Formula
 
     require "utils/linkage"
     [
-      formula_opt_lib("libgit2")/shared_library("libgit2"),
       formula_opt_lib("gpgme")/shared_library("libgpgme"),
+      dep("libgit2").opt_lib/shared_library("libgit2"),
       dep("openssl").opt_lib/shared_library("libssl"),
     ].each do |library|
       assert Utils.binary_linked_to_library?(bin/"lx", library),

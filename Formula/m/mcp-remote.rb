@@ -1,13 +1,13 @@
 class McpRemote < Formula
   desc "Remote proxy for Model Context Protocol with OAuth support"
   homepage "https://github.com/geelen/mcp-remote"
-  url "https://registry.npmjs.org/mcp-remote/-/mcp-remote-0.20.0.tgz"
-  sha256 "39f1151fbd16ae47ee0f9fe7ecbd68d75b6d0938c43ad0d33b1a981d5d8502bf"
+  url "https://registry.npmjs.org/mcp-remote/-/mcp-remote-0.21.1.tgz"
+  sha256 "e13fa457876399a5c05a00cf4782cef2f38a0eccf311fcaf2b5a9fc4f3e972b7"
   license "MIT"
 
   bottle do
-    manifest_sha256 "96deec5e7f38766fd2143bf7160180d750acd5bf8f5e8ad9b60cb521b0c3bcfb"
-    sha256 cellar: :any_skip_relocation, all: "49479b51ce82219148f7dd724e3241fb28051c740904f7e8222c8dfb403692c8"
+    manifest_sha256 "fe65d267b00564a4f9295333e24fa9c1d3b08af57dcc2b772bef9d8a92e6f1b5"
+    sha256 cellar: :any_skip_relocation, all: "2c415883238ad3e4d50068fd09fd72b4adca981c11ca6935bca9a7628e5dc1a3"
   end
 
   depends_on "node"

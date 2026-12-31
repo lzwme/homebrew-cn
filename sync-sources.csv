@@ -4283,6 +4283,7 @@ Homebrew-homebrew-core/Formula/lib/libgit2-glib.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/lib/libgit2.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libgit2@1.7.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libgit2@1.8.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/lib/libgit2@1.9.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/lib/libglvnd.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/lib/libgnt.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/lib/libgoa.rb, Homebrew/homebrew-core, 0
@@ -6276,6 +6277,7 @@ Homebrew-homebrew-core/Formula/p/pure-ftpd.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/p/pure.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/p/purescript-language-server.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/p/purescript.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/p/purple.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/p/purr.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/p/pushpin.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/p/putty.rb, Homebrew/homebrew-core, 0
@@ -6950,6 +6952,7 @@ Homebrew-homebrew-core/Formula/s/scrutineer.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/s/scryer-prolog.rb, Homebrew/homebrew-core, 1
 Homebrew-homebrew-core/Formula/s/scrypt.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/s/scs.rb, Homebrew/homebrew-core, 1
+Homebrew-homebrew-core/Formula/s/sculta.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/s/scummvm-tools.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/s/scummvm.rb, Homebrew/homebrew-core, 0
 Homebrew-homebrew-core/Formula/s/scw.rb, Homebrew/homebrew-core, 1
@@ -13166,6 +13169,7 @@ Homebrew-homebrew-cask/Casks/g/ghostty.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/g/ghostty@tip.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/g/ghostvm.rb, Homebrew/homebrew-cask, 1
 Homebrew-homebrew-cask/Casks/g/gifox.rb, Homebrew/homebrew-cask, 0
+Homebrew-homebrew-cask/Casks/g/gigperformer.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/g/gimp.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/g/gimp@dev.rb, Homebrew/homebrew-cask, 0
 Homebrew-homebrew-cask/Casks/g/gingko.rb, Homebrew/homebrew-cask, 1

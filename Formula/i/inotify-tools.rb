@@ -1,15 +1,15 @@
 class InotifyTools < Formula
   desc "C library and command-line programs providing a simple interface to inotify"
   homepage "https://github.com/inotify-tools/inotify-tools"
-  url "https://ghfast.top/https://github.com/inotify-tools/inotify-tools/archive/refs/tags/4.26.334.tar.gz"
-  sha256 "4c27d27f9ff26a302106cb1c037a5dcda871b4c9cb42748ea9aec28d5f1b0eaf"
+  url "https://ghfast.top/https://github.com/inotify-tools/inotify-tools/archive/refs/tags/4.26.346.tar.gz"
+  sha256 "c31c2e91232ff60830a0032b086d63b80759601cd795cfa4166f14b0b5aeb04b"
   license "GPL-2.0-or-later"
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "e70e77d7d309c0764612d42fff7dc174c6fc43056c71df15d8aa104a25f272cd"
-    sha256 cellar: :any, arm64_linux:  "f09e3457017acc881ae2173e7600b3b2f2169f95dadd64294e25a6b265f3da0d"
-    sha256 cellar: :any, x86_64_linux: "351b605e845283b4606bf9b43ab89f523373f4bd0005006f438d79e1db01c69e"
+    manifest_sha256 "e8eef45eb8aa0e4b4e77f1e2f513fdc1816269b61a6cb9c80d70ac6151cda439"
+    sha256 cellar: :any, arm64_linux:  "593a933e11e03eec04d6a3db9f92edb073728297a4d50319c0ca5df391bd70be"
+    sha256 cellar: :any, x86_64_linux: "3d57975a02f8cd5685aa77cd0e8ab9d3f65275350b189e32663264f1cf423717"
   end
 
   depends_on "rust" => :build
