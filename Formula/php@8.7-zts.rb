@@ -1,9 +1,9 @@
 class PhpAT87Zts < Formula
   desc "General-purpose scripting language"
   homepage "https://www.php.net/"
-  url "https://ghfast.top/https://github.com/php/php-src/archive/8883eab4a30df1568aa0eea063afbfff57d57fed.tar.gz?commit=8883eab4a30df1568aa0eea063afbfff57d57fed"
+  url "https://ghfast.top/https://github.com/php/php-src/archive/38a986fb507d246234ecb1e03a4eb75e93ae1862.tar.gz?commit=38a986fb507d246234ecb1e03a4eb75e93ae1862"
   version "8.7.0"
-  sha256 "a2555e17a694bba22359837fa8501b62ded94ba2f69ea3b0b24452162d2dfb00"
+  sha256 "de3cd4ddf85f1180e214d9b576d73a5dc6d40c2537805e0d1dc84dc1aa49a518"
   license all_of: [
     "PHP-3.01",
 
@@ -32,13 +32,13 @@ class PhpAT87Zts < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/php"
-    rebuild 9
-    manifest_sha256 "d9bb6de56a416aea2fcb95b19e0c647f901ae0a440c485850fcaacf3d396fa00"
-    sha256 arm64_golden_gate: "49e2787810426981acb9231f8abc4e8aaff04275958249af7ed9cae4a853ccc7"
-    sha256 arm64_tahoe:       "b3a4ce165a4243eec44ac6e0f2fa52a961d5c03ced06daafa011be159c7b6ebf"
-    sha256 arm64_sequoia:     "94023ca2261a8dadf61e1e4e8967ac48fc952ff8c94a2b8003d53ab28b79f428"
-    sha256 arm64_linux:       "7e31a6d3a4caeb11bd8ab6a0f6213784d632ff5391c4de3bae2eb1ac051431ab"
-    sha256 x86_64_linux:      "c14a08c477d7611af3a2191ce5db18e4e54daeade37f829c816662c199f8d58f"
+    rebuild 10
+    manifest_sha256 "3d30a15541890c4d5b0d900271faa554522bd10ea64e0f2bedb0ec02f33dfd99"
+    sha256 arm64_golden_gate: "291f47a1cc707c634b4f0b2208e8443437213b1130eb55230e096f6802a1ea0a"
+    sha256 arm64_tahoe:       "64a6a5851157a30839f52083d6a5799f859d17a46b07b1d3ac1226c4e05f2b84"
+    sha256 arm64_sequoia:     "baf56fccbd4681f2bc0585ccb2b1e068de14078bbfc42a932b3961d8b8c8081c"
+    sha256 arm64_linux:       "c51b4ad6d0b6faa8a93ab1c29ee7e83a04531ceeee2a5850969d2a2cfd91c3f7"
+    sha256 x86_64_linux:      "81aae9a2791a06f61c4f6be4a732e7b45d617ec37e49deda621bd0382d9e6164"
   end
 
   keg_only :versioned_formula

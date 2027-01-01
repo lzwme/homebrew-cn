@@ -3,8 +3,8 @@ class Gyb < Formula
 
   desc "CLI for backing up and restoring Gmail messages"
   homepage "https://github.com/GAM-team/got-your-back/"
-  url "https://ghfast.top/https://github.com/GAM-team/got-your-back/archive/refs/tags/v2.2026.1231.0112.tar.gz"
-  sha256 "ad2c7bce00bfecb1a54f5e16b04f56de70737233fc520437653412f7bb95b4d4"
+  url "https://ghfast.top/https://github.com/GAM-team/got-your-back/archive/refs/tags/v2.2026.1231.1456.tar.gz"
+  sha256 "a856a2dad8f83487e968f7a11532cf675fc0e152ead9b946b9b6d0f247f11e25"
   license "Apache-2.0"
   head "https://github.com/GAM-team/got-your-back.git", branch: "main"
 
@@ -16,12 +16,12 @@ class Gyb < Formula
   end
 
   bottle do
-    manifest_sha256 "e1b8a49e7f350ac45c53d9e0edfd95bf8d8b7014f16c495cda5217d884dcf2c1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c911068580659dffb61f6262480925277703a383118d42454ae82a8f575a1d14"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9428d9ffc5678771e557364a7915aa70db8b91c2e8782fefe841e916e3e4eb8b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fdcd911afebba79ffcd4ffff106605fb082acb00f0b1d7842be7eb07ad1c9b37"
-    sha256 cellar: :any,                 arm64_linux:       "2dc4e01aa26186ca5eef6bddaef1b28b0136f821a072d77cf16b735f93c51841"
-    sha256 cellar: :any,                 x86_64_linux:      "1d96a36f772b2dcc662ae84e6d2ab7ebc2ed9f10dbd2181e136268b6bcea100d"
+    manifest_sha256 "53c8cb65c29a7efbc5907f45eb51973b43f94623851bbc149492ec466a5fe796"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e2cd39f41520e89cffb58e7c82cc8c61f0e06f7c0bf55eff9f7b530d38bd0102"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4315a75015809f10d5941095d782c2a2a4bbae6d93e3ee6b8e5700dfde6c788e"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e187ce8f63e79cc677f6996f500cc2f1c332ab8d7f7c7b64086d4176454d5dcf"
+    sha256 cellar: :any,                 arm64_linux:       "f9440d0331858ccb8e18e73e106c67f362e70d674df91e7e1fdf2f3532ba2e55"
+    sha256 cellar: :any,                 x86_64_linux:      "ed2d7aa38821086ba20ec8704f08d56efb5384f4b3c81f3b279f0bb782f4a68c"
   end
 
   depends_on "certifi" => :no_linkage
