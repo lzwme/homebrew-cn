@@ -1,8 +1,8 @@
 class Shimmy < Formula
   desc "Small local inference server with OpenAI-compatible GGUF endpoints"
   homepage "https://github.com/Michael-A-Kuykendall/shimmy"
-  url "https://ghfast.top/https://github.com/Michael-A-Kuykendall/shimmy/archive/refs/tags/v2.6.7.tar.gz"
-  sha256 "fcc272f4acb93e0c04c693082212f58ea278c007fb58730b7cc95e5813636de3"
+  url "https://ghfast.top/https://github.com/Michael-A-Kuykendall/shimmy/archive/refs/tags/v2.7.1.tar.gz"
+  sha256 "344de523798b7a904e937cb36e70bfb180eeb4c495f66bffa54523b29f33bae2"
   license "Apache-2.0"
   head "https://github.com/Michael-A-Kuykendall/shimmy.git", branch: "main"
 
@@ -12,12 +12,12 @@ class Shimmy < Formula
   end
 
   bottle do
-    manifest_sha256 "2fe1fe2e551522f651cc85eb055c7a46ab853fa64c3be1e56d405a432d7d6ecc"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ec5b295c60402a97b6a8a44300d2cf6a88a62690d3228a520caa69e0a1abd6c7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7e3bc9bc88e94a130cdcb55a3c633fe649f286c0d10648a9c045207e1266f0d3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2db9d5e500e516e34e3ee4bdf13f5fe60204a2f09e16d1c2cf91d6372b8628e3"
-    sha256 cellar: :any,                 arm64_linux:       "a16b48800e08e268e73b605ec62e881e912281c9a0ea2abfa3ae22e27c0704c0"
-    sha256 cellar: :any,                 x86_64_linux:      "ac461709da7db6535043230c2a41903dd923bdba47f5ea273a592fc7fee082b3"
+    manifest_sha256 "2fcd4169890fa0a3de615624cc937f18df67e38705f54a95a04b73d940b4082d"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "51273bcd9a00c8401944454a61c7b827e0ce3fc6256eaea8d74a509753941d9a"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3dd6dcfc3207ec1dbe4ed6f3e44dda977baf2ec140b1ca1b04b283a9c8dc44bd"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c44536f870a14ef9e0d66b42820c25e90204e926991640b50e04e221e185c11e"
+    sha256 cellar: :any,                 arm64_linux:       "211c03c94acbe0087d31f0d463c78669499406a9a57aa1609fa3ebd404c0b2f5"
+    sha256 cellar: :any,                 x86_64_linux:      "c8c75421e751ec3995e97142a94eee5db5b74cea4018a149274f0ccd0d1e583b"
   end
 
   depends_on "cmake" => :build # for llama-cpp-sys-2

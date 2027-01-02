@@ -1,6 +1,6 @@
 cask "vmpal" do
-  version "0.162"
-  sha256 "56e73d45ed415ace64d2b5110e24819beb0f5feda1a2f20638926d6639c5e74f"
+  version "0.164"
+  sha256 "fb68ec1f1adc389daaa973112d04e683e03ee921fd58ffd84101e0e0dc5041b1"
 
   url "https://files.vmpal.com/macos/#{version}/VMPal.dmg"
   name "VMPal"

@@ -1,18 +1,18 @@
 class DdnsGo < Formula
   desc "Simple and easy-to-use DDNS"
   homepage "https://github.com/jeessy2/ddns-go"
-  url "https://ghfast.top/https://github.com/jeessy2/ddns-go/archive/refs/tags/v7.0.8.tar.gz"
-  sha256 "f6846ee150603b30358bc441cbe3c96d9cdb7b4fea119701fbc31507f47485bc"
+  url "https://ghfast.top/https://github.com/jeessy2/ddns-go/archive/refs/tags/v7.0.10.tar.gz"
+  sha256 "ddc0a55fcb99dc288734b62e1aa2e1ce0360a1b713878eead118d7b2e3ccb906"
   license "MIT"
   head "https://github.com/jeessy2/ddns-go.git", branch: "master"
 
   bottle do
-    manifest_sha256 "115611571a73494592fd89bb3bb921ff2f10f61c3d8c4fe2b286049c1912f79c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "84508963f63ddbe9ab33e019f3918eeb612f071a7732918b4315d81d4be854b1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "84508963f63ddbe9ab33e019f3918eeb612f071a7732918b4315d81d4be854b1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "84508963f63ddbe9ab33e019f3918eeb612f071a7732918b4315d81d4be854b1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "57876558a5954c548f8f0c832662ecd7d5a698fe4bef5349e0c5674becabd313"
-    sha256 cellar: :any,                 x86_64_linux:      "6496f124b781279f3d9c660d8a0b6fefed104f24b97085d6faf6e030545f280d"
+    manifest_sha256 "a5a2f85184947481691e0b090b044a2133c605edef7fa9702f613c4a5624f884"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c902426168e68f51d8af194f2e3ed8334fa7fb63ac81e1808fe80972479aefa3"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c902426168e68f51d8af194f2e3ed8334fa7fb63ac81e1808fe80972479aefa3"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c902426168e68f51d8af194f2e3ed8334fa7fb63ac81e1808fe80972479aefa3"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "0d9e0f687691a31a651308bacdee52a018b5c07fb1c6419809d5ad3527608e8c"
+    sha256 cellar: :any,                 x86_64_linux:      "58af6649198fe4ce632fdb73fb56f29bde30d8576888a110d2438f1adfbc7179"
   end
 
   depends_on "go" => :build

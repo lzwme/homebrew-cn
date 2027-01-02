@@ -1,20 +1,18 @@
 class Litra < Formula
   desc "Control Logitech Litra lights from the command-line"
   homepage "https://github.com/timrogers/litra-rs"
-  url "https://ghfast.top/https://github.com/timrogers/litra-rs/archive/refs/tags/v3.3.0.tar.gz"
-  sha256 "18b998c9d4d7d4db515765852d667fcb24b9ed84ba917d2d8385bee3eb59cfa6"
+  url "https://ghfast.top/https://github.com/timrogers/litra-rs/archive/refs/tags/v3.4.1.tar.gz"
+  sha256 "5cd85d73b42d6304f3697396257051964d63ce460751dd731b98f942363907b8"
   license "MIT"
   head "https://github.com/timrogers/litra-rs.git", branch: "main"
 
   bottle do
-    manifest_sha256 "3ed2f5f6b0ac5ee244823ad98d59ae4375ed5e3533b8b4288277b57d94545faf"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5997a80a1ea17d892e1109cdd850010bcacc95ced5a2840446c581d4fea4e56d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "36fb6a68b593db3540bb1f56f0a93e78f352037c74087c895866a5b3b19c1a54"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "47760a0c05a934fec198bea24f521151e291bd37d1e7fcc32cffefc6aa0fe10c"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "cc9a58f9d9d86cdb5c782f87c248f2c4af3424f698414cc369fcde628e5ba932"
-    sha256 cellar: :any_skip_relocation, sonoma:            "ebe982baddbefa1ffd6ce03227526560d8e90672d98471e09760f899bc76e477"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c49d0cb09b0d496fae5fbe1661e5ad3809d440740070404231ecd8c07c3e7b5a"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "3ef3fbf28dfb425e767db30e4402f5ecd743b3ac8265c15f997a6205701038b6"
+    manifest_sha256 "082002f2b27db067cb26477ae975774bfe302cc2edd6e1afcfc48700523266fb"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0fd95052c71083983a27e9e9ba5a983535eac1126deab6754d88eb6fb6cc5051"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "554c66d40fe8379fedcf19a246a03bf71fb371e0700d960047c9c2b381295e60"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "71fa7b42fa2494ab3867100883304790cf132a4bf4a85fdb45d01f19f8dae992"
+    sha256 cellar: :any,                 arm64_linux:       "1ef3087e7ea89cfe0aa1dbc3c8334282520d6d1aee337bb03a557f27bc5235bb"
+    sha256 cellar: :any,                 x86_64_linux:      "25d7b9e0e60f1d8770b6edf6fd608ccaebfc5d3a2bb1e2251e64263b021f880f"
   end
 
   depends_on "pkgconf" => :build
